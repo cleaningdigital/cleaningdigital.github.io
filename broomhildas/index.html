@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Broomhilda’s Cleaning Services | Commercial Cleaning in Leduc, Alberta</title>
+<meta name="description" content="Professional commercial and residential cleaning services in Leduc, Alberta and the surrounding area. Daily, weekly, bi-weekly or monthly cleaning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#6AA864;      /* logo green */
+  --green-deep:#3F7A3A;
+  --pine:#1F3B2A;
+  --pine-2:#2A4C37;
+  --mint:#E4F0E1;
+  --mint-2:#D2E6CE;
+  --butter:#F3D25B;     /* from the crew's yellow shirts */
+  --paper:#FBFDFB;
+  --ink:#17241B;
+  --ink-soft:#4A5A4E;
+  --line:#CFDFCB;
+  --card:#FFFFFF;
+  --serif:"Young Serif", "Bookman Old Style", Georgia, serif;
+  --sans:"Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --wrap:1200px;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#111B14; --ink:#E9F2E7; --ink-soft:#A9BCAA; --line:#2C4334; --card:#18261C;
+    --mint:#1A2B1F; --mint-2:#22382A; --green-deep:#8CC486; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#111B14; --ink:#E9F2E7; --ink-soft:#A9BCAA; --line:#2C4334; --card:#18261C;
+  --mint:#1A2B1F; --mint-2:#22382A; --green-deep:#8CC486; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--butter);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0}
+
+/* ---------- utility bar ---------- */
+.util{background:var(--pine);color:#DCEBD8;font-size:14.5px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:44px;flex-wrap:wrap}
+.util a{text-decoration:none;color:#fff;font-weight:600}
+.util a:hover{color:var(--butter)}
+.util-links{display:flex;gap:22px}
+
+/* ---------- header ---------- */
+header.site{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--card)}
+header.site{top:env(safe-area-inset-top,0px)}
+.head{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
+.brand img{height:52px;width:auto}
+.brand .w{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .g{display:none}:root:not([data-theme="light"]) .brand .w{display:block}}
+:root[data-theme="dark"] .brand .g{display:none}:root[data-theme="dark"] .brand .w{display:block}
+nav.main{display:flex;align-items:center;gap:34px}
+nav.main a{text-decoration:none;font-weight:500;font-size:16px;position:relative;padding:6px 0}
+nav.main a.here{color:var(--green-deep)}
+nav.main a.here::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:3px;border-radius:3px;background:var(--green)}
+nav.main a:not(.btn):hover{color:var(--green-deep)}
+nav.main a.btn{padding:12px 24px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;border-radius:999px;padding:14px 26px;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.btn-butter{background:var(--butter);color:#1F3B2A}
+.btn-butter:hover{background:#E8C33F}
+.btn-line{border-color:currentColor}
+.btn-line:hover{background:var(--pine);border-color:var(--pine);color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.menu-btn{display:none;background:none;border:2px solid var(--line);border-radius:10px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+
+/* ---------- hero ---------- */
+.hero{background:var(--mint);position:relative;overflow:hidden}
+.hero::before{ /* broom-swept texture */
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background:repeating-linear-gradient(104deg,transparent 0 22px,rgba(106,168,100,.08) 22px 24px);
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:end;padding-top:64px}
+.hero-copy{padding-bottom:96px}
+.where{display:inline-flex;align-items:center;gap:9px;font-weight:600;color:var(--green-deep);font-size:15.5px;margin-bottom:22px}
+.where svg{width:18px;height:18px}
+.hero h1{font-size:clamp(42px,5.6vw,74px);color:var(--ink)}
+.hero .lede{margin-top:24px;font-size:19.5px;color:var(--ink-soft);max-width:30em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-cta .btn-line{color:var(--ink)}
+.numbers{display:flex;gap:34px;margin-top:40px;padding-top:26px;border-top:1px solid var(--mint-2);flex-wrap:wrap}
+.numbers small{display:block;font-size:14px;color:var(--ink-soft)}
+.numbers a{font-family:var(--serif);font-size:24px;text-decoration:none}
+.numbers a:hover{color:var(--green-deep)}
+.crew{position:relative;align-self:stretch;display:flex;flex-direction:column}
+.crew .board{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border-radius:46% 46% 0 0/30% 30% 0 0;padding:58px 26px 0;margin-right:-28px;box-shadow:0 -1px 0 var(--mint-2)}
+.crew img.team{width:100%;height:auto;transform-origin:50% 100%;margin-top:6px}
+.crew figcaption{position:absolute;bottom:46%;left:-22px;background:var(--pine);color:#fff;font-size:14.5px;padding:9px 16px;border-radius:14px 14px 2px 14px;transform:rotate(-4deg);font-weight:500;z-index:2}
+/* schedule clothesline */
+.line{position:relative;padding:0 6% 0;text-align:center}
+.line .rope{position:absolute;left:7%;top:0;width:86%;height:40px;overflow:visible}
+.line ul{list-style:none;margin:0;padding:12px 0 0;display:flex;justify-content:space-around;gap:6px}
+.line li{position:relative;white-space:nowrap;font-weight:700;font-size:15px;color:#1F3B2A;padding:20px 14px 12px;border-radius:4px 4px 12px 12px;transform-origin:50% 0;box-shadow:0 6px 14px rgba(31,59,42,.12)}
+.line li::before{content:"";position:absolute;top:-9px;left:50%;width:10px;height:22px;margin-left:-5px;border-radius:3px;background:#B98A4E;box-shadow:inset -2px 0 0 rgba(0,0,0,.15)}
+.line li:nth-child(1){background:var(--butter);transform:rotate(-5deg);margin-top:6px}
+.line li:nth-child(2){background:#DCEBD8;transform:rotate(3deg);margin-top:16px}
+.line li:nth-child(3){background:var(--green);color:#fff;transform:rotate(-2deg);margin-top:18px}
+.line li:nth-child(4){background:#FFF6D6;transform:rotate(5deg);margin-top:8px}
+.line p{margin-top:16px;font-family:var(--serif);font-size:19px;color:#1F3B2A}
+.crew .seal{position:absolute;top:8px;right:-46px;width:104px;height:104px;transform:rotate(12deg);filter:drop-shadow(0 8px 14px rgba(31,59,42,.25));z-index:2}
+@media (prefers-reduced-motion:no-preference){
+  .crew img.team{animation:rise .9s cubic-bezier(.2,.8,.2,1) both .1s}
+  .crew figcaption{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both .9s}
+  .line li{animation:swing 1.6s cubic-bezier(.3,1.4,.5,1) both}
+  .line li:nth-child(2){animation-delay:.12s}.line li:nth-child(3){animation-delay:.24s}.line li:nth-child(4){animation-delay:.36s}
+  @keyframes rise{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+  @keyframes pop{from{opacity:0;transform:rotate(-4deg) scale(.6)}to{opacity:1;transform:rotate(-4deg)}}
+  @keyframes swing{0%{rotate:-14deg;opacity:0}30%{opacity:1}55%{rotate:7deg}80%{rotate:-3deg}100%{rotate:0deg}}
+}
+
+/* ---------- credentials strip ---------- */
+.creds{background:var(--card);border-bottom:1px solid var(--line)}
+.creds .wrap{display:grid;grid-template-columns:1.1fr repeat(3,1fr);align-items:center;gap:30px;padding-top:30px;padding-bottom:30px}
+.creds p.intro{font-family:var(--serif);font-size:22px;line-height:1.25}
+.cred{display:flex;align-items:center;gap:16px}
+.cred .logo{flex:none;width:86px;height:86px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;border:1px solid var(--line)}
+.cred .logo img{width:100%;height:100%;object-fit:contain}
+.cred .logo.wide{border-radius:14px;width:110px;height:60px;padding:6px}
+.cred b{display:block;font-size:16px}
+.cred span{font-size:14.5px;color:var(--ink-soft);line-height:1.4;display:block}
+
+/* ---------- statement ---------- */
+.statement{background:var(--pine);color:#F1F7EF;padding:110px 0 118px;position:relative;overflow:hidden}
+.statement .wrap{display:grid;grid-template-columns:repeat(12,1fr);row-gap:30px}
+.statement .big{font-family:var(--serif);font-size:clamp(34px,4.6vw,62px);line-height:1.08}
+.statement .s1{grid-column:1 / span 8}
+.statement .s2{grid-column:5 / span 8;text-align:right}
+.statement .sweep{grid-column:1 / -1;height:22px;margin:6px 0}
+.statement .sweep svg{width:100%;height:100%}
+.statement .who{grid-column:1 / span 6;color:#BFD6BC;font-size:17.5px;max-width:34em}
+
+/* ---------- services ---------- */
+.section{padding:110px 0}
+.head-row{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.head-row h2{font-size:clamp(34px,3.8vw,50px);max-width:13em}
+.head-row p{max-width:28em;color:var(--ink-soft)}
+.svc-feature{display:grid;grid-template-columns:1.5fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.svc-feature .pic{min-height:420px}
+.svc-feature .pic img{width:100%;height:100%;object-fit:cover}
+.svc-feature .txt{padding:46px 44px;display:flex;flex-direction:column;gap:18px;justify-content:center}
+.svc-feature h3{font-size:36px}
+.svc-feature p{color:var(--ink-soft)}
+.link{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--green-deep);text-decoration:none;margin-top:6px;width:fit-content}
+.link span{border-bottom:2px solid var(--green);padding-bottom:2px}
+.link:hover span{border-color:var(--butter)}
+.svc-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+.svc{display:grid;grid-template-columns:1fr 1.1fr;gap:0;background:var(--mint);border-radius:22px;overflow:hidden}
+.svc:nth-child(2){border-radius:22px 22px 22px 90px}
+.svc .pic img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.svc .txt{padding:30px 30px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.svc h3{font-size:26px}
+.svc p{color:var(--ink-soft);font-size:16px}
+
+/* ---------- process ---------- */
+.process{background:var(--mint)}
+.process .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.process .photo{position:sticky;top:120px}
+.process .photo img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.process .photo p{margin-top:18px;font-size:15.5px;color:var(--ink-soft)}
+.process h2{font-size:clamp(34px,3.8vw,50px);margin-bottom:18px}
+.process .sub{color:var(--ink-soft);margin-bottom:40px;max-width:32em}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;position:relative}
+ol.steps::before{content:"";position:absolute;left:27px;top:20px;bottom:40px;border-left:2px dashed var(--green)}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 38px 86px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:56px;height:56px;border-radius:50%;background:var(--card);border:2px solid var(--green);display:grid;place-items:center;font-family:var(--serif);font-size:24px;color:var(--green-deep)}
+ol.steps li:last-child{padding-bottom:0}
+ol.steps h3{font-size:24px;margin:10px 0 8px}
+ol.steps p{color:var(--ink-soft)}
+.freq{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.freq span{background:var(--card);border:1.5px solid var(--green);color:var(--ink);padding:7px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.freq span:first-child{background:var(--green);color:#fff}
+.call-inline{margin-top:10px;font-weight:600}
+.call-inline a{color:var(--green-deep)}
+
+/* ---------- quality ---------- */
+.quality .grid{display:grid;grid-template-columns:5fr 7fr;gap:70px;align-items:center}
+.quality .pic{position:relative}
+.quality .pic img{border-radius:200px 200px 24px 24px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.quality .pic .tag{position:absolute;left:-18px;bottom:44px;background:var(--butter);color:#1F3B2A;padding:14px 20px;border-radius:16px;font-weight:700;font-size:15.5px;max-width:15em;line-height:1.35;box-shadow:0 10px 30px rgba(31,59,42,.18)}
+.quality h2{font-size:clamp(34px,3.8vw,50px);margin-bottom:26px}
+.quality .cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:36px}
+.quality .cols h3{font-size:22px;margin-bottom:10px;display:flex;align-items:center;gap:12px}
+.quality .cols h3 svg{width:28px;height:28px;color:var(--green);flex:none}
+.quality .cols p,.quality .lead{color:var(--ink-soft)}
+.quality .lead{font-size:19px;max-width:34em}
+/*pull*/.unused{margin-top:40px;padding:26px 30px;border-left:5px solid var(--green);background:var(--mint);border-radius:0 18px 18px 0;font-family:var(--serif);font-size:23px;line-height:1.35}
+
+/* ---------- contact ---------- */
+.contact{background:var(--butter);color:#1F3B2A;padding:100px 0;position:relative;overflow:hidden}
+.contact .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:center}
+.contact h2{font-size:clamp(36px,4.4vw,58px)}
+.contact .grid > div > p{margin-top:20px;font-size:19px;max-width:28em}
+.contact .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn-pine{background:#1F3B2A;color:#fff}
+.btn-pine:hover{background:#2A4C37}
+.contact .btn-line{color:#1F3B2A}
+.contact .btn-line:hover{background:#1F3B2A;color:#fff}
+.lines{background:#fff;border-radius:26px;padding:12px 32px;box-shadow:0 18px 50px rgba(31,59,42,.15)}
+.lines a,.lines div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;text-decoration:none;border-bottom:1px solid #E7EFE5;flex-wrap:wrap}
+.lines > :last-child{border-bottom:0}
+.lines small{font-size:15px;color:#4A5A4E;font-weight:500}
+.lines strong{font-family:var(--serif);font-weight:400;font-size:clamp(20px,2.2vw,28px);color:#1F3B2A}
+.lines a:hover strong{color:#3F7A3A}
+
+/* ---------- footer ---------- */
+footer{background:var(--pine);color:#C6D9C3;padding:80px 0 0;font-size:15.5px}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:50px;padding-bottom:60px}
+footer img{height:56px;width:auto;margin-bottom:22px}
+footer h4{font-family:var(--serif);font-weight:400;color:#fff;font-size:20px;margin:0 0 16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{color:var(--butter)}
+footer .badges{display:flex;gap:12px;margin-top:22px;align-items:center}
+footer .badges span{background:#fff;border-radius:50%;width:62px;height:62px;display:grid;place-items:center;overflow:hidden}
+footer .badges span.wide{border-radius:10px;width:84px;height:46px;padding:4px}
+footer .badges img{margin:0;height:100%;width:100%;object-fit:contain}
+footer .bottom{border-top:1px solid #355A43;padding:24px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14.5px}
+footer .bottom a{font-weight:600}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .creds .wrap{grid-template-columns:1fr 1fr 1fr}
+  .creds p.intro{grid-column:1/-1}
+  .svc-pair{grid-template-columns:1fr}
+  .process .grid,.quality .grid{gap:44px}
+}
+@media (max-width:880px){
+  nav.main{display:none;position:absolute;top:84px;left:0;right:0;background:var(--card);flex-direction:column;align-items:stretch;gap:0;padding:10px 28px 24px;border-bottom:1px solid var(--line)}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line)}
+  nav.main a.here::after{display:none}
+  nav.main .btn{margin-top:16px;justify-content:center;border-bottom:0}
+  .menu-btn{display:grid;place-items:center}
+  .hero .wrap{grid-template-columns:1fr;padding-top:46px}
+  .hero-copy{padding-bottom:10px}
+  .crew{max-width:560px;margin:0 auto;width:100%}
+  .crew .board{margin-right:0}
+  .crew .seal{right:-6px;width:84px;height:84px}
+  .crew figcaption{left:6px;bottom:6px;font-size:13px;padding:7px 13px}
+  .svc-feature,.process .grid,.quality .grid,.contact .grid{grid-template-columns:1fr}
+  .svc-feature .pic{min-height:0;aspect-ratio:16/9}
+  .process .photo{position:static}
+  .statement .s1,.statement .s2,.statement .who{grid-column:1/-1;text-align:left}
+  footer .top{grid-template-columns:1fr 1fr}
+  footer .top > :first-child{grid-column:1/-1}
+  .section{padding:80px 0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .line li{font-size:12.5px;padding:17px 8px 9px}
+  .line ul{gap:4px}
+  .line p{font-size:16px}
+  .wrap{padding:0 20px}
+  .util-msg{display:none}
+  .util .wrap{justify-content:center}
+  .head{height:72px}
+  .brand img{height:42px}
+  nav.main{top:72px}
+  .creds .wrap{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr}
+  .svc:nth-child(2){border-radius:22px 22px 70px 22px}
+  .quality .cols{grid-template-columns:1fr}
+  .quality .pic .tag{left:12px}
+  .lines{padding:6px 22px}
+  footer .top{grid-template-columns:1fr}
+  .svc-feature .txt{padding:32px 26px}
+}
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <p class="util-msg">Call us today to set up an appointment for a cleaning consultation.</p>
+    <div class="util-links">
+      <a href="tel:+17806861056">780-686-1056</a>
+      <a href="mailto:debbie@broomhildas.com">debbie@broomhildas.com</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head">
+    <a class="brand" href="index.html" aria-label="Broomhilda’s Cleaning Services home">
+      <img class="g" src="images/logo.png" alt="Broomhilda’s Cleaning Services" width="658" height="150">
+      <img class="w" src="images/logo-white.png" alt="Broomhilda’s Cleaning Services" width="658" height="150">
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main" id="nav">
+      <a href="index.html" class="here">Home</a>
+      <a href="commercial.html">Commercial Cleaning</a>
+      <a href="contact.php">Contact Broomhilda’s</a>
+      <a href="contact.php" class="btn btn-butter">Book a consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="where">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        Leduc, Alberta and surrounding area
+      </p>
+      <h1>Commercial cleaning service for every budget</h1>
+      <p class="lede">Professional commercial and residential cleaning, with a schedule and task list built around your space.</p>
+      <div class="hero-cta">
+        <a href="contact.php" class="btn btn-butter">Book a cleaning consultation</a>
+        <a href="tel:+17806861056" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Call 780-686-1056
+        </a>
+      </div>
+      <div class="numbers">
+        <div><small>Cell</small><a href="tel:+17806861056">780-686-1056</a></div>
+        <div><small>Office</small><a href="tel:+17809866340">780-986-6340</a></div>
+      </div>
+    </div>
+    <figure class="crew" style="margin:0">
+      <div class="board">
+        <div class="line" aria-label="Cleaning schedules available">
+          <svg class="rope" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q 300 46 600 4" fill="none" stroke="#7A8F7C" stroke-width="2"/></svg>
+          <ul>
+            <li>Daily</li>
+            <li>Weekly</li>
+            <li>Bi-weekly</li>
+            <li>Monthly</li>
+          </ul>
+          <p>Cleaning schedules that suit your business</p>
+        </div>
+        <img class="team" src="images/team-caricature.png" alt="Caricature of the Broomhilda’s cleaning crew holding mops, a vacuum, a plunger and a safety meeting clipboard" width="884" height="667">
+      </div>
+      <figcaption>Meet the Broomhilda’s crew</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="creds" aria-label="Credentials">
+  <div class="wrap">
+    <p class="intro">Safe, covered and accountable on every job.</p>
+    <div class="cred">
+      <span class="logo"><img src="images/cor-logo.png" alt="COR Certificate of Recognition logo"></span>
+      <div><b>COR certified</b><span>Workplace Safety Certificate of Recognition</span></div>
+    </div>
+    <div class="cred">
+      <span class="logo"><img src="images/bonded-insured.png" alt="Fully bonded and insured seal"></span>
+      <div><b>Bonded &amp; insured</b><span>Fully bonded and fully insured</span></div>
+    </div>
+    <div class="cred">
+      <span class="logo wide"><img src="images/wcb.png" alt="WCB Workers’ Compensation Board logo"></span>
+      <div><b>WCB covered</b><span>Workers’ Compensation Board</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <div class="wrap">
+    <p class="big s1">Big enough, with enough resources, to get the job done right.</p>
+    <div class="sweep" aria-hidden="true">
+      <svg viewBox="0 0 1200 22" preserveAspectRatio="none"><path d="M0 14 C 200 4, 420 20, 620 10 S 1000 2, 1200 12" fill="none" stroke="#6AA864" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/></svg>
+    </div>
+    <p class="big s2">Small enough to care about quality and customer service.</p>
+    <p class="who">Broomhilda’s Cleaning Services is a professional commercial and residential cleaning services provider. See why our size is one of our biggest assets.</p>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>Cleaning for workplaces and homes</h2>
+      <p>Daily, weekly, bi-weekly or monthly cleaning, planned with you during your consultation.</p>
+    </div>
+
+    <article class="svc-feature">
+      <div class="pic"><img src="images/office-after-clean.jpg" alt="A clean, bright commercial office after a Broomhilda’s cleaning visit" width="1600" height="900"></div>
+      <div class="txt">
+        <h3>Commercial cleaning</h3>
+        <p>Broomhilda’s Cleaning Services is your ideal solution for commercial cleaning services. We work with you to set a cleaning schedule and a list of cleaning tasks that is right for your business.</p>
+        <a class="link" href="commercial.html"><span>Read more about commercial cleaning</span></a>
+      </div>
+    </article>
+
+    <div class="svc-pair">
+      <article class="svc">
+        <div class="pic"><img src="images/office-cleaning.jpg" alt="Cleaner wiping down desks in an office" width="1200" height="900"></div>
+        <div class="txt">
+          <h3>Office cleaning</h3>
+          <p>Detail-oriented office cleaning that helps you maintain a professional image, in Leduc and the surrounding area.</p>
+          <a class="link" href="commercial.html"><span>Office cleaning</span></a>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="pic"><img src="images/residential-cleaning.jpg" alt="Freshly cleaned kitchen in a home" width="1200" height="900"></div>
+        <div class="txt">
+          <h3>Residential cleaning</h3>
+          <p>The same team and the same quality standards, brought to your home.</p>
+          <a class="link" href="contact.php"><span>Ask about home cleaning</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section process" id="how">
+  <div class="wrap grid">
+    <div class="photo">
+      <img src="images/consultation.jpg" alt="Broomhilda’s cleaning consultation with an office manager" width="1200" height="900">
+      <p>Every client starts with a cleaning consultation.</p>
+    </div>
+    <div>
+      <h2>How we start working together</h2>
+      <p class="sub">A clear plan from the first call, so you always know what gets cleaned and when.</p>
+      <ol class="steps">
+        <li>
+          <h3>Call for a consultation</h3>
+          <p>Reach us by cell or office line to set up an appointment for a cleaning consultation.</p>
+          <p class="call-inline"><a href="tel:+17806861056">780-686-1056</a> or <a href="tel:+17809866340">780-986-6340</a></p>
+        </li>
+        <li>
+          <h3>Build your task list</h3>
+          <p>We work with you to put together a list of cleaning tasks that is right for your space.</p>
+        </li>
+        <li>
+          <h3>Pick your schedule</h3>
+          <p>Choose how often you need us.</p>
+          <div class="freq"><span>Daily</span><span>Weekly</span><span>Bi-weekly</span><span>Monthly</span></div>
+        </li>
+        <li>
+          <h3>Quality-checked cleaning</h3>
+          <p>Every visit follows our strict quality control program, and any concerns or questions are addressed immediately.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section quality" id="quality">
+  <div class="wrap grid">
+    <div class="pic">
+      <img src="images/quality-check.jpg" alt="Broomhilda’s supervisor checking a cleaning checklist" width="900" height="1200">
+      <p class="tag">A strict quality control program for every client</p>
+    </div>
+    <div>
+      <h2>The highest standards of clean, every time</h2>
+      <p class="lead">The cleaning professionals at Broomhilda’s follow a strict quality control program for every client, so the highest standards of cleanliness are always provided.</p>
+      <div class="cols">
+        <div>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Quality control</h3>
+          <p>Followed for every client, so the highest standards of cleanliness are provided on every visit.</p>
+        </div>
+        <div>
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg>Communication</h3>
+          <p>Communication with our clients is key. Concerns and questions are always addressed right away.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2>Contact Broomhilda’s</h2>
+      <p>Call us today to set up an appointment for a cleaning consultation.</p>
+      <div class="actions">
+        <a href="contact.php" class="btn btn-pine">Send us an email</a>
+        <a href="tel:+17806861056" class="btn btn-line">Call 780-686-1056</a>
+      </div>
+    </div>
+    <div class="lines">
+      <a href="tel:+17806861056"><small>Cell</small><strong>780-686-1056</strong></a>
+      <a href="tel:+17809866340"><small>Office</small><strong>780-986-6340</strong></a>
+      <a href="mailto:april@broomhildas.com"><small>Email</small><strong>april@broomhildas.com</strong></a>
+      <a href="mailto:debbie@broomhildas.com"><small>Email</small><strong>debbie@broomhildas.com</strong></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <img src="images/logo-white.png" alt="Broomhilda’s Cleaning Services" width="658" height="150">
+        <p>Professional commercial and residential cleaning services in Leduc, Alberta and the surrounding area.</p>
+        <div class="badges">
+          <span><img src="images/cor-logo.png" alt="COR certified"></span>
+          <span><img src="images/bonded-insured.png" alt="Bonded and insured"></span>
+          <span class="wide"><img src="images/wcb.png" alt="WCB"></span>
+        </div>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="commercial.html">Commercial Cleaning</a></li>
+          <li><a href="contact.php">Contact Broomhilda’s</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li>Cell: <a href="tel:+17806861056">780-686-1056</a></li>
+          <li>Office: <a href="tel:+17809866340">780-986-6340</a></li>
+          <li><a href="mailto:april@broomhildas.com">april@broomhildas.com</a></li>
+          <li><a href="mailto:debbie@broomhildas.com">debbie@broomhildas.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <p>Copyright © <span id="yr">2026</span> Broomhilda’s Cleaning Services. All Rights Reserved.</p>
+      <p>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
