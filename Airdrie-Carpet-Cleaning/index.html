@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airdrie Carpet Cleaning | Carpet, Upholstery, Furnace &amp; Duct Cleaning in Airdrie, Calgary, Cochrane &amp; Crossfield</title>
+<meta name="description" content="Professional carpet cleaning in Airdrie, Calgary, Cochrane and Crossfield. Residential and commercial carpet, upholstery, furnace and duct, and vehicle cleaning. Call 403-990-5101.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800;900&family=Barlow:wght@400;500;600;700&family=Graduate&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#203080;
+  --navy-deep:#0e1642;
+  --red:#c02038;
+  --red-dark:#9c1a2e;
+  --cream:#f5efe2;
+  --cream-2:#ece3d0;
+  --ink:#10143a;
+  --gold:#d9a526;
+  --silver:#b9bfcc;
+  --bronze:#b5733a;
+  --muted:#575b78;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Barlow',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:repeating-linear-gradient(0deg,rgba(32,48,128,.035) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(32,48,128,.03) 0 1px,transparent 1px 7px)}
+main,header,footer,.strip{position:relative;z-index:1}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.varsity{font-family:'Graduate',serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.cond{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.script{font-family:'Yellowtail',cursive;text-transform:none;letter-spacing:0;font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:19px;letter-spacing:.08em;text-transform:uppercase;border:3px solid var(--ink);background:var(--red);color:#fff;box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:#fff;color:var(--navy)}
+.btn.navy{background:var(--navy);color:#fff}
+
+/* top strip + header */
+.strip{background:var(--ink);color:#cfd3f2;font-family:'Barlow Condensed',sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 0;flex-wrap:wrap}
+.strip b{color:#fff}
+header.top{position:sticky;top:0;z-index:60;background:var(--cream);border-bottom:4px solid var(--navy)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:8px 0;gap:20px}
+.brand img{height:64px;width:auto}
+nav.main{display:flex;gap:28px;align-items:center}
+nav.main a:not(.btn){font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:18px;letter-spacing:.1em;text-transform:uppercase;padding:4px 0;border-bottom:3px solid transparent;transition:border-color .2s,color .2s}
+nav.main a:not(.btn):hover{color:var(--red);border-color:var(--red)}
+nav.main .btn{padding:10px 20px;font-size:17px;box-shadow:4px 4px 0 var(--ink)}
+.burger{display:none;background:var(--navy);color:#fff;border:0;padding:10px 16px;font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+
+/* HERO */
+.hero{padding:56px 0 90px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero .tag{display:inline-block;background:var(--navy);color:#fff;font:800 17px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 18px;transform:rotate(-1.5deg);outline:2px dashed rgba(255,255,255,.6);outline-offset:-5px}
+.hero h1{font-size:clamp(46px,7.1vw,104px);color:var(--navy);margin:24px 0 0;text-shadow:5px 5px 0 rgba(192,32,56,.9)}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--red);text-shadow:5px 5px 0 var(--navy)}
+.hero .sub{margin-top:26px;font-size:21px;max-width:520px;color:#2b2f55}
+.hero .sub b{color:var(--red)}
+.hero .cta{margin-top:30px;display:flex;gap:18px;flex-wrap:wrap}
+.hero-photo{position:relative;padding:14px;background:var(--navy);transform:rotate(1.6deg);box-shadow:14px 14px 0 var(--red)}
+.hero-photo::before{content:"";position:absolute;inset:6px;border:2px dashed rgba(255,255,255,.55);pointer-events:none;z-index:3}
+.hero-photo img.main{width:100%;aspect-ratio:1/1.04;object-fit:cover;object-position:38% 50%}
+.pin-badges{position:absolute;right:-26px;top:-34px;display:flex;z-index:4}
+.pin-badges img{width:118px;background:#fff;padding:5px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.pin-badges img:nth-child(1){transform:rotate(-8deg)}
+.pin-badges img:nth-child(2){transform:rotate(6deg);margin-left:-18px;margin-top:10px}
+.hero-photo .cap{position:absolute;left:-18px;bottom:26px;background:var(--red);color:#fff;font:800 20px 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:10px 20px;transform:rotate(-3deg);z-index:4;box-shadow:4px 4px 0 var(--ink)}
+.pennant{position:absolute;left:0;right:0;bottom:-34px;z-index:5}
+.pennant .wrap{display:flex;justify-content:flex-start}
+.ribbon{background:var(--red);color:#fff;font:800 clamp(15px,1.7vw,22px) 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:14px 56px 14px 30px;clip-path:polygon(0 0,100% 0,calc(100% - 28px) 50%,100% 100%,0 100%);box-shadow:0 0 0 3px var(--ink);filter:drop-shadow(5px 5px 0 var(--ink))}
+
+/* marquee */
+.marquee{background:var(--ink);color:#fff;overflow:hidden;border-block:4px solid var(--red);padding:16px 0;margin-top:34px}
+.marquee .track{display:flex;gap:46px;width:max-content;animation:run 38s linear infinite;white-space:nowrap}
+.marquee span{font-family:'Graduate',serif;font-size:26px;text-transform:uppercase;display:flex;align-items:center;gap:46px}
+.marquee span::after{content:"★";color:var(--gold);font-size:22px}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* QUOTE TICKET */
+.ticket-sec{padding:70px 0 20px}
+.ticket{position:relative;display:grid;grid-template-columns:1.15fr 1fr;background:#fff;border:3px solid var(--ink);box-shadow:10px 10px 0 var(--navy)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:44px;height:44px;border-radius:50%;background:var(--cream);border:3px solid var(--ink);transform:translateY(-50%);z-index:2}
+.ticket::before{left:-24px;clip-path:inset(0 0 0 50%)}
+.ticket::after{right:-24px;clip-path:inset(0 50% 0 0)}
+.ticket .left{padding:38px 46px;border-right:4px dashed var(--ink);position:relative}
+.ticket h2{font-size:clamp(32px,4vw,52px);color:var(--navy)}
+.ticket h2 em{font-style:normal;color:var(--red)}
+.ticket p.s{margin-top:12px;color:var(--muted)}
+.ticket form{padding:34px 46px;display:grid;gap:14px;background:var(--cream-2)}
+.ticket .f label{display:block;font:800 13px 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+.ticket .f input,.ticket .f select{width:100%;border:0;border-bottom:3px solid var(--ink);background:transparent;font:600 19px 'Barlow',sans-serif;padding:6px 0;outline:0;color:var(--ink)}
+.ticket .f input:focus,.ticket .f select:focus{border-color:var(--red)}
+.ticket form .btn{justify-content:center;margin-top:6px}
+.ticket .note{display:none;font-weight:600;color:var(--navy);background:#fff;padding:10px 14px;border-left:5px solid var(--red)}
+.ticket .note.show{display:block}
+.ticket .left .big{margin-top:26px;font:900 clamp(30px,3.6vw,46px) 'Barlow Condensed',sans-serif;letter-spacing:.03em;color:var(--ink)}
+.ticket .left .big a{border-bottom:5px solid var(--red)}
+
+/* SCOREBOARD */
+.score{padding:100px 0 110px}
+.sec-title{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.sec-title h2{font-size:clamp(36px,5.2vw,74px);color:var(--navy)}
+.sec-title h2 em{font-style:normal;color:var(--red)}
+.sec-title p{max-width:420px;color:var(--muted)}
+.board{background:var(--ink);color:#fff;border:4px solid var(--ink);box-shadow:12px 12px 0 var(--red);display:grid;grid-template-columns:1.1fr 1.1fr .8fr;position:relative}
+.board::before{content:"";position:absolute;inset:8px;border:2px dashed rgba(255,255,255,.28);pointer-events:none}
+.cell{padding:44px 38px 38px;border-right:3px solid rgba(255,255,255,.14);position:relative}
+.cell:last-child{border-right:0}
+.cell h3{font:800 20px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ff93a3;margin-bottom:22px}
+.medals{display:flex;gap:22px;flex-wrap:wrap}
+.medal{display:flex;flex-direction:column;gap:10px}
+.digits{display:flex;gap:6px}
+.d{width:58px;height:84px;background:linear-gradient(#1a2261 0 50%,#141b52 50% 100%);border-radius:6px;display:grid;place-items:center;font:900 64px 'Barlow Condensed',sans-serif;position:relative;box-shadow:inset 0 0 0 2px rgba(255,255,255,.1)}
+.d::after{content:"";position:absolute;left:0;right:0;top:50%;height:3px;background:var(--ink)}
+.medal .lbl{display:flex;align-items:center;gap:8px;font:700 17px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.medal .lbl i{width:16px;height:16px;border-radius:50%;display:block;box-shadow:inset -2px -2px 0 rgba(0,0,0,.25)}
+.g i{background:var(--gold)}.s i{background:var(--silver)}.b i{background:var(--bronze)}
+.cell .src{margin-top:24px;font-size:15.5px;color:#c7cbef;max-width:330px}
+.yrs .d{width:64px}
+.yrs .plus{font:900 64px 'Barlow Condensed',sans-serif;color:var(--red);align-self:center;margin-left:4px}
+
+/* LINEUP */
+.lineup{padding:20px 0 110px}
+.rows{border-top:4px solid var(--ink)}
+.row{border-bottom:4px solid var(--ink);background:var(--cream);transition:background .25s}
+.row:hover{background:#fff}
+.row-btn{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:150px 1fr auto;align-items:center;gap:24px;padding:22px 8px}
+.row-btn:focus-visible{outline:4px solid var(--red);outline-offset:-4px}
+.num{font-family:'Graduate',serif;font-size:clamp(56px,8vw,116px);line-height:.9;color:transparent;-webkit-text-stroke:3px var(--navy);transition:color .25s}
+.row.open .num,.row:hover .num{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.row h3{font-family:'Graduate',serif;font-weight:400;text-transform:uppercase;font-size:clamp(24px,3.6vw,46px);color:var(--ink);line-height:1}
+.row .hint{display:block;font:600 18px 'Barlow',sans-serif;text-transform:none;color:var(--muted);margin-top:8px;letter-spacing:0}
+.plus-i{width:52px;height:52px;border:3px solid var(--ink);display:grid;place-items:center;background:#fff;transition:transform .3s,background .25s;position:relative}
+.plus-i::before,.plus-i::after{content:"";position:absolute;background:var(--ink);transition:transform .3s,background .25s}
+.plus-i::before{width:22px;height:4px}.plus-i::after{width:4px;height:22px}
+.row.open .plus-i{background:var(--red);transform:rotate(180deg)}
+.row.open .plus-i::before,.row.open .plus-i::after{background:#fff}
+.row.open .plus-i::after{transform:scaleY(0)}
+.row-body{display:none;grid-template-columns:150px 1.1fr 1fr;gap:24px;padding:0 8px 34px}
+.row.open .row-body{display:grid;animation:drop .4s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+.row-body .txt{grid-column:2;align-self:center}
+.row-body p{font-size:20px;max-width:540px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips li{border:2px solid var(--ink);padding:5px 14px;font:700 17px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;background:#fff}
+.chips li:nth-child(odd){background:var(--navy);color:#fff;border-color:var(--navy)}
+.row-body .ph{position:relative;min-height:300px;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--red);overflow:hidden;background:var(--navy)}
+.row-body .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.row-body .ph.plain{display:grid;place-items:center;background:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 3px,transparent 3px 22px),var(--navy)}
+.row-body .ph.plain svg{width:44%;color:#fff}
+.row-body .ph.plain b{position:absolute;left:0;bottom:0;background:var(--gold);color:var(--ink);font:800 17px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px}
+
+/* STAINS */
+.stains{background:var(--navy);color:#fff;padding:100px 0;position:relative;overflow:hidden;border-block:5px solid var(--ink)}
+.stains::before{content:"CLEAN";position:absolute;right:-30px;top:-30px;font:400 clamp(160px,28vw,420px) 'Graduate',serif;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.12);line-height:.8;pointer-events:none}
+.stains-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center;position:relative}
+.stains h2{font-size:clamp(36px,5vw,70px)}
+.stains h2 em{font-style:normal;color:#ff7a8e}
+.stains p.l{margin-top:20px;font-size:20px;color:#d8dcf7;max-width:520px}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.sw{text-align:center}
+.sw svg{width:100%;max-width:110px;margin:0 auto}
+.sw span{display:block;margin-top:10px;font:800 17px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.truck{margin-top:34px;background:#fff;color:var(--ink);display:flex;gap:16px;align-items:center;padding:16px 22px;border-left:8px solid var(--red);max-width:520px}
+.truck b{font:800 22px 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1.1}
+.truck span{font-size:16px;color:var(--muted)}
+.collage{position:relative;min-height:540px}
+.collage img{position:absolute;border:6px solid #fff;box-shadow:10px 10px 0 var(--red);object-fit:cover}
+.collage .a{left:0;top:0;width:78%;height:340px;transform:rotate(-2.5deg);object-position:50% 78%}
+.collage .b{right:0;bottom:0;width:62%;height:300px;transform:rotate(2.5deg);box-shadow:10px 10px 0 var(--gold)}
+
+/* ROSTER */
+.roster{padding:110px 0}
+.roster-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.card{background:#fff;border:4px solid var(--ink);padding:16px 16px 20px;box-shadow:12px 12px 0 var(--navy);transform:rotate(-2deg);position:relative;max-width:520px}
+.card::before{content:"";position:absolute;inset:6px;border:2px dashed rgba(16,20,58,.35);pointer-events:none;z-index:2}
+.card img{width:100%;aspect-ratio:4/3.3;object-fit:cover;object-position:50% 38%;border:3px solid var(--ink)}
+.card .nm{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-family:'Graduate',serif;text-transform:uppercase;font-size:24px;color:var(--navy)}
+.card .nm span{font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:.12em;color:var(--red)}
+.card .van{position:absolute;right:-60px;bottom:-54px;width:62%;border:5px solid #fff;box-shadow:8px 8px 0 var(--red);transform:rotate(4deg);z-index:3}
+.roster h2{font-size:clamp(34px,4.6vw,62px);color:var(--navy)}
+.roster h2 em{font-style:normal;color:var(--red)}
+.roster p{margin-top:20px;font-size:20px;max-width:540px}
+.roster .sign{margin-top:26px;font-size:54px;color:var(--red);line-height:1}
+
+/* REVIEWS */
+.reviews{background:var(--cream-2);border-block:5px solid var(--ink);padding:100px 0}
+.rev-wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.big-q{background:var(--red);color:#fff;padding:46px 46px 40px;border:4px solid var(--ink);box-shadow:12px 12px 0 var(--ink);position:relative;transform:rotate(-1deg)}
+.big-q::before{content:"\201C";position:absolute;left:24px;top:-30px;font:400 150px 'Graduate',serif;color:var(--gold);line-height:1}
+.big-q q{display:block;font:800 clamp(30px,3.6vw,48px) 'Barlow Condensed',sans-serif;text-transform:uppercase;line-height:1.05;letter-spacing:.02em;quotes:none;margin-top:30px}
+.big-q .by{margin-top:22px;font:700 19px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.stars{color:var(--gold);letter-spacing:4px;font-size:22px}
+.slips{display:grid;gap:26px}
+.slip{background:#fff;border:3px solid var(--ink);padding:24px 26px;position:relative;box-shadow:6px 6px 0 var(--navy)}
+.slip:nth-child(1){transform:rotate(1.5deg)}
+.slip:nth-child(2){transform:rotate(-1.5deg);margin-left:30px}
+.slip::before{content:"";position:absolute;left:50%;top:-14px;width:90px;height:26px;background:rgba(217,165,38,.75);transform:translateX(-50%) rotate(-2deg)}
+.slip q{font-size:20px;display:block;line-height:1.4;quotes:none}
+.slip .by{margin-top:12px;font:800 16px 'Barlow Condensed',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.rev-btns{margin-top:50px;display:flex;gap:22px;flex-wrap:wrap}
+
+/* CALL */
+.call{padding:100px 0 90px;text-align:center}
+.call .k{font:800 20px 'Barlow Condensed',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.call a.tel{display:block;font-family:'Graduate',serif;font-size:clamp(40px,10.4vw,150px);line-height:1;color:var(--navy);text-shadow:6px 6px 0 var(--red);margin:14px 0 8px;transition:transform .2s}
+.call a.tel:hover{transform:scale(1.02) rotate(-1deg)}
+.hours{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hours div{background:#fff;border:3px solid var(--ink);padding:12px 22px;box-shadow:5px 5px 0 var(--ink);font:800 20px 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.hours div span{display:block;font:600 16px 'Barlow',sans-serif;color:var(--muted);text-transform:none;letter-spacing:0}
+.call .btns{margin-top:38px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+
+/* FOOTER */
+footer{background:var(--ink);color:#c9cdee;padding:60px 0 0}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;padding-bottom:46px}
+.foot .plate{display:inline-block;background:#fff;padding:8px 14px;border:3px solid var(--red)}
+.foot .plate img{height:56px}
+.foot p{margin-top:18px;font-size:16px;max-width:290px}
+footer h4{font:800 17px 'Barlow Condensed',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-bottom:14px}
+footer ul{list-style:none}
+footer li{margin:9px 0;font-size:17px}
+footer a:hover{color:#fff;text-decoration:underline}
+.legal{border-top:1px solid rgba(255,255,255,.18);padding:18px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+.legal a{color:#fff;font-weight:700;border-bottom:3px solid var(--red)}
+
+.callbar{display:none}
+
+@media (max-width:1040px){
+  .hero-grid,.stains-grid,.roster-grid,.rev-wrap{grid-template-columns:1fr}
+  .hero-photo{max-width:560px;margin:10px auto 0}
+  .pin-badges{right:-8px}
+  .ticket{grid-template-columns:1fr}
+  .ticket .left{border-right:0;border-bottom:4px dashed var(--ink)}
+  .ticket::before,.ticket::after{top:auto;bottom:auto}
+  .ticket::before{left:-24px;top:var(--cut,50%)}
+  .board{grid-template-columns:1fr}
+  .cell{border-right:0;border-bottom:3px solid rgba(255,255,255,.14)}
+  .cell:last-child{border-bottom:0}
+  .row-body{grid-template-columns:1fr}
+  .row-body .txt{grid-column:1}
+  .row-body .ph{min-height:260px}
+  .row-btn{grid-template-columns:96px 1fr auto}
+  .row-body{padding-left:0;padding-right:0}
+  .collage{min-height:480px}
+  .card{margin:0 auto}
+  .card .van{right:-12px}
+  .foot{grid-template-columns:1fr 1fr}
+  .slip:nth-child(2){margin-left:0}
+}
+@media (max-width:760px){
+  body{font-size:17px;padding-bottom:62px}
+  .strip .hrs{display:none}
+  .strip .wrap{justify-content:center}
+  .brand img{height:52px}
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;padding:6px 20px 20px;border-bottom:4px solid var(--navy);display:none}
+  nav.main.open{display:flex}
+  nav.main a:not(.btn){padding:14px 0;border-bottom:1px solid rgba(16,20,58,.15)}
+  nav.main .btn{margin-top:14px;justify-content:center}
+  .hero{padding:40px 0 70px}
+  .hero h1{text-shadow:3px 3px 0 rgba(192,32,56,.9)}
+  .hero h1 .l2{text-shadow:3px 3px 0 var(--navy)}
+  .pin-badges img{width:84px}
+  .pin-badges{top:-28px}
+  .ticket .left,.ticket form{padding:28px 22px}
+  .ticket::before,.ticket::after{display:none}
+  .d{width:46px;height:68px;font-size:50px}
+  .yrs .d{width:50px}
+  .row-btn{grid-template-columns:70px 1fr 46px;gap:12px}
+  .num{-webkit-text-stroke-width:2px}
+  .plus-i{width:44px;height:44px}
+  .swatches{grid-template-columns:repeat(2,1fr)}
+  .collage .a{height:260px}.collage .b{height:230px}.collage{min-height:420px}
+  .big-q{padding:40px 24px 30px}
+  .foot{grid-template-columns:1fr}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70;border-top:4px solid var(--ink)}
+  .callbar a{padding:15px;text-align:center;font:800 17px 'Barlow Condensed',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+  .callbar a:first-child{background:var(--red);color:#fff}
+  .callbar a:last-child{background:#fff;color:var(--navy)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <span><b>Airdrie</b> · Calgary · Cochrane · Crossfield</span>
+    <span class="hrs">Mon–Fri 8 AM–7 PM · Sat 8 AM–4 PM · Sun closed</span>
+    <a href="tel:4039905101"><b>403-990-5101</b></a>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Airdrie Carpet Cleaning home"><img src="assets/logo.png" alt="Airdrie Carpet Cleaning.com" width="587" height="175"></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#coupons">Coupons</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#quote">Get A Quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag">Airdrie's carpet cleaners</span>
+      <h1 class="varsity"><span>Professional</span><span class="l2">Carpet</span><span>Cleaning</span></h1>
+      <p class="sub">Serving <b>Airdrie, Calgary, Cochrane and Crossfield</b> with truck-mounted steam cleaning. Over 42 years of combined experience.</p>
+      <div class="cta">
+        <a class="btn" href="#quote">Get A Free Quote</a>
+        <a class="btn alt" href="tel:4039905101">403-990-5101</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img class="main" src="assets/team.jpg" alt="Steve and Kelsey of Airdrie Carpet Cleaning in front of their vans, holding their award trophies">
+      <div class="pin-badges">
+        <img src="assets/award-carpet.jpg" alt="Gold, Best Carpet Cleaner, City View Airdrie 2026 Readers' Choice Awards">
+        <img src="assets/award-furnace.jpg" alt="Gold, Best Furnace Cleaner, City View Airdrie 2026 Readers' Choice Awards">
+      </div>
+      <div class="cap">Gold · Best of Airdrie 2026</div>
+    </div>
+  </div>
+  <div class="pennant"><div class="wrap"><div class="ribbon">Residential · Commercial · Upholstery · Furnace &amp; Duct · Vehicle</div></div></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Best Carpet Cleaner</span><span>Best Furnace Cleaner</span><span>Best of Airdrie 2026</span><span>42+ Years Combined Experience</span><span>Truck-Mounted Equipment</span><span>Airdrie · Calgary · Cochrane · Crossfield</span>
+    <span>Best Carpet Cleaner</span><span>Best Furnace Cleaner</span><span>Best of Airdrie 2026</span><span>42+ Years Combined Experience</span><span>Truck-Mounted Equipment</span><span>Airdrie · Calgary · Cochrane · Crossfield</span>
+  </div>
+</div>
+
+<section class="ticket-sec" id="quote">
+  <div class="wrap">
+    <div class="ticket">
+      <div class="left">
+        <h2 class="varsity">Your free<br><em>quote</em> ticket</h2>
+        <p class="s">Tell us what needs cleaning and we will get back to you. Prefer to talk?</p>
+        <div class="big"><a href="tel:4039905101">403-990-5101</a></div>
+      </div>
+      <form id="quoteForm" novalidate>
+        <div class="f"><label for="qn">Your name</label><input id="qn" name="name" type="text" autocomplete="name" required></div>
+        <div class="f"><label for="qp">Phone</label><input id="qp" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="f"><label for="qs">What needs cleaning?</label>
+          <select id="qs" name="service"><option>Residential carpet</option><option>Commercial carpet</option><option>Upholstery</option><option>Furnace / duct</option><option>Vehicle</option></select>
+        </div>
+        <button class="btn" type="submit">Send my request</button>
+        <div class="note" id="formNote" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="score" id="about">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2 class="varsity">The <em>season</em> record</h2>
+      <p>An award-winning floor care provider. Airdrie City View readers voted us Gold in both categories for 2026.</p>
+    </div>
+    <div class="board">
+      <div class="cell">
+        <h3>Best carpet cleaning</h3>
+        <div class="medals">
+          <div class="medal g"><div class="digits"><span class="d">1</span><span class="d">5</span></div><div class="lbl"><i></i>Gold</div></div>
+          <div class="medal s"><div class="digits"><span class="d">3</span></div><div class="lbl"><i></i>Silver</div></div>
+        </div>
+        <p class="src">City View Airdrie Readers' Choice Awards.</p>
+      </div>
+      <div class="cell">
+        <h3>Best furnace cleaning</h3>
+        <div class="medals">
+          <div class="medal g"><div class="digits"><span class="d">9</span></div><div class="lbl"><i></i>Gold</div></div>
+          <div class="medal s"><div class="digits"><span class="d">8</span></div><div class="lbl"><i></i>Silver</div></div>
+          <div class="medal b"><div class="digits"><span class="d">1</span></div><div class="lbl"><i></i>Bronze</div></div>
+        </div>
+        <p class="src">City View Airdrie Readers' Choice Awards.</p>
+      </div>
+      <div class="cell yrs">
+        <h3>Combined experience</h3>
+        <div class="medal"><div class="digits"><span class="d">4</span><span class="d">2</span><span class="plus">+</span></div><div class="lbl">Years</div></div>
+        <p class="src">Over 42 years of combined experience on every job.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lineup" id="services">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2 class="varsity">The <em>lineup</em></h2>
+      <p>Five jobs, one crew. Tap a number to see what is included.</p>
+    </div>
+    <div class="rows">
+      <div class="row open">
+        <button class="row-btn" aria-expanded="true"><span class="num">01</span><span><h3>Residential carpet<span class="hint">Carpets, furniture, mattresses, mats and rugs</span></h3></span><span class="plus-i"></span></button>
+        <div class="row-body">
+          <div class="txt"><p>Steam cleaning for the carpets, furniture, mattresses, mats and rugs in your home, with furnace and duct cleaning available too.</p>
+            <ul class="chips"><li>Furniture</li><li>Mattresses</li><li>Mats</li><li>Rugs</li><li>Furnace &amp; duct</li></ul></div>
+          <div class="ph"><img src="assets/dog-carpet.jpg" alt="Muddy paw prints on a cream carpet" loading="lazy" style="object-position:50% 70%"></div>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span class="num">02</span><span><h3>Commercial carpet<span class="hint">Offices, chairs, dividers and high-traffic areas</span></h3></span><span class="plus-i"></span></button>
+        <div class="row-body">
+          <div class="txt"><p>Steam cleaning for office carpets, chairs and partition dividers, plus deep cleaning for your high-traffic areas.</p>
+            <ul class="chips"><li>Office carpets</li><li>Chairs</li><li>Partition dividers</li><li>High-traffic areas</li></ul></div>
+          <div class="ph"><img src="assets/office-clean.jpg" alt="Technician steam cleaning grey carpet in a large bright office" loading="lazy" style="object-position:60% 50%"></div>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span class="num">03</span><span><h3>Upholstery<span class="hint">Couches, chairs and furniture</span></h3></span><span class="plus-i"></span></button>
+        <div class="row-body">
+          <div class="txt"><p>Upholstery and furniture cleaning that lifts everyday stains like coffee, wine, pet urine and grease.</p>
+            <ul class="chips"><li>Couches</li><li>Chairs</li><li>Furniture</li><li>Pet stains</li></ul></div>
+          <div class="ph"><img src="assets/upholstery-clean.jpg" alt="Steam cleaning tool leaving a clean stripe on a grey fabric couch" loading="lazy" style="object-position:50% 55%"></div>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span class="num">04</span><span><h3>Furnace &amp; duct<span class="hint">Voted Best Furnace Cleaner in Airdrie</span></h3></span><span class="plus-i"></span></button>
+        <div class="row-body">
+          <div class="txt"><p>Furnace and air duct cleaning from the team voted Best Furnace Cleaner in Airdrie by City View readers in 2026.</p>
+            <ul class="chips"><li>Furnace cleaning</li><li>Air duct cleaning</li><li>Gold, 2026</li></ul></div>
+          <div class="ph"><img src="assets/furnace.jpg" alt="Technician cleaning a floor air duct next to a furnace in a basement" loading="lazy" style="object-position:50% 62%"></div>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span class="num">05</span><span><h3>Vehicle<span class="hint">Homes, offices, RVs, boats and buses</span></h3></span><span class="plus-i"></span></button>
+        <div class="row-body">
+          <div class="txt"><p>Steam cleaning for vehicle carpet and upholstery, from cars to RVs, boats and buses, at homes and offices.</p>
+            <ul class="chips"><li>Vehicle carpet</li><li>Vehicle upholstery</li><li>RVs</li><li>Boats</li><li>Buses</li></ul></div>
+          <div class="ph"><img src="assets/van.jpg" alt="Airdrie Carpet Cleaning van parked on a residential street" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stains" id="gallery">
+  <div class="wrap stains-grid">
+    <div>
+      <h2 class="varsity">Stains <em>don't</em> stand a chance</h2>
+      <p class="l">Our truck-mounted equipment cleans deeper and dries faster. Stain removal for the usual suspects:</p>
+      <div class="swatches">
+        <div class="sw"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8c14 2 20 12 30 18 12 8 14 22 8 34-6 13-4 26-22 30-14 3-20-6-34-8C16 80 8 66 14 52c5-12-2-20 6-32C28 9 38 7 50 8z" fill="#5a3418"/><circle cx="50" cy="52" r="17" fill="#7a4a24"/></svg><span>Coffee</span></div>
+        <div class="sw"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M52 6c18 4 26 18 32 30 6 14 8 28-4 40-10 10-24 18-40 12C24 82 12 70 12 54c0-14 8-20 14-32C32 10 40 4 52 6z" fill="#7d1230"/><circle cx="50" cy="50" r="16" fill="#a31c42"/></svg><span>Wine</span></div>
+        <div class="sw"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M48 10c16 0 24 10 32 20 10 12 12 26 6 38-8 16-24 24-38 20C30 86 14 76 12 60 10 46 20 38 24 26 28 14 36 10 48 10z" fill="#c9a227"/><circle cx="48" cy="52" r="16" fill="#e2c14c"/></svg><span>Pet urine</span></div>
+        <div class="sw"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8c16 0 22 12 32 20 10 9 10 24 4 36-7 14-22 28-38 26C32 88 14 78 12 62 10 46 22 40 24 28 26 14 36 8 50 8z" fill="#1d1f2c"/><circle cx="50" cy="52" r="17" fill="#34384d"/></svg><span>Grease</span></div>
+      </div>
+      <div class="truck"><div><b>Truck-mounted equipment</b><span>Deeper cleaning and faster drying.</span></div></div>
+    </div>
+    <div class="collage">
+      <img class="a" src="assets/dog-carpet.jpg" alt="Cream carpet with muddy paw prints" loading="lazy">
+      <img class="b" src="assets/van.jpg" alt="Airdrie Carpet Cleaning service van" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="roster">
+  <div class="wrap roster-grid">
+    <div class="card">
+      <img src="assets/team.jpg" alt="Steve and Kelsey holding their Best of Airdrie awards" loading="lazy">
+      <div class="nm">Steve &amp; Kelsey <span>Father · Daughter</span></div>
+    </div>
+    <div>
+      <h2 class="varsity">Meet the <em>team</em> behind the van</h2>
+      <p>The father daughter duo known around town as Airdrie Carpet Cleaning. Steve, Kelsey and the crew show up with fast service, friendly people and over 42 years of combined experience.</p>
+      <div class="sign script">Steve, Kelsey &amp; the Team</div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="coupons">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2 class="varsity">Fan <em>mail</em></h2>
+      <p>What Airdrie-area customers say about us.</p>
+    </div>
+    <div class="rev-wrap">
+      <div class="big-q"><div class="stars" aria-label="5 stars">★★★★★</div><q>Excellent job! Fast service and the most friendly personnel.</q><div class="by">Justin L.</div></div>
+      <div class="slips">
+        <div class="slip"><div class="stars" aria-label="5 stars">★★★★★</div><q>Quick response and fair pricing for cleaning two couches.</q><div class="by">Brandy B.</div></div>
+        <div class="slip"><div class="stars" aria-label="5 stars">★★★★★</div><q>Scheduled cleaning went great. I would book again.</q><div class="by">Marianne H.</div></div>
+      </div>
+    </div>
+    <div class="rev-btns">
+      <a class="btn" href="https://g.page/airdriecarpetcleaning/review" target="_blank" rel="noopener">Leave a Google review</a>
+      <a class="btn alt" href="https://www.facebook.com/AirdrieCarpetCleaning" target="_blank" rel="noopener">Find us on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section class="call" id="contact">
+  <div class="wrap">
+    <div class="k">Ready when you are</div>
+    <a class="tel" href="tel:4039905101">403-990-5101</a>
+    <div class="hours">
+      <div>Mon – Fri<span>8 AM – 7 PM</span></div>
+      <div>Saturday<span>8 AM – 4 PM</span></div>
+      <div>Sunday<span>Closed</span></div>
+    </div>
+    <div class="btns"><a class="btn" href="#quote">Get A Free Quote</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="plate" href="#top"><img src="assets/logo.png" alt="Airdrie Carpet Cleaning.com"></a>
+        <p>Professional carpet cleaning for Airdrie, Calgary, Cochrane and Crossfield.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li>Residential carpet</li><li>Commercial carpet</li><li>Upholstery</li><li>Furnace &amp; duct</li><li>Vehicle</li></ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#coupons">Coupons</a></li><li><a href="#contact">Contact</a></li><li><a href="#quote">Get A Quote</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:4039905101">403-990-5101</a></li><li>Mon–Fri 8 AM–7 PM</li><li>Sat 8 AM–4 PM</li><li><a href="https://www.facebook.com/AirdrieCarpetCleaning" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://g.page/airdriecarpetcleaning/review" target="_blank" rel="noopener">Google review</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Airdrie Carpet Cleaning. All rights reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar"><a href="tel:4039905101">Call now</a><a href="#quote">Free quote</a></div>
+
+<script>
+// lineup accordion
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.row'));
+  rows.forEach(function(r){
+    var b=r.querySelector('.row-btn');
+    b.addEventListener('click',function(){
+      var was=r.classList.contains('open');
+      rows.forEach(function(x){x.classList.remove('open');x.querySelector('.row-btn').setAttribute('aria-expanded','false')});
+      if(!was){r.classList.add('open');b.setAttribute('aria-expanded','true')}
+    });
+  });
+})();
+// mobile menu
+(function(){
+  var b=document.querySelector('.burger'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+})();
+// quote form (front-end only: connect to a form handler before launch)
+(function(){
+  var f=document.getElementById('quoteForm'),note=document.getElementById('formNote');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=f.name.value.trim(),phone=f.phone.value.replace(/\D/g,'');
+    note.classList.add('show');
+    if(!name||phone.length<10){note.textContent='Please add your name and a phone number so we can reach you.';return}
+    note.textContent='Thanks '+name.split(' ')[0]+'. We will call you about '+f.service.value.toLowerCase()+' cleaning.';
+    f.reset();
+  });
+})();
+</script>
+</body>
+</html>
