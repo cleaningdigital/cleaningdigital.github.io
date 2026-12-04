@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CREW Commercial Cleaning Co. | Commercial Cleaning &amp; Disinfection in Calgary</title>
+<meta name="description" content="Locally owned Calgary commercial cleaning company with over 40 years of experience. Janitorial, post-construction, junk removal and commercial move-in and out cleaning.">
+<link rel="icon" href="images/the-cleaning-crew-icon-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1016;
+  --ink-2:#131a23;
+  --ink-3:#1c2530;
+  --sky:#6ea1d6;
+  --sky-600:#3d7dc0;
+  --sky-100:#e3eef9;
+  --mist:#f1f5f9;
+  --text:#1d2430;
+  --muted:#5d6774;
+  --line:#e2e8ef;
+  --r-lg:28px;--r-md:20px;--r-sm:14px;
+  --head:'Unbounded','Arial Black',sans-serif;
+  --body:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:var(--body);color:var(--text);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--head);font-weight:600;letter-spacing:-.025em;line-height:1.08;color:var(--ink)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--sky-600)}
+.eyebrow svg{width:18px;height:18px}
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--body);font-weight:700;font-size:15px;padding:15px 28px;border-radius:100px;border:0;cursor:pointer;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.btn .ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin-right:-14px;transition:transform .3s}
+.btn .ic svg{width:14px;height:14px}
+.btn:hover .ic{transform:rotate(-45deg)}
+.btn-sky{background:var(--sky);color:var(--ink)}
+.btn-sky .ic{background:var(--ink);color:#fff}
+.btn-sky:hover{background:#8bb6e2;box-shadow:0 14px 34px -12px rgba(110,161,214,.8)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink .ic{background:var(--sky);color:var(--ink)}
+.btn-ink:hover{background:var(--sky-600)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22)}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+
+/* HEADER */
+header{position:fixed;inset:0 0 auto;z-index:60;transition:background .35s,box-shadow .35s,padding .35s;padding:18px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.logo{position:relative;height:44px;width:176px;flex:none}
+.logo img{position:absolute;left:0;top:0;height:44px;width:auto;transition:opacity .3s}
+.logo .dark{opacity:0}
+nav ul{display:flex;gap:6px;list-style:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:6px;border-radius:100px;backdrop-filter:blur(12px)}
+nav a{display:block;padding:9px 20px;border-radius:100px;font-weight:600;font-size:15px;color:#e8eef5;transition:.25s}
+nav a:hover{background:#fff;color:var(--ink)}
+.h-right{display:flex;align-items:center;gap:18px}
+.h-phone{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;line-height:1.25}
+.h-phone i{width:40px;height:40px;border-radius:50%;background:rgba(110,161,214,.18);display:grid;place-items:center;color:var(--sky)}
+.h-phone i svg{width:18px;height:18px}
+.h-phone small{display:block;font-size:11px;font-weight:700;color:#9fb0c2;letter-spacing:.08em;text-transform:uppercase}
+header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(11,16,22,.35);padding:10px 0}
+header.solid .logo .light{opacity:0}
+header.solid .logo .dark{opacity:1}
+header.solid nav ul{background:var(--mist);border-color:var(--line)}
+header.solid nav a{color:var(--ink)}
+header.solid nav a:hover{background:var(--ink);color:#fff}
+header.solid .h-phone{color:var(--ink)}
+header.solid .h-phone small{color:var(--muted)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--sky);cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto}
+
+/* HERO */
+.hero{position:relative;background:var(--ink);color:#fff;padding:150px 0 0;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;width:900px;height:900px;left:-300px;top:-380px;background:radial-gradient(circle,rgba(110,161,214,.28),transparent 62%);z-index:-1}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent 90%);mask-image:linear-gradient(180deg,#000 30%,transparent 90%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:8px 16px 8px 12px;border-radius:100px;font-size:14px;font-weight:600;color:#d7e2ee}
+.live b{width:9px;height:9px;border-radius:50%;background:#5fd38d;flex:none;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(95,211,141,.6)}70%{box-shadow:0 0 0 10px rgba(95,211,141,0)}100%{box-shadow:0 0 0 0 rgba(95,211,141,0)}}
+.hero h1{color:#fff;font-size:clamp(38px,4.6vw,66px);margin:26px 0 24px}
+.hero h1 .hl{color:var(--sky);position:relative;display:inline-block}
+.hero h1 .hl svg{position:absolute;left:0;bottom:-.14em;width:100%;height:.3em;overflow:visible}
+.hero h1 .hl path{fill:none;stroke:var(--sky);stroke-width:5;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s .6s forwards cubic-bezier(.6,0,.2,1)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero-lede{font-size:19px;color:#b9c6d4;max-width:540px}
+.hero-lede strong{color:#fff;font-weight:700}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:36px 0 42px}
+.hero-facts{display:flex;gap:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
+.hero-facts div{font-size:14px;color:#9fb0c2;line-height:1.35}
+.hero-facts b{display:block;font-family:var(--head);font-size:28px;font-weight:600;color:#fff;margin-bottom:6px}
+.hero-facts b em{font-style:normal;color:var(--sky)}
+
+.hero-media{position:relative;padding:34px 0 46px 34px}
+.hero-photo{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:1056/896;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:zoomOut 2.2s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes zoomOut{to{transform:scale(1)}}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(11,16,22,.4))}
+.rings{position:absolute;right:-110px;top:-80px;width:300px;height:300px;z-index:-1;opacity:.5}
+.rings circle{fill:none;stroke:var(--sky);stroke-width:14;stroke-linecap:round}
+.rings g{transform-origin:150px 150px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{position:absolute;background:#fff;color:var(--ink);border-radius:var(--r-md);box-shadow:0 24px 50px -20px rgba(0,0,0,.55);animation:bob 6s ease-in-out infinite;line-height:1.3}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.f-years{left:0;bottom:0;display:flex;align-items:center;gap:16px;padding:16px 24px 16px 16px}
+.f-years .ring{width:58px;height:58px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none}
+.f-years .ring img{width:28px}
+.f-years b{font-family:var(--head);font-size:26px;font-weight:600;line-height:1;display:block;margin-bottom:4px}
+.f-years span span{font-size:13px;color:var(--muted);font-weight:600}
+.f-sched{right:-18px;top:0;padding:14px 18px;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:800;animation-delay:-3s}
+.f-sched i{width:40px;height:40px;border-radius:12px;background:var(--sky-100);display:grid;place-items:center;color:var(--sky-600);flex:none}
+.f-sched i svg{width:20px;height:20px}
+.f-sched small{display:block;font-size:12px;color:var(--muted);font-weight:600}
+
+.svc-bar{margin-top:70px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.12)}
+.svc-bar a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:28px 26px;border-right:1px solid rgba(255,255,255,.12);transition:background .3s}
+.svc-bar a:first-child{padding-left:0}
+.svc-bar a:last-child{border-right:0}
+.svc-bar a:hover{background:rgba(255,255,255,.03)}
+.svc-bar span{font-size:12px;color:var(--sky);font-weight:800;letter-spacing:.12em;display:block;margin-bottom:4px}
+.svc-bar strong{font-size:16px;font-weight:700;line-height:1.3;color:#fff}
+.svc-bar svg{width:20px;height:20px;flex:none;color:#7f91a5;transition:.3s}
+.svc-bar a:hover svg{color:var(--sky);transform:translateX(4px)}
+
+/* STANDARD */
+.standard{padding:140px 0 120px}
+.standard h2{font-size:clamp(32px,4.2vw,60px);max-width:1200px;margin-top:22px}
+.standard h2 mark{background:none;color:inherit;position:relative;z-index:0}
+.standard h2 mark::after{content:"";position:absolute;left:-.06em;right:-.06em;bottom:.06em;height:.34em;background:var(--sky-100);z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform 1s .4s cubic-bezier(.6,0,.2,1)}
+.standard.in h2 mark::after{transform:scaleX(1)}
+.std-grid{display:grid;grid-template-columns:1.1fr 1fr .85fr;gap:56px;margin-top:64px;padding-top:48px;border-top:1px solid var(--line);align-items:start}
+.std-grid p{color:var(--muted);font-size:17px}
+.std-grid .std-quote{font-size:22px;line-height:1.45;font-weight:700;color:var(--ink);position:relative;padding-left:56px}
+.std-quote svg{position:absolute;left:0;top:2px;width:36px;height:36px;color:var(--sky)}
+.std-list{list-style:none;display:grid;gap:14px}
+.std-list li{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink)}
+.std-list li i{width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--sky);display:grid;place-items:center;flex:none}
+.std-list li i svg{width:14px;height:14px}
+
+/* SERVICES */
+.services{background:var(--mist);padding:120px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:54px}
+.sec-head h2{font-size:clamp(34px,4.2vw,58px);margin-top:18px}
+.sec-head p{max-width:400px;color:var(--muted)}
+.bento{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:330px 330px;gap:20px}
+.card{position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--ink);color:#fff;display:flex;align-items:flex-end;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,22,0) 40%,rgba(11,16,22,.85));z-index:-1}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:26px 26px 26px 28px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.card .num{position:absolute;top:22px;left:24px;font-size:12px;font-weight:800;letter-spacing:.14em;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);padding:7px 13px;border-radius:100px}
+.card h3{color:#fff;font-size:clamp(19px,1.7vw,24px);font-weight:600;max-width:320px}
+.card .go{width:50px;height:50px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;flex:none;transition:.35s}
+.card .go svg{width:18px;height:18px}
+.card:hover .go{background:var(--sky);transform:rotate(-45deg)}
+.c1{grid-row:1/3}
+.c1 h3{font-size:clamp(24px,2.3vw,32px)}
+.c4{grid-column:2/4}
+.svc-note{margin-top:30px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border-radius:var(--r-md);padding:20px 20px 20px 30px;border:1px solid var(--line)}
+.svc-note p{font-weight:600;color:var(--ink)}
+
+/* EXPERIENCE */
+.exp{padding:140px 0}
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.exp-media{position:relative;padding-bottom:40px}
+.exp-media .main{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:888/1024;width:84%}
+.exp-media .main img{width:100%;height:100%;object-fit:cover}
+.exp-media .sub{position:absolute;right:0;bottom:0;width:44%;border-radius:var(--r-md);overflow:hidden;border:8px solid #fff;box-shadow:0 30px 60px -30px rgba(11,16,22,.5);aspect-ratio:1/1}
+.exp-media .sub img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;right:4%;top:6%;width:150px;height:150px;border-radius:50%;background:var(--sky);display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(11,16,22,.5)}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.badge text{font-family:var(--body);font-size:11px;font-weight:800;letter-spacing:.22em;fill:var(--ink)}
+.badge b{font-family:var(--head);font-size:38px;font-weight:600;color:var(--ink);line-height:1}
+.exp h2{font-size:clamp(32px,3.6vw,52px);margin:20px 0 24px}
+.exp p{color:var(--muted);font-size:18px;margin-bottom:30px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:40px}
+.checks div{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);font-weight:700;color:var(--ink)}
+.checks i{width:38px;height:38px;border-radius:10px;background:var(--sky-100);color:var(--sky-600);display:grid;place-items:center;flex:none}
+.checks i svg{width:19px;height:19px}
+
+/* INDUSTRIES */
+.ind{background:var(--ink);color:#fff;padding:130px 0;position:relative;overflow:hidden}
+.ind::before{content:"";position:absolute;right:-260px;bottom:-320px;width:760px;height:760px;background:radial-gradient(circle,rgba(110,161,214,.22),transparent 65%)}
+.ind .wrap{position:relative}
+.ind-top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
+.ind h2{color:#fff;font-size:clamp(32px,3.8vw,54px);margin-top:18px}
+.ind .eyebrow{color:var(--sky)}
+.ind-top p{color:#a9b7c6;font-size:18px}
+.ind-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tile{background:var(--ink-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--r-md);padding:26px 24px;display:flex;flex-direction:column;gap:44px;transition:background .35s,border-color .35s,transform .35s}
+.tile i{width:54px;height:54px;border-radius:16px;background:rgba(110,161,214,.12);color:var(--sky);display:grid;place-items:center;transition:.35s}
+.tile i svg{width:26px;height:26px}
+.tile b{font-size:18px;font-weight:700;line-height:1.3;transition:.35s}
+.tile:hover{background:var(--sky);border-color:var(--sky);transform:translateY(-6px)}
+.tile:hover i{background:var(--ink);color:var(--sky)}
+.tile:hover b{color:var(--ink)}
+
+/* BANNER */
+.banner{position:relative;padding:130px 0;background:#fff url(images/crew_cleaning_calgary_bg.jpg) right center/cover no-repeat}
+.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 30%,rgba(255,255,255,.75) 52%,rgba(255,255,255,0) 72%)}
+.banner .wrap{position:relative}
+.banner-box{max-width:640px}
+.banner h2{font-size:clamp(30px,3.6vw,50px);margin:20px 0 34px}
+.banner h2 span{color:var(--sky-600)}
+
+/* CONTACT */
+.contact{background:var(--mist);padding:130px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.contact h2{font-size:clamp(32px,3.6vw,52px);margin:20px 0 22px}
+.contact .lead{color:var(--muted);font-size:18px;margin-bottom:38px}
+.info{display:grid;gap:12px}
+.info > *{display:flex;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:16px 20px;transition:border-color .3s,transform .3s;line-height:1.35}
+.info a:hover{border-color:var(--sky);transform:translateX(6px)}
+.info i{width:48px;height:48px;border-radius:14px;background:var(--ink);color:var(--sky);display:grid;place-items:center;flex:none}
+.info i svg{width:22px;height:22px}
+.info small{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.info strong{font-size:17px;color:var(--ink)}
+.info .big strong{font-family:var(--head);font-size:24px;font-weight:600}
+form{background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:46px;position:relative;overflow:hidden}
+form::before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;background:radial-gradient(circle,rgba(110,161,214,.35),transparent 65%)}
+form h3{color:#fff;font-size:28px;margin-bottom:8px;position:relative}
+form > p{color:#a9b7c6;font-size:15px;margin-bottom:30px;position:relative}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:14px;position:relative}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#9fb0c2;margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:var(--ink-3);border:1px solid rgba(255,255,255,.1);border-radius:12px;color:#fff;padding:14px 16px;font:inherit;font-size:15px;outline:none;transition:border-color .25s,background .25s}
+.field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236ea1d6' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--sky);background:#222c38}
+form .btn{width:100%;justify-content:center;margin-top:10px;position:relative}
+
+/* FOOTER */
+footer{background:var(--ink);color:#a9b7c6}
+.f-cta{border-bottom:1px solid rgba(255,255,255,.1);padding:70px 0}
+.f-cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.f-cta h2{color:#fff;font-size:clamp(26px,3vw,42px);max-width:640px}
+.f-cta h2 a{color:var(--sky)}
+.f-grid{display:grid;grid-template-columns:1.4fr .7fr 1fr 1fr;gap:50px;padding:70px 0}
+.f-grid img{height:50px;width:auto;margin-bottom:22px}
+.f-grid h4{color:#fff;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.f-grid ul{list-style:none}
+.f-grid li{margin-bottom:10px}
+.f-grid a:hover{color:var(--sky)}
+.f-grid .ph{font-family:var(--head);font-size:22px;color:#fff;font-weight:600}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);padding:24px 0;font-size:14px}
+.f-bottom .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.f-bottom a{color:#fff}
+.f-bottom a:hover{color:var(--sky)}
+
+.mbar{display:none}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+@media (max-width:1100px){
+  nav,.h-phone{display:none}
+  .burger{display:block}
+  nav.open{display:block;position:absolute;top:100%;left:4vw;right:4vw;margin-top:8px}
+  nav.open ul{flex-direction:column;background:var(--ink);border-radius:var(--r-md);padding:12px}
+  nav.open a{color:#fff}
+  .hero-grid,.exp-grid,.contact-grid,.ind-top{grid-template-columns:1fr}
+  .hero-grid{gap:30px}
+  .hero-media{max-width:640px}
+  .svc-bar{grid-template-columns:1fr 1fr}
+  .svc-bar a{border-bottom:1px solid rgba(255,255,255,.12)}
+  .svc-bar a:nth-child(2){border-right:0}
+  .svc-bar a:nth-child(3){padding-left:0}
+  .std-grid{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:380px 300px 300px}
+  .c1{grid-row:1;grid-column:1/3}
+  .c4{grid-column:1/3}
+  .ind-grid{grid-template-columns:repeat(2,1fr)}
+  .exp-grid{gap:60px}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px;padding-bottom:62px}
+  .logo{width:150px;height:38px}.logo img{height:38px}
+  .h-right .btn{display:none}
+  .hero{padding-top:118px}
+  .live{font-size:12.5px}
+  .hero-facts{gap:22px}
+  .hero-facts b{font-size:21px}
+  .hero-facts div{font-size:12.5px}
+  .hero-media{padding:18px 0 34px}
+  .f-sched{right:6px;top:0}
+  .f-years{left:6px}
+  .f-years b{font-size:20px}
+  .rings{display:none}
+  .svc-bar{grid-template-columns:1fr;margin-top:46px}
+  .svc-bar a,.svc-bar a:first-child,.svc-bar a:nth-child(3){padding:20px 0;border-right:0}
+  .standard,.services,.exp,.ind,.contact{padding:84px 0}
+  .std-grid{grid-template-columns:1fr;gap:34px;margin-top:40px}
+  .checks{grid-template-columns:1fr}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:16px}
+  .bento{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:320px}
+  .c1,.c4{grid-column:auto;grid-row:auto}
+  .ind-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .tile{padding:20px 18px;gap:26px}
+  .tile b{font-size:15px}
+  .banner{padding:90px 0;background-position:72% center}
+  .banner::before{background:rgba(255,255,255,.88)}
+  .exp-media .main{width:100%}
+  .badge{width:116px;height:116px}
+  .badge b{font-size:28px}
+  .badge text{font-size:10px}
+  form{padding:30px 22px}
+  .f2{grid-template-columns:1fr;gap:0}
+  .f-grid{grid-template-columns:1fr}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:70}
+  .mbar a{padding:19px;text-align:center;font-weight:800}
+  .mbar a:first-child{background:var(--ink);color:#fff}
+  .mbar a:last-child{background:var(--sky);color:var(--ink)}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="CREW Commercial Cleaning Co.">
+      <img class="light" src="images/the-cleaning-crew-logo-white-med.png" alt="CREW Commercial Cleaning Co.">
+      <img class="dark" src="images/the-cleaning-crew-logo-xsm.png" alt="">
+    </a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="h-right">
+      <a class="h-phone" href="tel:8254251225"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Call the crew</small>825.425.1225</span></a>
+      <a class="btn btn-sky" href="#contact">Get a free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="live rv"><b></b>Services available 7 days a week, 24 hours a day</span>
+        <h1 class="rv d1">Commercial cleaning &amp; <span class="hl">disinfection<svg viewBox="0 0 400 20" preserveAspectRatio="none"><path d="M3 14 C 100 4, 260 2, 397 10"/></svg></span> services in Calgary</h1>
+        <p class="hero-lede rv d2"><strong>Looking for thorough, detailed, and reliable professional cleaning services?</strong> We deliver tailored commercial cleaning for a wide range of industries, carried out by a trained and skilled crew.</p>
+        <div class="hero-ctas rv d3">
+          <a class="btn btn-sky" href="#contact">Get a free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+          <a class="btn btn-ghost" href="tel:8254251225">Call 825.425.1225</a>
+        </div>
+        <div class="hero-facts rv d4">
+          <div><b>40<em>+</em></b>Years of<br>experience</div>
+          <div><b>24<em>/</em>7</b>Cleaning<br>availability</div>
+          <div><b>Local</b>Owned &amp;<br>operated</div>
+        </div>
+      </div>
+      <div class="hero-media rv d2">
+        <svg class="rings" viewBox="0 0 300 300" aria-hidden="true"><g>
+          <circle cx="150" cy="150" r="130" stroke-dasharray="580 237"/>
+          <circle cx="150" cy="150" r="100" stroke-dasharray="445 183"/>
+          <circle cx="150" cy="150" r="70" stroke-dasharray="310 130"/>
+        </g></svg>
+        <div class="hero-photo"><img src="images/crew-team.jpg" alt="The CREW commercial cleaning team in a Calgary office lobby"></div>
+        <div class="float f-sched"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></i><span>Customized schedules<small>Built around your hours</small></span></div>
+        <div class="float f-years"><span class="ring"><img src="images/the-cleaning-crew-icon-white.png" alt=""></span><span><b>40+ years</b><span>One of Calgary's most experienced</span></span></div>
+      </div>
+    </div>
+    <div class="svc-bar">
+      <a href="#services"><div><span>01</span><strong>Commercial Cleaning &amp; Janitorial</strong></div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="#services"><div><span>02</span><strong>Post-Construction Cleaning</strong></div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="#services"><div><span>03</span><strong>Junk Removal</strong></div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <a href="#services"><div><span>04</span><strong>Commercial Move-In &amp; Out</strong></div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- STANDARD -->
+<section class="standard" id="about">
+  <div class="wrap">
+    <span class="eyebrow rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>A crew of cleaning experts</span>
+    <h2 class="rv d1">Our standard of quality <mark>raises the bar.</mark></h2>
+    <div class="std-grid">
+      <p class="rv">Our mission is to be Calgary's leading commercial cleaning provider through specialized services. We build consistent cleaning programs your business can count on, covering janitorial, post-construction, junk removal and move-in or move-out cleaning.</p>
+      <p class="std-quote rv d1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 18v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6H4zm9 0v-5c0-4 2-7 6-8l1 2c-2 1-3 3-3 5h3v6h-7z"/></svg>We want to provide the best commercial cleaning services in Calgary.</p>
+      <div class="rv d2">
+        <ul class="std-list">
+          <li><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 8.5l3 3 7-7"/></svg></i>Consistent cleaning programs</li>
+          <li><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 8.5l3 3 7-7"/></svg></i>Trained, skilled team</li>
+          <li><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 8.5l3 3 7-7"/></svg></i>Competitive pricing</li>
+        </ul>
+        <a class="btn btn-ink" href="#services" style="margin-top:28px">View all services <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Customized cleaning services</span>
+        <h2 class="rv d1">How can we help?</h2>
+      </div>
+      <p class="rv d2">Every service is tailored to your building, your industry and the hours your business keeps.</p>
+    </div>
+    <div class="bento">
+      <a href="#contact" class="card c1 rv"><img src="images/commercial-janitorial-in-calgary.jpg" alt="Commercial janitorial cleaning in Calgary" loading="lazy"><span class="num">01</span><div class="card-body"><h3>Commercial Cleaning &amp; Janitorial Services</h3><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+      <a href="#contact" class="card c2 rv d1"><img src="images/svc-post-construction.jpg" alt="Post-construction cleaning of a new office" loading="lazy" style="object-position:center 35%"><span class="num">02</span><div class="card-body"><h3>Post-Construction Cleaning</h3><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+      <a href="#contact" class="card c3 rv d2"><img src="images/svc-junk-removal.jpg" alt="Commercial junk removal of old office furniture" loading="lazy" style="object-position:center 45%"><span class="num">03</span><div class="card-body"><h3>Junk Removal</h3><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+      <a href="#contact" class="card c4 rv d3"><img src="images/svc-move-in-out.jpg" alt="Commercial move-out floor cleaning in a downtown Calgary office" loading="lazy" style="object-position:center 50%"><span class="num">04</span><div class="card-body"><h3>Commercial Move-In and Out Cleaning</h3><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+    </div>
+    <div class="svc-note rv">
+      <p>Not sure which service fits your space? Tell us about it and we will build a program around it.</p>
+      <a class="btn btn-ink" href="#contact">Get a free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp">
+  <div class="wrap exp-grid">
+    <div class="exp-media rv">
+      <div class="main"><img src="images/janitorial-cart.jpg" alt="Fully stocked janitorial cart in a commercial building lobby" loading="lazy"></div>
+      <div class="sub"><img src="images/svc-post-construction.jpg" alt="" loading="lazy" style="object-position:center 35%"></div>
+      <div class="badge">
+        <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="cp" d="M75 75 m-58 0 a58 58 0 1 1 116 0 a58 58 0 1 1 -116 0"/></defs><text><textPath href="#cp">LOCALLY OWNED &#8226; YEARS OF EXPERIENCE &#8226;</textPath></text></svg>
+        <b>40+</b>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>The Cleaning Crew</span>
+      <h2 class="rv d1">One of Calgary's most experienced cleaning companies</h2>
+      <p class="rv d2">We are a locally owned company with over 40 years of experience, and we run like a family business. Hard work and integrity are at the heart of everything our crew does.</p>
+      <div class="checks rv d3">
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></i>Locally owned</div>
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.5-4 3.3-6 6.5-6s6 2 6.5 6M15 14.5c3 0 5.5 1.5 6 5"/></svg></i>Family business</div>
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></svg></i>Hard work</div>
+        <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg></i>Integrity</div>
+      </div>
+      <a class="btn btn-ink rv d4" href="#about">Learn about us <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="ind">
+  <div class="wrap">
+    <div class="ind-top">
+      <div>
+        <span class="eyebrow rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Industries</span>
+        <h2 class="rv d1">Some of the industries we serve include:</h2>
+      </div>
+      <p class="rv d2">We invest in hiring the right people, because great people lead to quality work and the kind of customer service our clients count on.</p>
+    </div>
+    <div class="ind-grid">
+      <div class="tile rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3v8a2 2 0 0 1-4 0V3M5 3v18M17 21V3c-2.5 1-4 4-4 8h4"/></svg></i><b>Restaurants</b></div>
+      <div class="tile rv d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg></i><b>Office Buildings</b></div>
+      <div class="tile rv d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7v10M3 9.5v5M18 7v10M21 9.5v5M6 12h12"/></svg></i><b>Fitness Facilities</b></div>
+      <div class="tile rv d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg></i><b>Financial Institutions</b></div>
+      <div class="tile rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></i><b>Dental &amp; Medical Facilities</b></div>
+      <div class="tile rv d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21V10l5 3V10l5 3V10l5 3V4h3v17z"/></svg></i><b>Industrial Buildings</b></div>
+      <div class="tile rv d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v3M8 9a4 4 0 0 1 8 0M4 9h16M6 9v9M10 9v9M14 9v9M18 9v9M3 21h18M4 18h16"/></svg></i><b>Government Facilities</b></div>
+      <div class="tile rv d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17h18M5 17a7 7 0 0 1 14 0M12 6v4M9 7.5V11M15 7.5V11M2 20h20"/></svg></i><b>Construction Sites</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="banner">
+  <div class="wrap">
+    <div class="banner-box">
+      <span class="eyebrow rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Get the crew working for you</span>
+      <h2 class="rv d1">CREW Cleaning Co. is locally owned and operated with over <span>40 years</span> of experience.</h2>
+      <a class="btn btn-ink rv d2" href="#contact">Get a free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div id="faq">
+      <span class="eyebrow rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Contact us</span>
+      <h2 class="rv d1">Reliable cleaning services for every industry.</h2>
+      <p class="lead rv d2">Businesses put cleanliness first to protect the health and safety of everyone inside. We offer competitive pricing and build a cleaning schedule that fits your business hours.</p>
+      <div class="info">
+        <a class="big rv" href="tel:8254251225"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span><small>Call us</small><strong>825.425.1225</strong></span></a>
+        <div class="rv d1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span><small>Location</small><strong>Calgary, Alberta</strong></span></div>
+        <div class="rv d2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><small>Office hours</small><strong>Monday - Friday: 8:00AM - 4:00PM</strong></span></div>
+        <div class="rv d3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg></i><span><small>Cleaning services</small><strong>7 days a week, 24 hours a day</strong></span></div>
+      </div>
+    </div>
+    <form class="rv d1" onsubmit="event.preventDefault();this.querySelector('.btn').firstChild.textContent='Thanks, we will be in touch ';">
+      <h3>Get a free quote</h3>
+      <p>Tell us about your space and the crew will get back to you.</p>
+      <div class="f2">
+        <div class="field"><label for="n">Name</label><input id="n" required></div>
+        <div class="field"><label for="c">Company</label><input id="c"></div>
+      </div>
+      <div class="f2">
+        <div class="field"><label for="p">Phone</label><input id="p" type="tel" required></div>
+        <div class="field"><label for="e">Email</label><input id="e" type="email"></div>
+      </div>
+      <div class="field"><label for="s">Service</label>
+        <select id="s"><option>Commercial Cleaning &amp; Janitorial Services</option><option>Post-Construction Cleaning</option><option>Junk Removal</option><option>Commercial Move-In and Out Cleaning</option></select>
+      </div>
+      <div class="field"><label for="m">About your space</label><textarea id="m" rows="4"></textarea></div>
+      <button class="btn btn-sky" type="submit">Request my free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="f-cta">
+    <div class="wrap">
+      <h2>Get the crew working for you. <a href="tel:8254251225">Call 825.425.1225</a></h2>
+      <a class="btn btn-sky" href="#contact">Get a free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+    </div>
+  </div>
+  <div class="wrap f-grid">
+    <div>
+      <img src="images/the-cleaning-crew-logo-white-med.png" alt="CREW Commercial Cleaning Co.">
+      <p style="max-width:340px">Commercial cleaning and disinfection services in Calgary. Locally owned and operated with over 40 years of experience.</p>
+    </div>
+    <div>
+      <h4>Menu</h4>
+      <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Location</h4>
+      <p style="margin-bottom:24px">Calgary, Alberta</p>
+      <h4>Call</h4>
+      <a class="ph" href="tel:8254251225">825.425.1225</a>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p>Monday - Friday: 8:00AM - 4:00PM</p>
+      <p style="margin-top:8px">Services available 7 days a week, 24 hours a day.</p>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <div class="wrap">
+      <span>&copy; 2026 Crew Commercial Cleaning Co. &middot; <a href="#">Privacy Policy</a></span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:8254251225">Call now</a><a href="#contact">Free quote</a></div>
+
+<script>
+const hdr=document.getElementById('hdr');
+const onScroll=()=>hdr.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv,.standard').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
