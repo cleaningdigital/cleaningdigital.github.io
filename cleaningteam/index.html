@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team Ongoing Cleaning Services | Green Cleaning | Edmonton Metropolitan Area, AB</title>
+<meta name="description" content="Team Ongoing Cleaning Services is committed to providing top quality janitorial services while incorporating green cleaning products and techniques to achieve a healthier workplace environment for its customers.">
+<meta name="theme-color" content="#173E6E">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2C6DB4;        /* duster-blue dress in the logo */
+  --navy:#173E6E;        /* deep uniform blue */
+  --navy-2:#0F2C52;
+  --butter:#F3EA8C;      /* apron yellow */
+  --butter-soft:#FBF7CF;
+  --mist:#E7F1FA;        /* cart blue */
+  --lime:#8DBB2F;        /* feather duster */
+  --ink:#23252B;
+  --muted:#5A6272;
+  --white:#FFFFFF;
+  --serif:"Young Serif",Georgia,"Times New Roman",serif;
+  --sans:"Albert Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --wrap:1220px;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;z-index:100;border-radius:8px}
+.skip:focus{left:12px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;text-decoration:none;padding:15px 26px;border-radius:999px;border:2px solid transparent;transition:background .25s,color .25s,transform .25s}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--navy)}
+.btn-butter{background:var(--butter);color:var(--navy)}
+.btn-butter:hover{background:#fff}
+.btn-line{border-color:currentColor;color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn svg{width:18px;height:18px}
+
+/* Apron hem — scalloped edge used as the page's signature divider */
+.hem{height:16px;background:radial-gradient(circle at 50% 0,var(--hem) 15px,transparent 15.5px) 0 0/32px 16px repeat-x;position:relative;z-index:2}
+.hem-up{height:16px;background:radial-gradient(circle at 50% 100%,var(--hem) 15px,transparent 15.5px) 0 0/32px 16px repeat-x;position:relative;z-index:2}
+
+/* Top strip */
+.strip{background:var(--navy-2);color:#DCE8F6;font-size:14px}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px;flex-wrap:wrap}
+.strip a{text-decoration:none}
+.strip a:hover{color:#fff;text-decoration:underline}
+.strip .promo b{color:var(--butter);font-weight:600}
+.strip .reach{display:flex;gap:22px}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid #E3EAF3}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:rgba(255,255,255,.94)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:62px;width:auto}
+.brand .wm{display:flex;flex-direction:column;line-height:1}
+.brand .wm strong{font-family:var(--serif);font-weight:400;font-size:25px;color:var(--navy);letter-spacing:.01em}
+.brand .wm span{font-size:13.5px;color:var(--blue);font-weight:600;margin-top:5px;letter-spacing:.02em}
+.menu{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.menu a{display:block;text-decoration:none;font-weight:500;padding:10px 14px;border-radius:999px;color:var(--ink);transition:background .2s}
+.menu a:hover{background:var(--mist)}
+.menu a[aria-current]{color:var(--blue)}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;border-radius:50%;cursor:pointer;color:var(--navy)}
+.burger svg{width:26px;height:26px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#fff 60%,var(--mist) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 90px}
+.hero .ask{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--blue);font-size:17px;margin-bottom:22px}
+.hero .ask img{height:38px;width:auto}
+.hero h1{font-size:clamp(42px,5.4vw,74px);color:var(--navy)}
+.hero h1 .amp{font-family:var(--serif);color:var(--blue)}
+.hero .lede{max-width:52ch;margin-top:24px;font-size:18.5px;color:var(--muted)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px;align-items:center}
+.hero .call{display:flex;flex-direction:column;line-height:1.25;text-decoration:none;padding:6px 4px}
+.hero .call small{font-size:13.5px;color:var(--muted)}
+.hero .call b{font-size:20px;color:var(--navy)}
+.hero .call:hover b{color:var(--blue)}
+
+.shot{position:relative;justify-self:end;width:100%;max-width:560px}
+.shot .frame{position:relative;border-radius:280px 280px 0 0;overflow:hidden;aspect-ratio:4/4.6;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 15px) no-repeat,radial-gradient(circle 15px at 50% 0,#000 97%,#0000) bottom/30px 15px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 15px) no-repeat,radial-gradient(circle 15px at 50% 0,#000 97%,#0000) bottom/30px 15px repeat-x;
+  background:var(--mist)}
+.shot .frame img{width:100%;height:100%;object-fit:cover;object-position:40% 60%;clip-path:inset(0 100% 0 0);animation:reveal 1.5s cubic-bezier(.7,0,.25,1) .35s forwards}
+.squeegee{position:absolute;top:-4%;bottom:-4%;left:0;width:22px;border-radius:12px;background:linear-gradient(90deg,var(--navy),var(--blue) 45%,#7FAEE3 55%,var(--blue));box-shadow:0 0 0 4px rgba(255,255,255,.6);animation:sweep 1.5s cubic-bezier(.7,0,.25,1) .35s forwards;z-index:3}
+.squeegee::after{content:"";position:absolute;left:50%;top:50%;width:90px;height:8px;background:var(--navy);border-radius:4px;transform:translate(-100%,-50%)}
+@keyframes reveal{to{clip-path:inset(0 0 0 0)}}
+@keyframes sweep{0%{left:-22px;opacity:1}88%{opacity:1}100%{left:100%;opacity:0}}
+.shot .apron{position:absolute;left:-34px;bottom:58px;background:var(--butter);color:var(--navy);padding:18px 22px 22px;border-radius:18px 18px 4px 18px;max-width:230px;box-shadow:0 18px 40px -18px rgba(23,62,110,.45);z-index:4}
+.shot .apron b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1}
+.shot .apron span{font-size:14.5px;font-weight:500}
+.seal{position:absolute;right:-26px;top:22px;width:150px;height:150px;z-index:4}
+.seal .ring{position:absolute;inset:0;background:#fff;border-radius:50%;box-shadow:0 14px 30px -14px rgba(23,62,110,.55);animation:spin 26s linear infinite}
+.seal .ring text{font:600 11.4px var(--sans);letter-spacing:.14em;fill:var(--navy)}
+.seal .core{position:absolute;inset:28px;border-radius:50%;background:var(--mist);display:grid;place-items:center}
+.seal .core img{width:76%;height:auto}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Sparkle drift in hero background (subtle) */
+.sparkles{position:absolute;inset:0;pointer-events:none;z-index:0}
+.sparkles span{position:absolute;width:var(--s);height:var(--s);background:radial-gradient(circle at 35% 35%,#fff,rgba(255,255,255,.2) 60%,transparent 62%),radial-gradient(circle,rgba(44,109,180,.18),transparent 70%);border-radius:50%;border:1px solid rgba(44,109,180,.18);animation:float var(--d) ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-26px)}}
+.hero .wrap{position:relative;z-index:1}
+
+/* Credentials band */
+.creds{background:var(--butter);--hem:var(--butter)}
+.creds .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:30px 0 34px;flex-wrap:wrap}
+.creds h2{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--navy);max-width:11ch;line-height:1.25}
+.creds ul{display:flex;align-items:center;gap:8px 30px;list-style:none;margin:0;padding:0;flex-wrap:wrap;flex:1;justify-content:center}
+.creds li{font-family:var(--serif);font-size:clamp(26px,3vw,38px);color:var(--navy);display:flex;align-items:center;gap:30px}
+.creds li+li::before{content:"";width:14px;height:14px;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10C6 9 9 6 10 0z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10C6 9 9 6 10 0z'/%3E%3C/svg%3E") center/contain no-repeat}
+.creds .bbb{height:78px;width:auto}
+
+/* About */
+.about{padding:110px 0 120px;background:#fff}
+.about-panel{position:relative;background:var(--mist);border-radius:44px;display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center;padding:70px 64px 70px 56px;overflow:hidden}
+.about-panel::before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:2px dashed rgba(44,109,180,.28)}
+.about-panel::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(243,234,140,.55),transparent 70%)}
+.about-art{position:relative;z-index:1;max-width:460px;width:100%;justify-self:center}
+.about-art .arch{border-radius:230px 230px 0 0;overflow:hidden;aspect-ratio:3/3.7;background:#fff;
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 15px) no-repeat,radial-gradient(circle 15px at 50% 0,#000 97%,#0000) bottom/30px 15px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 15px) no-repeat,radial-gradient(circle 15px at 50% 0,#000 97%,#0000) bottom/30px 15px repeat-x}
+.about-art .arch img{width:100%;height:100%;object-fit:cover}
+.about-art .outline{position:absolute;inset:-14px -14px 22px 14px;border:2px solid var(--blue);border-radius:244px 244px 18px 18px;z-index:-1}
+.years-badge{position:absolute;right:-30px;bottom:56px;width:178px;height:178px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 22px 40px -18px rgba(15,44,82,.7);outline:8px solid var(--mist)}
+.years-badge b{display:block;font-family:var(--serif);font-weight:400;font-size:66px;line-height:.9;color:var(--butter)}
+.years-badge .cap{display:block;font-size:13.5px;font-weight:600;line-height:1.3;margin-top:6px;padding:0 22px}
+.mascot-tag{position:absolute;left:-26px;top:40px;display:flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 18px 8px 8px;box-shadow:0 14px 28px -16px rgba(23,62,110,.55);font-weight:600;font-size:14.5px;color:var(--navy)}
+.mascot-tag img{width:42px;height:42px;object-fit:contain;background:var(--butter);border-radius:50%;padding:3px}
+.about-copy{position:relative;z-index:1}
+.about-copy h2{font-size:clamp(34px,3.8vw,52px);color:var(--navy);max-width:16ch}
+.about-copy .lead{font-family:var(--serif);font-size:clamp(20px,1.9vw,24px);line-height:1.45;color:var(--blue);margin-top:22px}
+.about-copy p.body{margin-top:16px;color:var(--muted);font-size:17px;max-width:58ch}
+.about-copy .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.about-copy .fact{background:#fff;border-radius:20px 20px 20px 4px;padding:20px 18px 18px;border-bottom:4px solid var(--butter)}
+.about-copy .fact .ic{width:44px;height:44px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--blue);margin-bottom:12px}
+.about-copy .fact .ic svg{width:22px;height:22px}
+.about-copy .fact:nth-child(3) .ic{color:var(--lime)}
+.about-copy .fact b{display:block;font-size:16px;color:var(--navy)}
+.about-copy .fact span{display:block;font-size:14px;color:var(--muted);line-height:1.45;margin-top:4px}
+
+/* Industries — directory */
+.industries{background:var(--navy);color:#fff;--hem:#fff;position:relative}
+.industries .wrap{padding:100px 0 120px}
+.ind-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
+.ind-head h2{font-size:clamp(36px,4.4vw,60px);max-width:15ch}
+.ind-head p{max-width:40ch;color:#BFD3EC}
+.ind-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ind-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.18)}
+.ind-list li{border-bottom:1px solid rgba(255,255,255,.18)}
+.ind-list button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 6px;font-family:var(--serif);font-size:clamp(24px,2.5vw,34px);color:#9DB8DA;transition:color .3s,padding .3s}
+.ind-list button .dot{width:14px;height:14px;border-radius:50%;border:2px solid currentColor;flex:none;transition:background .3s,transform .3s}
+.ind-list button:hover,.ind-list button[aria-selected="true"]{color:#fff;padding-left:16px}
+.ind-list button[aria-selected="true"] .dot{background:var(--butter);border-color:var(--butter);transform:scale(1.25)}
+.ind-list button:focus-visible{outline:3px solid var(--butter);outline-offset:-3px}
+.ind-thumb{display:none}
+.ind-view{position:sticky;top:120px}
+.ind-view .pane{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--navy-2)}
+.ind-view .pane img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s ease,transform 1.2s ease}
+.ind-view .pane img.on{opacity:1;transform:scale(1)}
+.ind-view .tag{position:absolute;left:18px;bottom:18px;background:var(--butter);color:var(--navy);font-weight:700;padding:9px 16px;border-radius:999px;font-size:15px;z-index:2}
+.ind-view .more{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:16px;flex-wrap:wrap}
+.ind-view .more p{color:#BFD3EC;font-size:15.5px}
+.industries .btn-line{color:#fff}
+.industries .btn-line:hover{background:#fff;color:var(--navy);border-color:#fff}
+
+/* Work order checklist */
+.offer{padding:120px 0;background:#fff}
+.offer .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+.offer h2{font-size:clamp(36px,4.2vw,58px);color:var(--navy)}
+.offer .intro p{margin-top:20px;color:var(--muted);max-width:42ch;font-size:18px}
+.offer .intro p strong{color:var(--navy)}
+.offer .intro .btn{margin-top:30px}
+.sheet{position:relative;background:#fff;border:2px solid var(--navy);border-radius:6px;padding:0;box-shadow:14px 14px 0 var(--mist);transform:rotate(-.6deg)}
+.sheet::before{content:"";position:absolute;top:-16px;left:50%;transform:translateX(-50%);width:120px;height:30px;background:var(--navy);border-radius:8px 8px 14px 14px}
+.sheet header{display:flex;justify-content:space-between;align-items:center;padding:30px 30px 18px;border-bottom:2px solid var(--navy);gap:14px}
+.sheet header b{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--navy)}
+.sheet header span{font-size:14px;color:var(--muted);text-align:right}
+.sheet header img{height:52px;width:auto}
+.sheet ul{list-style:none;margin:0;padding:10px 30px 18px}
+.sheet li{display:flex;gap:16px;align-items:flex-start;padding:13px 0;border-bottom:1px dashed #C8D4E4;font-size:16.5px}
+.sheet li:last-child{border-bottom:0}
+.box{flex:none;width:26px;height:26px;border:2px solid var(--navy);border-radius:5px;position:relative;margin-top:1px;background:#fff}
+.box svg{position:absolute;inset:-6px -4px -2px -2px;width:34px;height:34px;stroke:var(--blue);stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;transition:stroke-dashoffset .45s ease}
+.sheet.done li .box svg{stroke-dashoffset:0}
+.sheet li:nth-child(2) .box svg{transition-delay:.18s}.sheet li:nth-child(3) .box svg{transition-delay:.36s}.sheet li:nth-child(4) .box svg{transition-delay:.54s}.sheet li:nth-child(5) .box svg{transition-delay:.72s}.sheet li:nth-child(6) .box svg{transition-delay:.9s}.sheet li:nth-child(7) .box svg{transition-delay:1.08s}.sheet li:nth-child(8) .box svg{transition-delay:1.26s}
+.sheet footer{display:flex;justify-content:space-between;gap:14px;padding:16px 30px 24px;border-top:2px solid var(--navy);font-size:14px;color:var(--muted);flex-wrap:wrap}
+.sheet footer b{color:var(--navy)}
+
+/* Green cleaning */
+.green{background:var(--mist);--hem:var(--mist);position:relative;overflow:hidden}
+.green .wrap{display:grid;grid-template-columns:auto 1fr 1fr;gap:56px;align-items:center;padding:96px 0}
+.green .seal-lg{width:240px;transform:rotate(-8deg);filter:drop-shadow(0 18px 24px rgba(23,62,110,.18))}
+.green h2{font-size:clamp(32px,3.6vw,48px);color:var(--navy)}
+.green .leaf{display:inline-block;width:.8em;height:.8em;background:var(--lime);border-radius:0 70% 0 70%;margin-left:.15em;vertical-align:.02em}
+.green ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.green li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
+.green li svg{flex:none;width:28px;height:28px;color:var(--lime);margin-top:-1px}
+
+/* Testimonials */
+.voices{padding:120px 0;background:#fff}
+.voices .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.voices h2{font-size:clamp(36px,4.4vw,60px);color:var(--navy);max-width:13ch}
+.stars{display:flex;gap:4px;color:#E7B820}
+.stars svg{width:24px;height:24px}
+.v-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.v-tabs button{font:600 15px var(--sans);padding:11px 18px;border-radius:999px;border:2px solid #D2DDEB;background:#fff;color:var(--navy);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.v-tabs button:hover{border-color:var(--blue)}
+.v-tabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.v-panel{display:grid;grid-template-columns:120px 1fr;gap:34px;align-items:start;background:var(--butter-soft);border-radius:28px;padding:48px 52px}
+.v-panel[hidden]{display:none}
+.v-panel .q{font-family:var(--serif);font-size:140px;line-height:.7;color:var(--blue)}
+.v-panel blockquote{margin:0;font-family:var(--serif);font-size:clamp(21px,2.1vw,28px);line-height:1.45;color:var(--navy);max-width:56ch}
+.v-panel cite{display:block;margin-top:24px;font-style:normal;font-weight:600;color:var(--ink)}
+.v-panel cite span{display:block;font-weight:400;color:var(--muted);font-size:15px}
+.v-panel.show{animation:fadein .45s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Coupon + contact */
+.deal{background:var(--navy);color:#fff;--hem:#fff}
+.deal .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:100px 0 110px}
+.deal h2{font-size:clamp(36px,4.4vw,58px)}
+.deal .copy p{color:#BFD3EC;margin-top:18px;max-width:44ch;font-size:18px}
+.deal .lines{margin-top:34px;display:grid;gap:14px}
+.deal .lines a{display:flex;align-items:center;gap:16px;text-decoration:none;font-size:19px;font-weight:600}
+.deal .lines a span.i{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s}
+.deal .lines a:hover span.i{background:var(--blue)}
+.deal .lines svg{width:22px;height:22px}
+.deal .lines small{display:block;font-weight:400;font-size:14px;color:#9DB8DA}
+.coupon{position:relative;background:var(--butter);color:var(--navy);border-radius:22px;padding:44px 44px 40px;transform:rotate(1.4deg);
+  -webkit-mask:radial-gradient(circle 20px at 0 72%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 20px at 100% 72%,#0000 98%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 20px at 0 72%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 20px at 100% 72%,#0000 98%,#000) right/51% 100% no-repeat}
+.coupon .top{display:flex;justify-content:space-between;align-items:start;gap:16px}
+.coupon .top p{font-weight:700;font-size:17px;max-width:20ch}
+.coupon .top img{height:70px;width:auto}
+.coupon .pct{font-family:var(--serif);font-size:clamp(96px,11vw,150px);line-height:.9;margin-top:18px;display:flex;align-items:flex-start}
+.coupon .pct small{font-size:.32em;margin-left:10px;line-height:1.1;margin-top:.25em}
+.coupon .cut{border-top:3px dashed rgba(23,62,110,.45);margin:26px -10px 22px}
+.coupon .bot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.coupon .bot span{font-size:14px;font-weight:500}
+
+/* Footer */
+footer.site{background:var(--navy-2);color:#C7D6EA;font-size:15.5px}
+footer.site .wrap{padding:72px 0 28px}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.12)}
+.f-brand{display:flex;gap:16px;align-items:center}
+.f-brand .badge{background:#fff;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;flex:none}
+.f-brand .badge img{height:72px;width:auto}
+.f-brand strong{font-family:var(--serif);font-weight:400;font-size:24px;color:#fff;display:block;line-height:1.1}
+.f-brand span{font-size:14.5px;display:block;margin-top:6px}
+footer.site h3{font-family:var(--sans);font-size:16px;font-weight:700;color:#fff;margin-bottom:16px}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer.site a{text-decoration:none}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.f-bottom{display:flex;justify-content:space-between;gap:16px;padding-top:24px;font-size:14px;flex-wrap:wrap}
+.f-bottom a{color:var(--butter)}
+
+/* Responsive */
+@media (max-width:1080px){
+  .menu{display:none}
+  .burger{display:inline-grid;place-items:center}
+  .menu.open{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;padding:12px 24px 22px;border-bottom:1px solid #E3EAF3;box-shadow:0 20px 30px -20px rgba(0,0,0,.25)}
+  .menu.open a{padding:14px 10px;border-radius:10px;font-size:18px}
+  .about-panel,.hero .wrap,.offer .wrap,.deal .wrap,.ind-grid{grid-template-columns:1fr}
+  .shot{justify-self:center}
+  .green .wrap{grid-template-columns:1fr;gap:34px}
+  .green .seal-lg{width:170px}
+  .about-copy .facts{grid-template-columns:repeat(3,1fr)}
+  .f-top{grid-template-columns:1fr 1fr}
+  .f-top>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+  .ind-view{display:none}
+  .ind-list button{font-size:26px}
+  .ind-thumb{display:block;border-radius:14px;overflow:hidden;aspect-ratio:16/10;margin:0 0 18px}
+  .ind-thumb img{width:100%;height:100%;object-fit:cover}
+  .ind-list li .ind-thumb{max-height:0;margin:0;transition:max-height .5s ease, margin .5s ease}
+  .ind-list li.open .ind-thumb{max-height:400px;margin:0 0 20px}
+  .ind-mobile-more{display:block!important;margin-top:28px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .strip .promo{width:100%;text-align:center;padding-top:8px}
+  .strip .reach{width:100%;justify-content:center;padding-bottom:8px;gap:16px;font-size:13px}
+  .nav{min-height:72px}
+  .brand img{height:50px}
+  .brand .wm strong{font-size:20px}
+  .brand .wm span{font-size:12px}
+  .nav-cta .btn{display:none}
+  .hero .wrap{padding:48px 0 70px;gap:44px}
+  .seal{width:112px;height:112px;right:-6px;top:6px}
+  .seal .ring text{font-size:11.6px}
+  .shot .apron{left:-6px;bottom:34px;max-width:200px}
+  .about,.offer,.voices{padding:84px 0}
+  .about-panel{padding:44px 22px 30px;border-radius:30px;gap:52px}
+  .about-copy .facts{grid-template-columns:1fr}
+  .years-badge{width:136px;height:136px;right:-6px;bottom:40px}
+  .years-badge b{font-size:50px}
+  .years-badge .cap{font-size:12px;padding:0 16px}
+  .mascot-tag{left:-6px;top:22px}
+  .about-art .outline{inset:-10px -8px 20px 8px}
+  .sheet{transform:none;box-shadow:8px 8px 0 var(--mist)}
+  .sheet header,.sheet ul,.sheet footer{padding-left:20px;padding-right:20px}
+  .sheet header img{display:none}
+  .v-panel{grid-template-columns:1fr;padding:32px 26px;gap:8px}
+  .v-panel .q{font-size:90px;height:52px}
+  .coupon{padding:34px 28px;transform:none}
+  .creds .wrap{justify-content:center;text-align:center}
+  .creds h2{max-width:none}
+  .creds li{gap:16px}
+  .creds li+li::before{display:none}
+  .creds ul{gap:6px 16px}
+  .f-top{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .shot .frame img{clip-path:none}
+  .squeegee{display:none}
+  .box svg{stroke-dashoffset:0}
+}
+
+/* ===== Rich pass ===== */
+body{background:#fff}
+h1,h2{letter-spacing:-.02em}
+.btn{box-shadow:0 10px 24px -14px rgba(23,62,110,.7);position:relative;overflow:hidden}
+.btn-primary{background:linear-gradient(180deg,#3479C4,#2563A8)}
+.btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease}
+.btn-primary:hover::after{transform:translateX(120%)}
+.btn-line{box-shadow:none}
+.brand img{height:70px}
+.brand .wm strong{font-size:27px}
+
+.hero{background:linear-gradient(180deg,#fff 0%,#F6FAFE 55%,var(--mist) 100%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(44,109,180,.16) 1.2px,transparent 1.3px);background-size:26px 26px;-webkit-mask:radial-gradient(ellipse 60% 70% at 78% 40%,#000 0,transparent 70%);mask:radial-gradient(ellipse 60% 70% at 78% 40%,#000 0,transparent 70%);z-index:0}
+.hero-glow{position:absolute;width:620px;height:620px;right:-120px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(243,234,140,.55),rgba(243,234,140,0) 65%);z-index:0}
+.hero .wrap{padding:86px 0 110px;grid-template-columns:1fr 1fr;gap:72px}
+.hero h1{font-size:clamp(46px,5.8vw,82px);line-height:1.02}
+.shot{max-width:600px}
+.shot .frame{box-shadow:0 40px 80px -40px rgba(15,44,82,.55);z-index:2}
+.shot .frame img{object-position:50% 55%}
+.arch-back{position:absolute;inset:34px -30px -26px 30px;border-radius:300px 300px 26px 26px;background:var(--butter);z-index:1}
+.arch-line{position:absolute;inset:-16px 18px 40px -18px;border-radius:300px 300px 0 0;border:2px solid rgba(44,109,180,.45);z-index:0}
+.review-chip{position:absolute;left:-54px;bottom:70px;margin:0;z-index:4;width:250px;padding:18px 20px 16px;border-radius:20px;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.9);box-shadow:0 24px 50px -24px rgba(15,44,82,.55)}
+.review-chip .mini-stars{color:#E7B820;letter-spacing:2px;font-size:15px}
+.review-chip blockquote{margin:6px 0 8px;font-family:var(--serif);font-size:18px;line-height:1.3;color:var(--navy)}
+.review-chip figcaption{font-size:13px;color:var(--muted);font-weight:600}
+.seal{z-index:5}
+
+.creds .wrap{padding:34px 0 38px}
+.creds ul{gap:14px}
+.creds li{background:rgba(255,255,255,.55);border:1px solid rgba(23,62,110,.12);border-radius:999px;padding:8px 22px 8px 8px;gap:12px;font-size:clamp(22px,2.3vw,30px)}
+.creds li+li::before{display:none}
+.creds .ci{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--butter);display:grid;place-items:center;flex:none}
+.creds .ci svg{width:22px;height:22px}
+
+.about-panel{box-shadow:inset 0 0 0 1px rgba(44,109,180,.08)}
+.about-art .arch{box-shadow:0 30px 60px -30px rgba(15,44,82,.5)}
+
+.industries{background:radial-gradient(ellipse 80% 60% at 85% 10%,#1F4D86 0,transparent 60%),var(--navy)}
+.ind-view .pane{aspect-ratio:4/3.1;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);outline:1px solid rgba(255,255,255,.12);outline-offset:10px}
+.ind-view .pane::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(10,30,58,.65));z-index:1}
+.ind-view .tag{left:24px;bottom:22px;font-size:16px;padding:11px 20px}
+
+.offer{background:linear-gradient(180deg,#fff,#F7FAFD)}
+.sheet-stage{position:relative;padding:40px 0 40px 70px}
+.stage-photo{position:absolute;left:0;top:0;bottom:0;width:62%;border-radius:200px 200px 24px 24px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(15,44,82,.6)}
+.stage-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.stage-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,62,110,.05),rgba(23,62,110,.35))}
+.sheet{box-shadow:0 34px 70px -34px rgba(15,44,82,.55);margin-left:auto;max-width:560px;border-width:0;border-radius:14px;outline:2px solid var(--navy);outline-offset:-2px}
+
+.green{background:linear-gradient(135deg,var(--mist),#F2F8EA)}
+
+.v-stage{position:relative}
+.v-panel{padding-right:310px;background:linear-gradient(135deg,var(--butter-soft),#FFF9DB);box-shadow:0 30px 60px -40px rgba(120,100,20,.45)}
+.v-mascot{position:absolute;right:28px;bottom:-10px;height:300px;width:auto;z-index:2;filter:drop-shadow(0 18px 20px rgba(23,62,110,.25));pointer-events:none}
+
+.deal{position:relative;overflow:hidden;background:var(--navy-2)}
+.deal-bg{position:absolute;inset:0;z-index:0}
+.deal-bg img{width:100%;height:100%;object-fit:cover;opacity:.32}
+.deal-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,44,82,.97) 0%,rgba(15,44,82,.86) 45%,rgba(23,62,110,.55) 100%)}
+.deal .hem{position:relative;z-index:2}
+.deal .wrap{position:relative;z-index:1}
+.coupon{box-shadow:0 40px 70px -30px rgba(0,0,0,.6)}
+
+footer.site{background:#0B2342}
+.f-brand .badge{width:110px;height:110px}
+.f-brand .badge img{height:88px}
+
+@media (max-width:1080px){
+  .hero .wrap{grid-template-columns:1fr}
+  .review-chip{left:-10px}
+  .sheet-stage{padding:30px 0 30px 40px}
+  .v-panel{padding-right:52px}
+  .v-mascot{display:none}
+}
+@media (max-width:640px){
+  .brand img{height:54px}
+  .hero .wrap{padding:44px 0 76px;gap:56px}
+  .arch-back{inset:24px -12px -16px 14px}
+  .arch-line{display:none}
+  .review-chip{left:-4px;bottom:30px;width:210px;padding:14px 16px}
+  .review-chip blockquote{font-size:16px}
+  .creds li{font-size:21px;padding:6px 16px 6px 6px}
+  .creds .ci{width:36px;height:36px}
+  .sheet-stage{padding:120px 0 0}
+  .stage-photo{width:100%;height:220px;bottom:auto;border-radius:24px}
+  .v-panel{padding:32px 26px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="strip">
+  <div class="wrap">
+    <p class="promo"><b>20% off</b> on a six month contract</p>
+    <div class="reach">
+      <a href="tel:+18253338326">825-333-8326 (Team)</a>
+      <a href="mailto:team.ongoing@gmail.com">team.ongoing@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="https://www.cleaningteam.biz" aria-label="Team Ongoing Cleaning Services Ltd. home">
+      <img src="images/logo.png" alt="Team Ongoing Cleaning Services logo" width="446" height="520">
+      <span class="wm"><strong>Team Ongoing</strong><span>Cleaning Services Ltd.</span></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="https://www.cleaningteam.biz" aria-current="page">Home</a></li>
+      <li><a href="https://www.cleaningteam.biz/who-we-are">Who We Are</a></li>
+      <li><a href="https://www.cleaningteam.biz/services">Services</a></li>
+      <li><a href="https://www.cleaningteam.biz/contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://www.cleaningteam.biz/contact">Book a Consultation</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="sparkles" aria-hidden="true">
+    <span style="--s:26px;--d:6s;left:6%;top:18%"></span>
+    <span style="--s:14px;--d:4.5s;left:42%;top:12%"></span>
+    <span style="--s:38px;--d:7s;left:47%;top:72%"></span>
+    <span style="--s:18px;--d:5s;left:12%;top:82%"></span>
+    <span style="--s:22px;--d:6.5s;left:93%;top:80%"></span>
+  </div>
+  <div class="wrap">
+    <div>
+      <p class="ask">Are you looking for great cleaning services?</p>
+      <h1>Complete commercial janitorial <span class="amp">&amp;</span> building maintenance</h1>
+      <p class="lede">Team Ongoing Cleaning Services is committed to providing top quality janitorial services while incorporating green cleaning products and techniques to achieve a healthier workplace environment for its customers.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.cleaningteam.biz/contact">Book a Consultation</a>
+        <a class="call" href="tel:+18253338326"><small>Or call the team</small><b>825-333-8326</b></a>
+      </div>
+    </div>
+    <div class="shot">
+      <span class="arch-back" aria-hidden="true"></span>
+      <span class="arch-line" aria-hidden="true"></span>
+      <div class="frame">
+        <img src="images/hero-cleaning.jpg" alt="Gloved hands wiping down an office desk with a spray bottle" width="1600" height="1409">
+        <span class="squeegee" aria-hidden="true"></span>
+      </div>
+      <div class="seal" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 150 150"><defs><path id="c" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#c">GREEN CLEAN INSTITUTE ✦ GREEN CLEANING ✦ </textPath></text></svg>
+        <div class="core"><img src="images/green-clean-institute.png" alt=""></div>
+      </div>
+      <figure class="review-chip">
+        <span class="mini-stars" aria-label="Five stars">★★★★★</span>
+        <blockquote>Always professional, punctual and fairly priced.</blockquote>
+        <figcaption>Michael, Hardwell Homes</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="creds" aria-labelledby="creds-h">
+  <div class="hem-up" style="--hem:var(--butter);margin-top:-16px"></div>
+  <div class="wrap">
+    <h2 id="creds-h">Certifications you can count on</h2>
+    <ul>
+      <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 14l2 2 4-4"/></svg></span>Licensed</li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>Bonded</li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>Insured</li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20"/><path d="M4 18v-2a8 8 0 0 1 16 0v2"/><path d="M12 8V5"/><path d="M9 6h6"/></svg></span>WCB</li><li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></span>BBB</li>
+    </ul>
+    <img class="bbb" src="images/bbb-accredited.png" alt="BBB Accredited Business" width="158" height="256">
+  </div>
+  <div class="hem"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="about-panel">
+      <div class="about-art">
+        <span class="outline" aria-hidden="true"></span>
+        <div class="arch"><img src="images/about.jpg" alt="Bright, freshly cleaned building lobby" loading="lazy"></div>
+        <div class="years-badge"><div><b><span class="count" data-to="20">20</span>+</b><span class="cap">years of trusted cleaning experience</span></div></div>
+        <div class="mascot-tag"><img src="images/logo.png" alt="">Locally owned</div>
+      </div>
+      <div class="about-copy">
+        <h2 id="about-h">Over 20 years of trusted cleaning experience</h2>
+        <p class="lead">We are a locally owned, family based business offering sustainable janitorial services to the city of Edmonton and surrounding areas.</p>
+        <p class="body">We care about the environment and use environmentally preferable products and green cleaning techniques in our cleaning methods.</p>
+        <p class="body">We are fully insured, providing liability and property damage coverage. All the cleaning teams are well versed in the use of environmentally safe and nontoxic cleaning materials and procedures.</p>
+        <div class="facts">
+          <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><b>Locally owned</b><span>Family based, serving the Edmonton Metropolitan Area</span></div>
+          <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Fully insured</b><span>Liability and property damage coverage</span></div>
+          <div class="fact"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></span><b>Green cleaning</b><span>Environmentally safe, nontoxic materials</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="industries" aria-labelledby="ind-h">
+  <div class="hem" style="--hem:#fff"></div>
+  <div class="wrap">
+    <div class="ind-head">
+      <h2 id="ind-h">We work with all types of industries</h2>
+      <p>From the front office to the shop floor, our teams follow your site specific cleaning requirements.</p>
+    </div>
+    <div class="ind-grid">
+      <ul class="ind-list" role="tablist" aria-label="Industries">
+        <li class="open"><button role="tab" aria-selected="true" data-i="0">Commercial Office <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-office.jpg" alt="Open plan commercial office" loading="lazy"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="1">Multi-Tenant Building <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-multi-tenant.jpg" alt="Hallway in a multi-tenant building" loading="lazy"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="2">Warehouse &amp; Shop <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-warehouse.jpg" alt="Warehouse shelving with a forklift" loading="lazy"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="3">Showhome &amp; Dealership <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-dealership.jpg" alt="Car in a bright dealership showroom" loading="lazy"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="4">Daycare <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-daycare.jpg" alt="Daycare play area with toys" loading="lazy"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="5">Medical Facility <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-medical.jpg" alt="Clean medical facility room" loading="lazy"></div></li>
+        <li><button role="tab" aria-selected="false" data-i="6">Day Porter <span class="dot"></span></button><div class="ind-thumb"><img src="images/industry-day-porter.jpg" alt="Bright building lobby with seating" loading="lazy"></div></li>
+      </ul>
+      <div class="ind-view">
+        <div class="pane" aria-live="polite">
+          <img class="on" src="images/industry-office.jpg" alt="Open plan commercial office">
+          <img src="images/industry-multi-tenant.jpg" alt="Hallway in a multi-tenant building" loading="lazy">
+          <img src="images/industry-warehouse.jpg" alt="Warehouse shelving with a forklift" loading="lazy">
+          <img src="images/industry-dealership.jpg" alt="Car in a bright dealership showroom" loading="lazy">
+          <img src="images/industry-daycare.jpg" alt="Daycare play area with toys" loading="lazy">
+          <img src="images/industry-medical.jpg" alt="Clean medical facility room" loading="lazy">
+          <img src="images/industry-day-porter.jpg" alt="Bright building lobby with seating" loading="lazy">
+          <span class="tag" id="ind-tag">Commercial Office</span>
+        </div>
+        <div class="more">
+          <p>You are guaranteed regular, professional cleaning technicians.</p>
+          <a class="btn btn-line" href="https://www.cleaningteam.biz/services">More Details</a>
+        </div>
+      </div>
+      <a class="btn btn-line ind-mobile-more" style="display:none" href="https://www.cleaningteam.biz/services">More Details</a>
+    </div>
+  </div>
+  <div class="hem-up" style="--hem:#fff;margin-bottom:-1px"></div>
+</section>
+
+<!-- WHAT WE OFFER -->
+<section class="offer" aria-labelledby="offer-h">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="offer-h">Here is what we offer</h2>
+      <p>Hire <strong>Team Ongoing Cleaning Services</strong> to give a helping hand. Our company has all the required licenses, insurance, equipment and manpower to perform these services.</p>
+      <a class="btn btn-primary" href="https://www.cleaningteam.biz/services">Learn More</a>
+    </div>
+    <div class="sheet-stage">
+      <div class="stage-photo" aria-hidden="true"><img src="images/industry-multi-tenant.jpg" alt="" loading="lazy"></div>
+      <div class="sheet" id="sheet">
+      <header>
+        <div><b>Cleaning checklist</b></div>
+        <img src="images/logo.png" alt="" width="446" height="520">
+      </header>
+      <ul>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Complete janitorial services (routine or deep office cleaning)</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Floor care (stripping and waxing)</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Carpet cleaning and maintenance</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Environmentally safe and biodegradable cleaning solutions</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Fully insured, providing liability and property damage coverage</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Friendly and trained staff experienced in a wide range of janitorial tasks</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Post construction and renovation site cleaning services</li>
+        <li><span class="box"><svg viewBox="0 0 34 34"><path d="M7 18l7 7L29 8"/></svg></span>Custom tailored cleaning schedules</li>
+      </ul>
+      <footer><span><b>Schedule:</b> daily, weekly, bi-weekly, monthly, weekends</span><span><b>Area:</b> Edmonton and surrounding areas</span></footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GREEN CLEANING -->
+<section class="green" aria-labelledby="green-h">
+  <div class="hem" style="--hem:#fff"></div>
+  <div class="wrap">
+    <img class="seal-lg" src="images/green-clean-institute.png" alt="Green Clean Institute Certified" width="296" height="256">
+    <h2 id="green-h">Proud to be associated with Green Clean Institute<span class="leaf" aria-hidden="true"></span></h2>
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>All our cleaning solutions are environmentally safe and biodegradable.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>Our process focuses on health by improving indoor air quality with the use of non-toxic cleaning products.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>A healthier workplace environment for our customers.</li>
+    </ul>
+  </div>
+  <div class="hem-up" style="--hem:#fff;margin-bottom:-1px"></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="voices" aria-labelledby="v-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="v-h">Our reputation is immaculate</h2>
+      <div class="stars" aria-label="Five stars">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>
+      </div>
+    </div>
+    <div class="v-tabs" role="tablist" aria-label="Client reviews">
+      <button role="tab" aria-selected="true" aria-controls="v1" id="t1">Hardwell Homes</button>
+      <button role="tab" aria-selected="false" aria-controls="v2" id="t2" tabindex="-1">Beaumont Dentures &amp; Implant Clinic</button>
+      <button role="tab" aria-selected="false" aria-controls="v3" id="t3" tabindex="-1">Karnin Machine Co</button>
+    </div>
+    <div class="v-stage">
+    <img class="v-mascot" src="images/logo.png" alt="" width="446" height="520" loading="lazy">
+    <div class="v-panel" role="tabpanel" id="v1" aria-labelledby="t1">
+      <span class="q" aria-hidden="true">&ldquo;</span>
+      <div>
+        <blockquote>I’ve been dealing with Tanya and her amazing team for years now. From commercial to residential cleaning, they have been nothing short of spectacular to deal with! Always professional, punctual and fairly priced. Highly recommend Team Ongoing Cleaning Services to anyone!</blockquote>
+        <cite>Michael<span>Hardwell Homes, Edmonton</span></cite>
+      </div>
+    </div>
+    <div class="v-panel" role="tabpanel" id="v2" aria-labelledby="t2" hidden>
+      <span class="q" aria-hidden="true">&ldquo;</span>
+      <div>
+        <blockquote>Five Stars! The staff at Team Ongoing Cleaning Services have been wonderful to work with! Tanya is very easy to communicate with over email and responds in a very prompt and professional manner. Scheduling dates and times for their team to clean our office is always easy as they prioritize our busy schedule. I have full confidence and trust in Team Ongoing Cleaning Services to respect our professional clinic and have never had a concern about them cleaning after regular business hours.</blockquote>
+        <cite>Curtis<span>Beaumont Dentures &amp; Implant Clinic, Beaumont, AB</span></cite>
+      </div>
+    </div>
+    <div class="v-panel" role="tabpanel" id="v3" aria-labelledby="t3" hidden>
+      <span class="q" aria-hidden="true">&ldquo;</span>
+      <div>
+        <blockquote>We have been using the services of Team Ongoing Cleaning Services for the last eight years. In my opinion they are conscious, efficient and reliable, we are happy with their performance, and we would recommend them to anyone.</blockquote>
+        <cite>Juan Ruiz<span>Karnin Machine Co, Edmonton</span></cite>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER + CONTACT -->
+<section class="deal" aria-labelledby="deal-h">
+  <div class="hem" style="--hem:#fff"></div>
+  <div class="deal-bg" aria-hidden="true"><img src="images/industry-office.jpg" alt="" loading="lazy"></div>
+  <div class="wrap">
+    <div class="copy">
+      <h2 id="deal-h">The janitorial company you can trust</h2>
+      <p>Tell us about your building and book a consultation with the team.</p>
+      <div class="lines">
+        <a href="tel:+18253338326"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span>825-333-8326<small>Phone (Team)</small></span></a>
+        <a href="mailto:team.ongoing@gmail.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span><span>team.ongoing@gmail.com<small>Email</small></span></a>
+      </div>
+    </div>
+    <div class="coupon">
+      <div class="top"><p>Commercial cleaning services</p><img src="images/logo.png" alt="" width="446" height="520"></div>
+      <div class="pct">20%<small>off*</small></div>
+      <div class="cut"></div>
+      <div class="bot">
+        <span>*On a six month contract</span>
+        <a class="btn btn-primary" href="https://www.cleaningteam.biz/contact">Book a Consultation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="f-brand" href="https://www.cleaningteam.biz">
+          <span class="badge"><img src="images/logo.png" alt="Team Ongoing Cleaning Services logo" width="446" height="520"></span>
+          <span><strong>Team Ongoing Cleaning Services Ltd.</strong><span>Complete Commercial Janitorial and Building Maintenance</span></span>
+        </a>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="https://www.cleaningteam.biz">Home</a></li>
+          <li><a href="https://www.cleaningteam.biz/who-we-are">Who We Are</a></li>
+          <li><a href="https://www.cleaningteam.biz/services">Services</a></li>
+          <li><a href="https://www.cleaningteam.biz/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+18253338326">Phone: 825-333-8326 (Team)</a></li>
+          <li><a href="mailto:team.ongoing@gmail.com">Email: team.ongoing@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© Team Ongoing Cleaning Services Ltd.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // mobile menu
+  var b=document.querySelector('.burger'),m=document.getElementById('menu');
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});});
+
+  // industries directory
+  var btns=[].slice.call(document.querySelectorAll('.ind-list button')),
+      imgs=[].slice.call(document.querySelectorAll('.ind-view .pane img')),
+      tag=document.getElementById('ind-tag');
+  function pick(i){
+    btns.forEach(function(x,j){x.setAttribute('aria-selected',j===i);x.parentNode.classList.toggle('open',j===i);});
+    imgs.forEach(function(x,j){x.classList.toggle('on',j===i);});
+    tag.textContent=btns[i].textContent.trim();
+  }
+  btns.forEach(function(x,i){
+    x.addEventListener('click',function(){pick(i)});
+    x.addEventListener('mouseenter',function(){if(window.matchMedia('(min-width:861px)').matches)pick(i)});
+  });
+
+  // checklist ticks when the sheet is in view
+  var sheet=document.getElementById('sheet');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e,o){e.forEach(function(en){if(en.isIntersecting){sheet.classList.add('done');o.disconnect();}})},{threshold:.35}).observe(sheet);
+  } else sheet.classList.add('done');
+
+
+  // 20+ count-up
+  var cnt=document.querySelector('.count');
+  if(cnt&&'IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    cnt.textContent='0';
+    new IntersectionObserver(function(e,o){e.forEach(function(en){if(en.isIntersecting){o.disconnect();var t0=null,to=+cnt.dataset.to;function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1);cnt.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step);}requestAnimationFrame(step);}})},{threshold:.5}).observe(cnt);
+  }
+
+  // review tabs
+  var tabs=[].slice.call(document.querySelectorAll('.v-tabs button'));
+  function show(t){
+    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));p.hidden=!on;p.classList.toggle('show',on);});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t)});
+    t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=tabs[(i+k+tabs.length)%tabs.length];n.focus();show(n);}});
+  });
+})();
+</script>
+</body>
+</html>
