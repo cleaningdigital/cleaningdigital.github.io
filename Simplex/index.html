@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simplex Cleaning | Premier Janitorial Services in Calgary &amp; Western Canada</title>
+<meta name="description" content="Simplex Cleaning: commercial janitorial, office, condo and apartment cleaning in Calgary, across Alberta and Western Canada. 30+ years of experience. Request a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0a1620;
+  --navy:#0b2131;
+  --navy-2:#11304a;
+  --blue:#1480c0;
+  --cyan:#22b4e0;
+  --aqua:#4fd1c0;
+  --paper:#f2f6f8;
+  --white:#ffffff;
+  --muted:#5a6b78;
+  --line:rgba(10,22,32,.12);
+  --line-dark:rgba(255,255,255,.14);
+  --grad:linear-gradient(120deg,var(--blue) 0%,var(--cyan) 55%,var(--aqua) 100%);
+  --cut:44px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92vw);margin-inline:auto}
+.display{font-family:'Archivo',sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.025em;line-height:1.02}
+.kicker{font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:700;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);display:inline-flex;align-items:center;gap:.7rem}
+.kicker::before{content:"";width:28px;height:2px;background:var(--grad)}
+.cut{clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%)}
+.cut-bl{clip-path:polygon(0 0,100% 0,100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)))}
+.btn{display:inline-flex;align-items:center;gap:.65rem;font-weight:700;font-size:.98rem;padding:1rem 1.5rem;border:2px solid transparent;transition:.25s ease;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:var(--blue)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* ===== utility bar ===== */
+.util{background:var(--ink);color:rgba(255,255,255,.78);font-size:.84rem}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.55rem 0}
+.util .areas{letter-spacing:.06em}
+.util .areas b{color:var(--aqua);font-weight:600}
+.util .links{display:flex;gap:1.6rem}
+.util a:hover{color:#fff}
+
+/* ===== header ===== */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo img{height:48px;width:auto}
+nav.main{display:flex;gap:2.2rem;font-weight:600;font-size:.95rem}
+nav.main a{position:relative;padding:.3rem 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--grad);transition:.3s}
+nav.main a:hover::after{width:100%}
+.head-right{display:flex;align-items:center;gap:1rem}
+.li-icon{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);transition:.2s}
+.li-icon:hover{background:var(--ink);color:#fff}
+.li-icon svg{width:17px;height:17px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 8px}
+
+/* ===== hero (wipe-the-glass) ===== */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 0% 100%,rgba(34,180,224,.18),transparent 60%),radial-gradient(40% 50% at 45% 0%,rgba(79,209,192,.10),transparent 70%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 120px);min-height:min(calc(100svh - 120px),860px)}
+.hero-copy{padding:80px 4rem 70px max(4vw,calc((100vw - 1240px)/2));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero .kicker{color:var(--aqua)}
+.hero .kicker::before{background:var(--aqua)}
+.hero h1{font-size:clamp(2.6rem,4.9vw,4.7rem);margin:1.3rem 0 1.5rem}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:1.08rem;color:rgba(255,255,255,.74);max-width:540px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin:2.2rem 0 2.8rem}
+.hero .btn-primary{background:#fff;color:var(--ink)}
+.hero .btn-primary:hover{background:var(--aqua);color:var(--ink)}
+.hero .btn-line{border-color:rgba(255,255,255,.4);color:#fff}
+.hero .btn-line:hover{background:#fff;color:var(--ink);border-color:#fff}
+.bldg-label{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:.8rem}
+.bldg-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line-dark);max-width:560px}
+.bldg-tabs button{position:relative;background:none;border:0;color:rgba(255,255,255,.55);text-align:left;padding:1rem .8rem 0 0;cursor:pointer;font:inherit;transition:color .3s}
+.bldg-tabs button::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--grad)}
+.bldg-tabs button.on{color:#fff}
+.bldg-tabs button.on::before{animation:tabfill 7s linear forwards}
+.bldg-tabs.paused button.on::before{animation-play-state:paused}
+@keyframes tabfill{to{width:100%}}
+.bldg-tabs small{display:block;font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:700;font-size:.72rem;letter-spacing:.14em;color:var(--aqua);margin-bottom:.25rem}
+.bldg-tabs b{font-family:'Archivo',sans-serif;font-stretch:108%;font-weight:700;font-size:1.02rem}
+.hero-media{position:relative;overflow:hidden;cursor:none;touch-action:pan-y;min-height:520px}
+.hero-media .slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease,transform 1.6s ease;transform:scale(1.06)}
+.hero-media .slide.on{opacity:1;transform:scale(1)}
+.hero-media .slide img{width:100%;height:100%;object-fit:cover}
+#fog{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.squeegee{position:absolute;left:0;top:0;z-index:4;width:110px;height:34px;margin:-17px 0 0 -55px;pointer-events:none;opacity:0;transition:opacity .25s;transform-origin:center}
+.squeegee .blade{position:absolute;left:0;right:0;top:0;height:12px;background:#11202c;border-radius:3px;box-shadow:0 2px 0 var(--aqua)}
+.squeegee .handle{position:absolute;left:50%;top:10px;width:12px;height:30px;margin-left:-6px;background:linear-gradient(var(--cyan),var(--blue));border-radius:0 0 6px 6px}
+.hero-media:hover .squeegee{opacity:1}
+.wipe-hint{position:absolute;top:24px;right:24px;z-index:5;display:flex;align-items:center;gap:.6rem;background:rgba(11,33,49,.78);backdrop-filter:blur(8px);color:#fff;font-size:.84rem;font-weight:600;padding:.65rem 1rem;transition:opacity .5s}
+.wipe-hint i{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 0 rgba(79,209,192,.7);animation:ping 1.6s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(79,209,192,0)}100%{box-shadow:0 0 0 0 rgba(79,209,192,0)}}
+.wipe-meter{position:absolute;left:24px;right:24px;bottom:24px;z-index:5;display:flex;justify-content:space-between;align-items:end;gap:1rem;pointer-events:none}
+.wipe-meter .card{background:#fff;color:var(--ink);padding:1rem 1.2rem;min-width:200px}
+.wipe-meter .card small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wipe-meter .card b{font-family:'Archivo',sans-serif;font-stretch:115%;font-weight:800;font-size:1.15rem}
+.wipe-meter .bar{height:4px;background:var(--paper);margin-top:.6rem;overflow:hidden}
+.wipe-meter .bar span{display:block;height:100%;width:0;background:var(--grad);transition:width .3s}
+.wipe-meter .yr{background:var(--grad);color:#fff;padding:1rem 1.2rem;text-align:right}
+.wipe-meter .yr b{display:block;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:2rem;line-height:1}
+.wipe-meter .yr span{font-size:.78rem;font-weight:600}
+.spec-wrap{background:#fff;color:var(--ink);position:relative;z-index:3}
+.spec{position:relative;display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);background:#fff}
+.spec div{padding:1.6rem 1.6rem 1.5rem;border-right:1px solid var(--line)}
+.spec div:last-child{border-right:0}
+.spec b{display:block;font-family:'Archivo',sans-serif;font-stretch:115%;font-weight:800;font-size:1.65rem;line-height:1.1}
+.spec>div>span{font-size:.88rem;color:var(--muted)}
+
+/* ===== specialties ===== */
+.special{background:var(--paper);padding:84px 0}
+.special-row{display:grid;grid-template-columns:.8fr 2fr;gap:3rem;align-items:start}
+.special h2{font-size:clamp(1.8rem,3vw,2.5rem);margin-top:1rem}
+.special-list{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--line)}
+.special-list article{padding:0 1.8rem;border-right:1px solid var(--line)}
+.special-list .n{font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:700;color:var(--blue);font-size:.8rem;letter-spacing:.14em}
+.special-list h3{font-family:'Archivo',sans-serif;font-stretch:110%;font-weight:800;font-size:1.45rem;line-height:1.15;margin:.8rem 0 .7rem}
+.special-list p{font-size:.95rem;color:var(--muted)}
+
+/* ===== services directory ===== */
+.services{padding:110px 0}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.2rem}
+.sv-head h2{font-size:clamp(2.3rem,4.4vw,3.8rem);margin-top:1rem}
+.sv-head p{max-width:380px;color:var(--muted)}
+.sv-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:4rem;align-items:start}
+.sv-list{border-top:2px solid var(--ink)}
+.sv-item{display:grid;grid-template-columns:70px 1fr 40px;gap:1rem;align-items:start;padding:1.7rem 0;border-bottom:1px solid var(--line);cursor:pointer;transition:padding .3s}
+.sv-item .num{font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:700;color:var(--muted);font-size:.85rem;padding-top:.45rem}
+.sv-item h3{font-family:'Archivo',sans-serif;font-stretch:108%;font-weight:800;font-size:1.6rem;line-height:1.2;transition:color .25s}
+.sv-item p{color:var(--muted);font-size:.97rem;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s ease,opacity .3s,margin .3s}
+.sv-item .arrow{width:40px;height:40px;border:1px solid var(--line);display:grid;place-items:center;transition:.3s;margin-top:.15rem}
+.sv-item .arrow svg{width:16px;height:16px;transition:.3s}
+.sv-item.active h3{color:var(--blue)}
+.sv-item.active p{max-height:120px;opacity:1;margin-top:.6rem}
+.sv-item.active .arrow{background:var(--ink);border-color:var(--ink);color:#fff}
+.sv-item.active .arrow svg{transform:rotate(-45deg)}
+.sv-item .mob-img{display:none}
+.sv-preview{position:sticky;top:120px;aspect-ratio:4/5;overflow:hidden;background:var(--paper)}
+.sv-preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .5s,transform .8s}
+.sv-preview img.on{opacity:1;transform:scale(1)}
+.sv-preview .cap{position:absolute;left:0;bottom:0;background:#fff;padding:.9rem 1.3rem;font-weight:700;font-size:.9rem;z-index:2;display:flex;gap:.6rem;align-items:center}
+.sv-preview .cap i{width:9px;height:9px;background:var(--grad);display:inline-block}
+
+/* ===== why choose (bento) ===== */
+.why{padding:120px 0;background:#fff}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(200px,auto);gap:18px}
+.bento>div{position:relative;overflow:hidden;padding:2rem 1.9rem;transition:transform .35s ease,box-shadow .35s ease}
+.b-head{grid-column:span 2;padding:0 2rem 1rem 0!important;display:flex;flex-direction:column;justify-content:flex-end}
+.b-head h2{font-size:clamp(2.3rem,4.2vw,3.6rem);margin:1rem 0 1.2rem}
+.b-head p{color:var(--muted);max-width:520px}
+.b-img{grid-column:3/5;grid-row:span 2;padding:0!important;min-height:440px}
+.b-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.b-img:hover img{transform:scale(1.05)}
+.b-img .tag{position:absolute;left:1.4rem;bottom:1.4rem;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);padding:.85rem 1.1rem;font-weight:700;font-size:.9rem;display:flex;align-items:center;gap:.6rem}
+.b-img .tag i{width:9px;height:9px;background:var(--grad)}
+.b-dark{background:var(--navy);color:#fff}
+.b-grad{background:var(--grad);color:#fff}
+.b-paper{background:var(--paper)}
+.b-ink{background:var(--ink);color:#fff}
+.b-line{border:1px solid var(--line);background:#fff}
+.bento>div:not(.b-head):not(.b-img):hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px rgba(10,22,32,.45)}
+.bento h3{font-family:'Archivo',sans-serif;font-stretch:108%;font-weight:800;font-size:1.25rem;line-height:1.2;margin-bottom:.55rem}
+.bento p{font-size:.94rem}
+.b-paper p,.b-line p{color:var(--muted)}
+.b-dark p,.b-grad p,.b-ink p{color:rgba(255,255,255,.78)}
+.b-grad p{color:rgba(255,255,255,.92)}
+.b-big{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:3.4rem;line-height:1;margin-bottom:1.2rem;display:block}
+.b-dark .b-big{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.b-stars{display:flex;gap:4px;margin-bottom:1.4rem}
+.b-stars svg{width:28px;height:28px;color:#fff}
+.b-ico{width:44px;height:44px;display:grid;place-items:center;background:#fff;color:var(--blue);margin-bottom:1.4rem}
+.b-paper .b-ico{box-shadow:0 6px 16px -8px rgba(10,22,32,.25)}
+.b-ico svg{width:22px;height:22px}
+.b-wide{grid-column:span 2;display:flex;align-items:center;gap:2rem}
+.b-wide .b-ico{flex:none;margin:0;width:64px;height:64px}
+.b-wide .b-ico svg{width:30px;height:30px}
+.b-ink .b-ico{background:rgba(255,255,255,.08);color:var(--aqua)}
+.b-wide h3{font-size:1.55rem}
+
+/* ===== standard (full-bleed lobby) ===== */
+.standard{position:relative;min-height:860px;display:flex;flex-direction:column;justify-content:space-between;padding:110px 0 80px;color:#fff;overflow:hidden;isolation:isolate}
+.standard .bg{position:absolute;inset:0;z-index:-2}
+.standard .bg img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.standard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,20,30,.86) 0%,rgba(8,20,30,.5) 36%,rgba(8,20,30,.35) 58%,rgba(8,20,30,.92) 100%)}
+.std-top{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:end}
+.std-top .kicker{color:var(--aqua)}
+.std-top .kicker::before{background:var(--aqua)}
+.std-top h2{font-size:clamp(2.4rem,5vw,4.4rem);margin-top:1rem}
+.std-top p{color:rgba(255,255,255,.82);font-size:1.05rem;border-left:2px solid var(--aqua);padding-left:1.3rem}
+.std-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:4rem}
+.std-card{position:relative;padding:2rem 1.7rem 2.1rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .35s,color .35s,transform .35s}
+.std-card .no{position:absolute;top:1.2rem;right:1.4rem;font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:2.6rem;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.45);transition:.35s}
+.std-card .ico{width:42px;height:42px;color:var(--aqua);margin-bottom:2.6rem;transition:color .35s}
+.std-card h3{font-family:'Archivo',sans-serif;font-stretch:108%;font-weight:800;font-size:1.22rem;margin-bottom:.6rem}
+.std-card p{font-size:.92rem;color:rgba(255,255,255,.8);transition:color .35s}
+.std-card::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.std-card:hover{background:#fff;color:var(--ink);transform:translateY(-8px)}
+.std-card:hover p{color:var(--muted)}
+.std-card:hover .ico{color:var(--blue)}
+.std-card:hover .no{-webkit-text-stroke-color:rgba(20,128,192,.5)}
+.std-card:hover::after{transform:scaleX(1)}
+
+/* ===== certifications ===== */
+.certs{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.certs .wrap{display:grid;grid-template-columns:260px 1fr;align-items:center}
+.certs h2{font-family:'Archivo',sans-serif;font-stretch:115%;font-weight:800;font-size:1.35rem;line-height:1.2;padding:2.4rem 2rem 2.4rem 0;border-right:1px solid var(--line)}
+.certs h2 small{display:block;font-family:'Figtree';font-weight:500;font-size:.85rem;color:var(--muted);margin-top:.4rem;letter-spacing:0}
+.cert-row{display:flex;justify-content:space-around;align-items:center;gap:1.5rem;padding:1.6rem 0 1.6rem 2rem}
+.cert-row img{height:74px;width:auto;filter:grayscale(1);opacity:.75;mix-blend-mode:multiply;transition:.3s}
+.cert-row img:hover{opacity:1}
+
+/* ===== reviews ===== */
+.reviews{padding:120px 0;background:var(--paper)}
+.rv-grid{display:grid;grid-template-columns:.8fr 2fr;gap:4rem}
+.rv-side h2{font-size:clamp(2.2rem,4vw,3.3rem);margin:1rem 0 1.4rem}
+.rating{display:flex;align-items:center;gap:1rem;margin-top:1.4rem}
+.rating .big{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:3.6rem;line-height:1}
+.stars{display:flex;gap:3px;color:#f2a93b}
+.stars svg{width:20px;height:20px}
+.rating small{display:block;color:var(--muted);font-size:.86rem;margin-top:.2rem}
+.rv-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.rv{background:#fff;padding:2.6rem 2.4rem 2.2rem;position:relative;display:flex;flex-direction:column}
+.rv:nth-child(2){margin-top:3.5rem}
+.rv .q{font-family:Georgia,serif;font-weight:900;font-size:5rem;line-height:.6;height:2.4rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rv blockquote{font-size:1.12rem;line-height:1.6;margin:1.2rem 0 2rem;flex:1}
+.rv footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:1.2rem}
+.rv footer b{font-family:'Archivo',sans-serif;font-stretch:108%;font-weight:700}
+.rv footer span{font-size:.82rem;color:var(--muted);display:block}
+
+/* ===== contact ===== */
+.contact{padding:120px 0;background:var(--white)}
+.ct-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:0;box-shadow:0 40px 80px -40px rgba(10,22,32,.3)}
+.ct-info{background:var(--grad);color:#fff;padding:3.6rem 3.2rem;position:relative;overflow:hidden}
+.ct-info::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;border:40px solid rgba(255,255,255,.12);border-radius:50%}
+.ct-info .kicker{color:#fff}
+.ct-info .kicker::before{background:#fff}
+.ct-info h2{font-size:clamp(2.2rem,3.6vw,3.1rem);margin:1rem 0 1.2rem}
+.ct-info>p{color:rgba(255,255,255,.88);max-width:400px}
+.ct-lines{margin-top:2.6rem;display:grid;gap:1.1rem;position:relative;z-index:1}
+.ct-lines>a,.ct-lines>div{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;background:rgba(10,22,32,.18);transition:.2s}
+.ct-lines a:hover{background:rgba(10,22,32,.32)}
+.ct-lines svg{width:20px;height:20px;flex:none}
+.ct-lines small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.ct-lines b{font-size:1.08rem}
+form.quote{background:#fff;padding:3.6rem 3.2rem;border:1px solid var(--line);border-left:0}
+form.quote h3{font-family:'Archivo',sans-serif;font-stretch:110%;font-weight:800;font-size:1.5rem;margin-bottom:.4rem}
+form.quote>p{color:var(--muted);font-size:.95rem;margin-bottom:2rem}
+.field{position:relative;margin-bottom:1.3rem}
+.field label{display:block;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.45rem}
+.field input,.field textarea{width:100%;border:0;border-bottom:2px solid var(--line);padding:.7rem 0;font:inherit;font-size:1rem;background:transparent;outline:none;transition:border-color .25s}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field textarea:focus{border-color:var(--blue)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+form.quote .btn{margin-top:.8rem;width:100%;justify-content:center}
+
+/* ===== footer ===== */
+.site-foot{background:var(--ink);color:rgba(255,255,255,.7);padding:80px 0 0}
+.ft-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3.5rem}
+.ft-top img{height:52px;width:auto;margin-bottom:1.3rem}
+.ft-top p{font-size:.93rem;max-width:330px}
+.ft-top h4{font-family:'Archivo',sans-serif;font-stretch:118%;font-weight:700;color:#fff;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.2rem}
+.ft-top ul{list-style:none;display:grid;gap:.6rem;font-size:.95rem}
+.ft-top a:hover{color:var(--aqua)}
+.ft-big{font-family:'Archivo',sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(4rem,15vw,13.5rem);line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);text-align:center;user-select:none;overflow:hidden;padding-top:.2rem}
+.ft-bottom{border-top:1px solid var(--line-dark);display:flex;justify-content:space-between;gap:1rem;padding:1.4rem 0;font-size:.86rem}
+.ft-bottom a{color:#fff;font-weight:600}
+.ft-bottom a:hover{color:var(--aqua)}
+
+.call-fab{display:none}
+
+/* reveal */
+.rv-up{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv-up.in{opacity:1;transform:none}
+
+/* ===== responsive ===== */
+@media (max-width:1080px){
+  nav.main{display:none}
+  nav.main.open{display:flex;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line)}
+  nav.main.open a{padding:1rem 4vw;border-top:1px solid var(--line)}
+  .burger{display:block}
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:70px 4vw 50px}
+  .hero-media{min-height:480px}
+  .spec{grid-template-columns:1fr 1fr}
+  .spec div:nth-child(2){border-right:0}
+  .spec div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .special-row,.rv-grid{grid-template-columns:1fr;gap:2.5rem}
+  .bento{grid-template-columns:1fr 1fr}
+  .b-head{grid-column:1/-1}
+  .b-img{grid-column:1/-1;grid-row:auto;min-height:380px}
+  .std-top{grid-template-columns:1fr}
+  .std-cards{grid-template-columns:1fr 1fr}
+  .standard{min-height:0}
+  .sv-grid{grid-template-columns:1fr}
+  .sv-preview{display:none}
+  .sv-item .mob-img{display:block;max-height:0;overflow:hidden;transition:max-height .45s;grid-column:2/4}
+  .sv-item.active .mob-img{max-height:260px;margin-top:.4rem}
+  .sv-item .mob-img img{width:100%;height:220px;object-fit:cover}
+  .certs .wrap{grid-template-columns:1fr}
+  .certs h2{border-right:0;border-bottom:1px solid var(--line);padding:2rem 0 1.4rem}
+  .cert-row{flex-wrap:wrap;padding:1.6rem 0;justify-content:center}
+  .ct-grid{grid-template-columns:1fr}
+  form.quote{border-left:1px solid var(--line);border-top:0}
+  .ft-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  body{font-size:16px}
+  .util .areas{display:none}
+  .util .wrap{justify-content:center}
+  header .wrap{height:72px}
+  nav.main.open{top:72px}
+  .logo img{height:40px}
+  .head-right .btn,.head-right .li-icon{display:none}
+  .hero-copy{padding:50px 5vw 40px}
+  .hero-media{min-height:420px;cursor:auto}
+  .wipe-hint{top:14px;right:14px;font-size:.78rem}
+  .wipe-meter{left:14px;right:14px;bottom:14px}
+  .wipe-meter .card{min-width:0;flex:1}
+  .bldg-tabs b{font-size:.9rem}
+  .special-list{grid-template-columns:1fr;border-left:0}
+  .special-list article{border-right:0;border-top:1px solid var(--line);padding:1.5rem 0}
+  .sv-head{flex-direction:column;align-items:flex-start}
+  .sv-item{grid-template-columns:44px 1fr 36px}
+  .sv-item h3{font-size:1.3rem}
+  .why{padding:90px 0}
+  .bento{grid-template-columns:1fr}
+  .b-wide{grid-column:auto;flex-direction:column;align-items:flex-start;gap:1.2rem}
+  .b-img{min-height:300px}
+  .standard{padding:80px 0 60px}
+  .std-cards{grid-template-columns:1fr;margin-top:2.5rem}
+  .cert-row img{height:56px}
+  .rv-cards{grid-template-columns:1fr}
+  .rv:nth-child(2){margin-top:0}
+  .ct-info,form.quote{padding:2.6rem 1.6rem}
+  .two{grid-template-columns:1fr;gap:0}
+  .ft-top{grid-template-columns:1fr}
+  .ft-bottom{flex-direction:column;text-align:center;padding-bottom:5.5rem}
+  .call-fab{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;background:var(--ink);color:#fff;font-weight:700;padding:1rem;gap:.6rem;align-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+  .call-fab svg{width:18px;height:18px}
+}
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <div class="areas">Serving <b>Calgary</b> · <b>Alberta</b> · <b>Western Canada</b></div>
+    <div class="links">
+      <a href="tel:+14036161565">1 (403) 616 1565</a>
+      <a href="mailto:simplexsmi@gmail.com">simplexsmi@gmail.com</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Simplex Cleaning home"><img src="images/simplex-logo.png" alt="Simplex Cleaning logo"></a>
+    <nav class="main" id="nav">
+      <a href="#services">Services</a>
+      <a href="#why">Why Simplex</a>
+      <a href="#standard">Our Standard</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-right">
+      <a class="li-icon" href="http://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-primary">Free Quote</a>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">Commercial Janitorial · Condos · Apartments</span>
+      <h1 class="display">Premier janitorial services <em>tailored</em> to your needs.</h1>
+      <p class="lede">With over 30 years of experience, Simplex is a leading janitorial provider in Calgary, across Alberta and throughout Western Canada. Trained staff, high cleanliness standards and eco-friendly products, with flexible service and performance monitoring built in.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn btn-primary">Get a Free Quote
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+14036161565" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          1 (403) 616 1565</a>
+      </div>
+      <div class="bldg-label">We specialize in</div>
+      <div class="bldg-tabs" id="bldgTabs">
+        <button class="on" data-i="0"><small>01</small><b>Commercial Spaces</b></button>
+        <button data-i="1"><small>02</small><b>Multifamily Condos</b></button>
+        <button data-i="2"><small>03</small><b>Apartments</b></button>
+      </div>
+    </div>
+    <div class="hero-media" id="heroMedia">
+      <div class="slide on"><img src="images/hero-office-crew.jpg" alt="Simplex crew vacuuming carpet and cleaning glass in a commercial office"></div>
+      <div class="slide"><img src="images/svc-daytime-porter.jpg" alt="Simplex porter wiping the front desk in a condo lobby"></div>
+      <div class="slide"><img src="images/condo-hallway.jpg" alt="Simplex cleaner with a cart in an apartment building hallway"></div>
+      <canvas id="fog" aria-hidden="true"></canvas>
+      <div class="squeegee" id="squeegee"><div class="blade"></div><div class="handle"></div></div>
+      <div class="wipe-hint" id="wipeHint"><i></i>Wipe the glass to see the Simplex clean</div>
+      <div class="wipe-meter">
+        <div class="card"><small>Glass cleaned</small><b id="wipePct">0%</b><div class="bar"><span id="wipeBar"></span></div></div>
+        <div class="yr"><b>2009</b><span>Calgary roots</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="spec-wrap"><div class="wrap">
+    <div class="spec">
+      <div><b><span class="count" data-to="30">0</span>+ Years</b><span>Janitorial experience</span></div>
+      <div><b>Since 2009</b><span>Serving Calgary</span></div>
+      <div><b><span class="count" data-to="5">0</span>-Star</b><span>Client reputation</span></div>
+      <div><b>Eco-Friendly</b><span>Products and practices</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- SPECIALTIES -->
+<section class="special">
+  <div class="wrap special-row rv-up">
+    <div>
+      <span class="kicker">What we specialize in</span>
+      <h2 class="display">Built for the buildings people live and work in.</h2>
+    </div>
+    <div class="special-list">
+      <article>
+        <div class="n">01</div>
+        <h3>Multifamily Condos</h3>
+        <p>Common areas, lobbies and shared spaces kept to a consistent, high standard.</p>
+      </article>
+      <article>
+        <div class="n">02</div>
+        <h3>Apartments</h3>
+        <p>Reliable janitorial programs that keep residents comfortable and buildings presentable.</p>
+      </article>
+      <article>
+        <div class="n">03</div>
+        <h3>Commercial Spaces</h3>
+        <p>Offices, healthcare, retail, multi-tenant and education facilities.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sv-head rv-up">
+      <div>
+        <span class="kicker">Our Services</span>
+        <h2 class="display">Six ways we keep<br>your space right.</h2>
+      </div>
+      <p>Select a service to see what it covers. Every plan is customized to your facility and industry.</p>
+    </div>
+    <div class="sv-grid">
+      <div class="sv-list" id="svList">
+        <div class="sv-item active" data-img="0">
+          <span class="num">01</span>
+          <div><h3>Janitorial Services</h3><p>Janitorial services for offices, healthcare facilities, retail facilities, multi-tenant, education facilities and more.</p>
+            <div class="mob-img"><img src="images/svc-janitorial.jpg" alt="Janitor pushing a cleaning cart down a commercial corridor"></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="sv-item" data-img="1">
+          <span class="num">02</span>
+          <div><h3>Disinfecting Service</h3><p>A disinfected space is critical to maintaining a healthy, productive environment. Simplex is here to help.</p>
+            <div class="mob-img"><img src="images/svc-disinfecting.jpg" alt="Gloved hand disinfecting a door handle"></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="sv-item" data-img="2">
+          <span class="num">03</span>
+          <div><h3>Daytime Porter</h3><p>We help keep up with the daily traffic in your facility and maintain a consistent clean and healthy environment.</p>
+            <div class="mob-img"><img src="images/svc-daytime-porter.jpg" alt="Day porter wiping the front desk in a condo lobby"></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="sv-item" data-img="3">
+          <span class="num">04</span>
+          <div><h3>Deep Cleaning</h3><p>Intensive disinfection using EPA registered disinfectants. We will go above and beyond to do the job quickly and effectively.</p>
+            <div class="mob-img"><img src="images/svc-deep-cleaning.jpg" alt="Floor scrubber deep cleaning a commercial washroom"></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="sv-item" data-img="4">
+          <span class="num">05</span>
+          <div><h3>Green Cleaning</h3><p>We use toxin-free cleaning supplies, color coded microfibers, energy efficient equipment, and no airborne chemicals or allergens.</p>
+            <div class="mob-img"><img src="images/svc-green-cleaning.jpg" alt="Refillable spray bottles and color coded microfiber cloths"></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="sv-item" data-img="5">
+          <span class="num">06</span>
+          <div><h3>Carpet &amp; Upholstery Cleaning</h3><p>Our professionally trained technicians utilize a 4-step cleaning process designed for carpets and upholstered surfaces.</p>
+            <div class="mob-img"><img src="images/svc-carpet.jpg" alt="Technician extracting commercial office carpet"></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+      <div class="sv-preview cut-bl" id="svPreview">
+        <img class="on" src="images/svc-janitorial.jpg" alt="">
+        <img src="images/svc-disinfecting.jpg" alt="">
+        <img src="images/svc-daytime-porter.jpg" alt="">
+        <img src="images/svc-deep-cleaning.jpg" alt="">
+        <img src="images/svc-green-cleaning.jpg" alt="">
+        <img src="images/svc-carpet.jpg" alt="">
+        <div class="cap"><i></i><span id="svCap">Janitorial Services</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="bento rv-up">
+      <div class="b-head">
+        <span class="kicker">Why Choose Simplex</span>
+        <h2 class="display">A cleaning partner, not just a contractor.</h2>
+        <p>Choosing a commercial cleaning partner is an important decision. Simplex is distinguished by its outstanding service and its dedication to every client it works with.</p>
+      </div>
+      <div class="b-img">
+        <img src="images/condo-hallway.jpg" alt="Simplex cleaner with a janitorial cart in a condo building hallway">
+        <div class="tag"><i></i>Condos · Apartments · Commercial</div>
+      </div>
+      <div class="b-dark">
+        <span class="b-big">2009</span>
+        <h3>Local Expertise</h3>
+        <p>Operating in Calgary since 2009, we understand the specific cleaning needs of local businesses and buildings.</p>
+      </div>
+      <div class="b-grad">
+        <div class="b-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></div>
+        <h3>Five-Star Reputation</h3>
+        <p>Consistent service quality has earned us a strong five-star rating from our clients.</p>
+      </div>
+      <div class="b-paper">
+        <div class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div>
+        <h3>Customized Solutions</h3>
+        <p>Cleaning plans tailored to each client's business and industry.</p>
+      </div>
+      <div class="b-paper">
+        <div class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+        <h3>Personalized Service</h3>
+        <p>As a locally owned business, we offer a more personal, attentive approach than large corporations or franchises.</p>
+      </div>
+      <div class="b-paper">
+        <div class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg></div>
+        <h3>Industry-Specific Programs</h3>
+        <p>Specialized cleaning programs designed to meet the standards of different industries.</p>
+      </div>
+      <div class="b-paper">
+        <div class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Independent Operation</h3>
+        <p>As an independent, non-franchise company, we make flexible, client-focused decisions and customize our services.</p>
+      </div>
+      <div class="b-ink b-wide">
+        <div class="b-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.2L7 22l5-3 5 3-1.5-7.8"/></svg></div>
+        <div><h3>Commitment to Excellence</h3><p>Our dedication to top-quality janitorial work delivers excellent cleanliness and client satisfaction.</p></div>
+      </div>
+      <div class="b-line b-wide">
+        <div class="b-ico" style="background:var(--paper)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <div><h3>Health &amp; Safety Compliant</h3><p>We meet health and safety requirements, with eco-friendly products and performance monitoring on every account.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STANDARD FOR ALL CLIENTS -->
+<section class="standard" id="standard">
+  <div class="bg"><img src="images/lobby-wide.jpg" alt="Spotless commercial building lobby being mopped by a Simplex cleaner"></div>
+  <div class="wrap">
+    <div class="std-top rv-up">
+      <div>
+        <span class="kicker">Standard for all clients</span>
+        <h2 class="display">One standard.<br>Every building.</h2>
+      </div>
+      <p>Exceptional service, flawless results, competitive pricing and regular quality checks, applied the same way for every client we clean for.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="std-cards rv-up">
+      <article class="std-card"><span class="no">01</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 34V14a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H18l-10 8z"/><path d="M16 19h16M16 25h10"/></svg>
+        <h3>Exceptional Service</h3>
+        <p>We take pride in our company culture. Communication and teamwork come first, so you always know what work is being done and how.</p>
+      </article>
+      <article class="std-card"><span class="no">02</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 4l5.5 11.6 12.5 1.6-9.2 8.7 2.3 12.5L24 32.3l-11.1 6.1 2.3-12.5L6 17.2l12.5-1.6z"/></svg>
+        <h3>Flawless Results</h3>
+        <p>We respond to feedback and bring the same quality and reliability to every client, following strict standards to exceed expectations.</p>
+      </article>
+      <article class="std-card"><span class="no">03</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="18"/><path d="M29 17.5c-1-1.6-2.9-2.5-5-2.5-3 0-5 1.6-5 4s2 3.4 5 4 5 1.8 5 4.3-2.2 4.2-5 4.2c-2.3 0-4.3-1-5.2-2.7M24 11v4M24 33v4"/></svg>
+        <h3>Competitive Pricing</h3>
+        <p>Every business is different, and price never comes at the cost of quality. We learn your needs and expectations before we quote.</p>
+      </article>
+      <article class="std-card"><span class="no">04</span>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M18 8V5h12v3M16 22l4 4 8-8M16 34h16"/></svg>
+        <h3>Quality Assurance Checks</h3>
+        <p>Once your routine is set, we follow up regularly, and our operations managers inspect our cleaners' work on a regular basis.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="certs">
+  <div class="wrap">
+    <h2>Certifications<small>Industry memberships and safety credentials</small></h2>
+    <div class="cert-row">
+      <img src="images/cert-boma.png" alt="BOMA Calgary">
+      <img src="images/cert-bscai.png" alt="BSCAI Verified Member">
+      <img src="images/cert-issa.png" alt="ISSA">
+      <img src="images/cert-cor.png" alt="Certificate of Recognition (COR)">
+      <img src="images/cert-workplace-safety.png" alt="Workplace safety certification">
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap rv-grid">
+    <div class="rv-side rv-up">
+      <span class="kicker">Reviews</span>
+      <h2 class="display">What our clients say.</h2>
+      <div class="rating">
+        <div class="big">5.0</div>
+        <div>
+          <div class="stars">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>
+          </div>
+          <small>Five-star client reputation</small>
+        </div>
+      </div>
+    </div>
+    <div class="rv-cards rv-up">
+      <div class="rv">
+        <div class="q">&ldquo;</div>
+        <blockquote>Simplex Cleaning is exceptional! Their team is professional, thorough, and reliable. Our buildings have never looked better. For top-notch janitorial services, they're the best choice!</blockquote>
+        <footer><div><b>Cynthia Wiley</b><span>Client Review</span></div><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></div></footer>
+      </div>
+      <div class="rv">
+        <div class="q">&ldquo;</div>
+        <blockquote>Simplex Cleaning has transformed our properties with exceptional service, attention to detail, and reliability. Their team is professional, friendly, and adaptable. Highly recommended for top-tier janitorial services!</blockquote>
+        <footer><div><b>Elizabeth Morrison</b><span>Client Review</span></div><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.1 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></div></footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / QUOTE -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="ct-grid rv-up">
+      <div class="ct-info">
+        <span class="kicker">Contact Us</span>
+        <h2 class="display">Let us handle the dirty work.</h2>
+        <p>Tell us about your building and what you need. We learn your needs and expectations first, then send a free quote.</p>
+        <div class="ct-lines">
+          <a href="tel:+14036161565">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div><small>Call</small><b>1 (403) 616 1565</b></div></a>
+          <a href="mailto:simplexsmi@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            <div><small>Email</small><b>simplexsmi@gmail.com</b></div></a>
+          <div>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <div><small>Service Area</small><b>Calgary, Alberta &amp; Western Canada</b></div></div>
+        </div>
+      </div>
+      <form class="quote" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! We will be in touch.';">
+        <h3>Request a free quote</h3>
+        <p>Fill in the form and our team will get back to you.</p>
+        <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="e.g. Condo common area cleaning" required></div>
+        <div class="two">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+        </div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us about your building, size and cleaning schedule"></textarea></div>
+        <button type="submit" class="btn btn-primary">Send Message
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <img src="images/simplex-logo-white.png" alt="Simplex Cleaning">
+        <p>Premier janitorial services for multifamily condos, apartments and commercial spaces in Calgary, Alberta and Western Canada.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Janitorial Services</a></li>
+          <li><a href="#services">Disinfecting Service</a></li>
+          <li><a href="#services">Daytime Porter</a></li>
+          <li><a href="#services">Deep Cleaning</a></li>
+          <li><a href="#services">Green Cleaning</a></li>
+          <li><a href="#services">Carpet &amp; Upholstery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">Why Simplex</a></li>
+          <li><a href="#standard">Our Standard</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Free Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+14036161565">1 (403) 616 1565</a></li>
+          <li><a href="mailto:simplexsmi@gmail.com">simplexsmi@gmail.com</a></li>
+          <li><a href="http://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="ft-big" aria-hidden="true">SIMPLEX</div>
+  <div class="wrap ft-bottom">
+    <span>© All rights reserved</span>
+    <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a></span>
+  </div>
+</footer>
+
+<a class="call-fab" href="tel:+14036161565">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+  Call 1 (403) 616 1565</a>
+
+<script>
+(function(){
+  var items=document.querySelectorAll('.sv-item');
+  var imgs=document.querySelectorAll('#svPreview img');
+  var cap=document.getElementById('svCap');
+  function activate(el){
+    items.forEach(function(i){i.classList.remove('active')});
+    el.classList.add('active');
+    var n=+el.dataset.img;
+    imgs.forEach(function(im,ix){im.classList.toggle('on',ix===n)});
+    cap.textContent=el.querySelector('h3').textContent;
+  }
+  items.forEach(function(el){
+    el.addEventListener('click',function(){activate(el)});
+    el.addEventListener('mouseenter',function(){if(window.innerWidth>1080)activate(el)});
+  });
+  document.querySelectorAll('nav.main a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open')})});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv-up').forEach(function(el){io.observe(el)});
+})();
+
+/* ---- hero: building tabs + wipe-the-glass ---- */
+(function(){
+  var media=document.getElementById('heroMedia'),cv=document.getElementById('fog'),ctx=cv.getContext('2d');
+  var slides=media.querySelectorAll('.slide'),tabs=document.querySelectorAll('#bldgTabs button'),tabWrap=document.getElementById('bldgTabs');
+  var sq=document.getElementById('squeegee'),hint=document.getElementById('wipeHint'),pctEl=document.getElementById('wipePct'),bar=document.getElementById('wipeBar');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur=0,timer,last=null,W=0,H=0,dpr=Math.min(window.devicePixelRatio||1,2),hinted=false,fogCv=document.createElement('canvas'),fctx=fogCv.getContext('2d');
+  function imgOf(i){return slides[i].querySelector('img')}
+  function buildFog(){
+    var img=imgOf(cur);if(!img.complete||!img.naturalWidth){img.onload=buildFog;return}
+    fogCv.width=W;fogCv.height=H;
+    var r=Math.max(W/img.naturalWidth,H/img.naturalHeight),iw=img.naturalWidth*r,ih=img.naturalHeight*r;
+    fctx.filter='blur('+(18*dpr)+'px) saturate(.7)';
+    fctx.drawImage(img,(W-iw)/2,(H-ih)/2,iw,ih);fctx.filter='none';
+    var g=fctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'rgba(225,240,247,.62)');g.addColorStop(1,'rgba(190,220,232,.5)');
+    fctx.fillStyle=g;fctx.fillRect(0,0,W,H);
+    for(var k=0;k<W*H/(2600*dpr);k++){var x=Math.random()*W,y=Math.random()*H,rr=(Math.random()*2.6+.6)*dpr;fctx.beginPath();fctx.arc(x,y,rr,0,7);fctx.fillStyle='rgba(255,255,255,'+(Math.random()*.35+.1)+')';fctx.fill()}
+    ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,W,H);ctx.drawImage(fogCv,0,0);grid.fill(0);
+  }
+  function size(){var b=media.getBoundingClientRect();W=cv.width=Math.round(b.width*dpr);H=cv.height=Math.round(b.height*dpr);buildFog()}
+  function wipe(x0,y0,x1,y1){
+    ctx.globalCompositeOperation='destination-out';ctx.lineCap='round';ctx.lineJoin='round';
+    ctx.lineWidth=96*dpr;ctx.strokeStyle='rgba(0,0,0,1)';ctx.beginPath();ctx.moveTo(x0*dpr,y0*dpr);ctx.lineTo(x1*dpr,y1*dpr);ctx.stroke();
+    var steps=Math.max(1,Math.ceil(Math.hypot(x1-x0,y1-y0)/16));for(var k=0;k<=steps;k++)mark(x0+(x1-x0)*k/steps,y0+(y1-y0)*k/steps);
+  }
+  var GX=48,GY=36,grid=new Uint8Array(GX*GY);
+  function mark(x,y){var b=media.getBoundingClientRect(),r=48;
+    var cx0=Math.max(0,Math.floor((x-r)/b.width*GX)),cx1=Math.min(GX-1,Math.floor((x+r)/b.width*GX)),cy0=Math.max(0,Math.floor((y-r)/b.height*GY)),cy1=Math.min(GY-1,Math.floor((y+r)/b.height*GY));
+    for(var gy=cy0;gy<=cy1;gy++)for(var gx=cx0;gx<=cx1;gx++){var px=(gx+.5)*b.width/GX,py=(gy+.5)*b.height/GY;if((px-x)*(px-x)+(py-y)*(py-y)<=r*r)grid[gy*GX+gx]=1}}
+  function measure(){
+    var c=0;for(var i=0;i<grid.length;i++)c+=grid[i];
+    var p=Math.min(100,Math.round(c/grid.length*100));pctEl.textContent=p>=95?'100% Simplex clean':p+'%';bar.style.width=(p>=95?100:p)+'%';
+  }
+  var mt=0;function measureSoon(){if(mt)return;mt=setTimeout(function(){mt=0;measure()},120)}
+  function pos(e){var b=media.getBoundingClientRect();return{x:e.clientX-b.left,y:e.clientY-b.top}}
+  media.addEventListener('pointermove',function(e){
+    var p=pos(e);sq.style.transform='translate('+p.x+'px,'+p.y+'px) rotate('+(last?Math.max(-25,Math.min(25,(p.x-last.x)*1.2)):0)+'deg)';
+    if(reduce)return;
+    if(last)wipe(last.x,last.y,p.x,p.y);last=p;measureSoon();
+    if(!hinted){hinted=true;hint.style.opacity=0}
+    tabWrap.classList.add('paused');clearTimeout(timer);
+  });
+  media.addEventListener('pointerleave',function(){last=null;tabWrap.classList.remove('paused');schedule()});
+  function autoWipe(){
+    if(reduce){ctx.clearRect(0,0,W,H);grid.fill(1);measure();return}
+    var b=media.getBoundingClientRect(),w=b.width,h=b.height,t=0,pts=[];
+    for(var i=0;i<=60;i++){var u=i/60;pts.push({x:w*(.12+.76*(.5+.5*Math.sin(u*Math.PI*3-Math.PI/2))),y:h*(.14+.5*u)})}
+    var prev=pts[0];(function step(){t++;if(t>=pts.length){measure();return}wipe(prev.x,prev.y,pts[t].x,pts[t].y);prev=pts[t];requestAnimationFrame(step)})();
+  }
+  function show(i){
+    cur=i;slides.forEach(function(s,ix){s.classList.toggle('on',ix===i)});
+    tabs.forEach(function(t,ix){t.classList.remove('on');if(ix===i){void t.offsetWidth;t.classList.add('on')}});
+    buildFog();measure();setTimeout(autoWipe,350);schedule();
+  }
+  function schedule(){clearTimeout(timer);timer=setTimeout(function(){show((cur+1)%slides.length)},7000)}
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(+t.dataset.i)})});
+  window.addEventListener('resize',function(){clearTimeout(size.t);size.t=setTimeout(function(){size();autoWipe()},200)});
+  size();setTimeout(autoWipe,500);schedule();
+  /* count up */
+  document.querySelectorAll('.count').forEach(function(el){var to=+el.dataset.to,s=null;
+    (function(){function f(ts){if(!s)s=ts;var k=Math.min(1,(ts-s)/1400);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};setTimeout(function(){requestAnimationFrame(f)},300)})(0)});
+})();
+</script>
+</body>
+</html>

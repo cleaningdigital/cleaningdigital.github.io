@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaners in Calgary, AB | CleanPro Janitorial Services</title>
+<meta name="description" content="CleanPro Janitorial Services provides commercial cleaning in Calgary, Alberta, from windows to construction sites. Cleaning facilities for commercial clients since 2009.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d1734;
+  --navy:#14245a;
+  --blue:#1c3f94;
+  --yellow:#ffe500;
+  --red:#d80000;
+  --paper:#f3f0e7;
+  --paper-2:#e8e3d4;
+  --line:rgba(13,23,52,.14);
+  --display:'Big Shoulders Display',Impact,sans-serif;
+  --body:'Public Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92%);margin-inline:auto}
+.eyebrow{font-family:var(--body);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+
+/* ---------- utility bar ---------- */
+.util{background:var(--ink);color:#c9d0e4;font-size:13.5px;border-bottom:1px solid rgba(255,255,255,.08)}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:9px 0;flex-wrap:wrap}
+.util .phones{display:flex;gap:22px;flex-wrap:wrap}
+.util a:hover{color:var(--yellow)}
+.util b{color:#fff;font-weight:600}
+.util .hrs{display:flex;align-items:center;gap:8px}
+.util .dot{width:7px;height:7px;border-radius:50%;background:var(--yellow)}
+
+/* ---------- header ---------- */
+header{background:var(--navy);position:sticky;top:0;z-index:50;box-shadow:0 1px 0 rgba(255,255,255,.06)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo img{height:62px;width:auto}
+nav ul{display:flex;gap:34px;list-style:none;align-items:center}
+nav a{color:#e6e9f3;font-weight:500;font-size:15px;position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--yellow);transition:width .25s}
+nav a:hover::after,nav a.on::after{width:100%}
+nav a.ext{color:var(--yellow)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:15px 26px;border-radius:2px;transition:transform .2s,background .2s,color .2s}
+.btn-y{background:var(--yellow);color:var(--ink)}
+.btn-y:hover{background:#fff;transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:var(--yellow);color:var(--yellow)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+
+/* ---------- hero ---------- */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:stretch;min-height:640px}
+.hero-copy{padding:90px 0 120px;position:relative;z-index:2}
+.hero-copy .eyebrow{color:var(--yellow);display:flex;align-items:center;gap:12px}
+.hero-copy .eyebrow::before{content:"";width:34px;height:2px;background:var(--red)}
+.hero h1{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(54px,7.2vw,104px);line-height:.9;letter-spacing:-.005em;margin:26px 0 24px}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero .lede{font-size:19px;color:#c9d0e4;max-width:470px}
+.hero .lede strong{color:#fff}
+.hero-ctas{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .img{position:absolute;inset:0 -4vw 0 0;clip-path:ellipse(78% 62% at 78% 50%)}
+.hero-visual .img img{width:100%;height:100%;object-fit:cover}
+.hero-visual svg.swoosh{position:absolute;left:-60px;top:0;height:100%;width:auto;z-index:1;pointer-events:none}
+.badges{position:absolute;left:0;right:0;bottom:0;z-index:3}
+.badges .wrap{display:block;min-height:0}
+.badge-row{display:inline-flex;background:var(--paper);color:var(--ink);transform:translateY(0)}
+.badge-row div{display:flex;align-items:center;gap:14px;padding:16px 26px;border-right:1px solid var(--line)}
+.badge-row div:last-child{border-right:0}
+.badge-row img{height:52px;width:auto}
+.badge-row span{font-size:13px;line-height:1.35;font-weight:600}
+.badge-row span small{display:block;font-weight:400;color:#5b6380}
+
+/* ---------- intro ---------- */
+.intro{padding:120px 0 110px;position:relative}
+.intro .wrap{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:start}
+.year{font-family:var(--display);font-weight:900;font-size:clamp(120px,17vw,230px);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--blue);letter-spacing:-.02em}
+.year small{display:block;font-family:var(--body);-webkit-text-stroke:0;color:var(--red);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-top:18px}
+.intro h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(40px,4.6vw,66px);line-height:.95;max-width:720px}
+.intro h2 span{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
+.intro p{font-size:19px;max-width:620px;margin-top:28px;color:#2c3555}
+.intro .links{margin-top:34px;display:flex;gap:28px;font-weight:700;font-size:15px}
+.intro .links a{border-bottom:2px solid var(--red);padding-bottom:3px}
+.intro .links a:hover{color:var(--red)}
+
+/* ---------- services index ---------- */
+.services{background:#fff;padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.sec-head h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(46px,5.6vw,80px);line-height:.9}
+.sec-head .eyebrow{color:var(--red);margin-bottom:14px}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.svc-list{list-style:none;border-top:1.5px solid var(--ink)}
+.svc-list li{border-bottom:1px solid var(--line)}
+.svc-list button{all:unset;cursor:pointer;display:grid;grid-template-columns:64px 1fr 30px;align-items:center;width:100%;padding:26px 0;transition:padding .25s}
+.svc-list .n{font-family:var(--display);font-weight:700;font-size:20px;color:#8b92aa}
+.svc-list .t{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.5vw,36px);line-height:1}
+.svc-list .ar{font-size:22px;opacity:.25;transition:transform .25s,opacity .25s}
+.svc-list li.on button,.svc-list button:hover{padding-left:14px}
+.svc-list li.on .n{color:var(--red)}
+.svc-list li.on .ar{opacity:1;transform:translateX(4px);color:var(--red)}
+.svc-list li.on .t{color:var(--blue)}
+.svc-list .m-img{display:none}
+.svc-stage{position:sticky;top:120px}
+.svc-stage .frame{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--navy)}
+.svc-stage .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .45s,transform .9s}
+.svc-stage .frame img.on{opacity:1;transform:scale(1)}
+.svc-stage .cap{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;padding:18px 22px;font-weight:600;font-size:15px}
+.svc-stage .cap b{color:var(--yellow);font-family:var(--display);font-size:22px;letter-spacing:.02em}
+.svc-stage .stripe{height:8px;display:grid;grid-template-columns:2fr 1fr 1fr}
+.svc-stage .stripe i:nth-child(1){background:var(--yellow)}
+.svc-stage .stripe i:nth-child(2){background:var(--red)}
+.svc-stage .stripe i:nth-child(3){background:var(--blue)}
+
+/* ---------- facilities directory ---------- */
+.facilities{background:var(--paper-2);padding:110px 0}
+.fac-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.fac-wrap h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(46px,5.4vw,78px);line-height:.9}
+.fac-wrap .eyebrow{color:var(--red);margin-bottom:14px;display:block}
+.fac-wrap p{margin-top:22px;max-width:380px;color:#2c3555}
+.board{background:#121722;border:10px solid #2a2f3a;box-shadow:inset 0 0 0 1px #000,0 30px 60px -30px rgba(0,0,0,.6);padding:30px 34px 26px;color:#f4f4f4;font-family:var(--display);position:relative}
+.board::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 9px);pointer-events:none}
+.board-top{display:flex;justify-content:space-between;border-bottom:1px solid #3a4150;padding-bottom:14px;margin-bottom:8px;letter-spacing:.16em;font-weight:700;font-size:15px;color:var(--yellow)}
+.board ul{list-style:none}
+.board li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0;border-bottom:1px dashed #2f3644;font-size:clamp(20px,2vw,27px);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.board li span:last-child{color:#8d96aa;font-weight:500;font-size:.75em;letter-spacing:.12em;align-self:center}
+.board li:hover span:first-child{color:var(--yellow)}
+.board-foot{margin-top:16px;font-size:13px;letter-spacing:.2em;color:#8d96aa;text-transform:uppercase}
+
+/* ---------- specialty ---------- */
+.specialty{position:relative;color:#fff;padding:130px 0;overflow:hidden;background:var(--ink)}
+.specialty .bg{position:absolute;inset:0}
+.specialty .bg img{width:100%;height:100%;object-fit:cover;opacity:.38}
+.specialty .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--ink) 30%,rgba(13,23,52,.55))}
+.specialty .wrap{position:relative;z-index:2}
+.specialty .eyebrow{color:var(--yellow)}
+.specialty h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(50px,6vw,92px);line-height:.88;margin:16px 0 60px;max-width:620px}
+.spec-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.25)}
+.spec-grid div{padding:30px 26px 6px 0;border-right:1px solid rgba(255,255,255,.18);margin-right:26px}
+.spec-grid div:last-child{border-right:0;margin-right:0}
+.spec-grid i{display:block;font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:18px;margin-bottom:22px}
+.spec-grid div:nth-child(1) i{background:var(--yellow);color:var(--ink)}
+.spec-grid div:nth-child(2) i{background:#fff;color:var(--ink)}
+.spec-grid div:nth-child(3) i,.spec-grid div:nth-child(4) i{background:var(--red);color:#fff}
+.spec-grid h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.4vw,34px);line-height:1}
+
+/* ---------- team ---------- */
+.team{padding:120px 0}
+.team .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.collage{position:relative;padding:0 0 90px 0}
+.collage .p1{position:relative;z-index:2;border:8px solid #fff;box-shadow:0 20px 40px -20px rgba(13,23,52,.4)}
+.collage .p2{position:absolute;right:-30px;bottom:0;width:62%;z-index:3;border:8px solid #fff;box-shadow:0 20px 40px -20px rgba(13,23,52,.4)}
+.collage::before{content:"";position:absolute;left:-24px;top:-24px;width:55%;height:70%;background:var(--yellow);z-index:1}
+.collage .tag{position:absolute;left:0;bottom:22px;z-index:4;background:var(--red);color:#fff;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px}
+.team .eyebrow{color:var(--red)}
+.team h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(42px,4.6vw,68px);line-height:.92;margin:14px 0 26px}
+.team p{color:#2c3555;margin-bottom:16px;font-size:18px}
+
+/* ---------- contact ---------- */
+.contact{background:var(--navy);color:#fff;padding:0}
+.contact .wrap{display:grid;grid-template-columns:1.3fr 1fr}
+.c-main{padding:100px 70px 100px 0}
+.c-main .eyebrow{color:var(--yellow)}
+.c-main h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(50px,6vw,90px);line-height:.88;margin:14px 0 22px}
+.c-main p{color:#c9d0e4;max-width:440px;font-size:18px}
+.ph-list{margin-top:44px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.18)}
+.ph-list a{display:grid;grid-template-columns:160px 1fr auto;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.18);transition:padding .2s}
+.ph-list a:hover{padding-left:10px}
+.ph-list small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9aa4c3;font-weight:600}
+.ph-list b{font-family:var(--display);font-size:clamp(28px,3vw,40px);font-weight:700;letter-spacing:.02em}
+.ph-list a:first-child b{color:var(--yellow)}
+.ph-list span{font-size:20px;color:var(--yellow)}
+.c-side{background:var(--paper);color:var(--ink);padding:100px 56px;position:relative}
+.c-side::before{content:"";position:absolute;left:0;top:0;right:0;height:8px;background:linear-gradient(90deg,var(--yellow) 0 50%,var(--red) 50% 75%,var(--blue) 75%)}
+.c-side h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:30px;margin-bottom:18px}
+.hours{width:100%;border-collapse:collapse;margin-bottom:40px}
+.hours td{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.closed td:last-child{color:var(--red)}
+.addr{font-size:16px;line-height:1.7;margin-bottom:10px}
+.mail{display:inline-block;font-weight:700;border-bottom:2px solid var(--red);margin-bottom:34px}
+.c-side .btn{width:100%;justify-content:center;background:var(--ink);color:#fff}
+.c-side .btn:hover{background:var(--red)}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#aeb6cf;padding:70px 0 30px;font-size:15px}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.1)}
+.f-top img{height:70px;width:auto;margin-bottom:16px}
+footer h4{color:#fff;font-family:var(--display);text-transform:uppercase;font-weight:700;letter-spacing:.08em;font-size:18px;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:var(--yellow)}
+.f-bot{display:flex;justify-content:space-between;gap:20px;padding-top:26px;font-size:13.5px;flex-wrap:wrap}
+.f-bot a{color:#fff;font-weight:600}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1020px){
+  nav ul{display:none}
+  nav.open ul{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:20px 4%;gap:16px;align-items:flex-start}
+  .burger{display:block}
+  header .btn{display:none}
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:70px 0 40px}
+  .hero-visual{height:340px;margin:0 -4.2%}
+  .hero-visual .img{inset:0;clip-path:ellipse(95% 80% at 60% 80%)}
+  .hero-visual svg.swoosh{display:none}
+  .badges{position:static;background:var(--navy)}
+  .badge-row{display:flex;width:100%}
+  .intro .wrap,.svc-grid,.fac-wrap,.team .wrap,.contact .wrap{grid-template-columns:1fr}
+  .intro .wrap{gap:20px}
+  .svc-stage{display:none}
+  .svc-list .m-img{display:block;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:22px}
+  .svc-list li:not(.on) .m-img{display:none}
+  .spec-grid{grid-template-columns:1fr 1fr}
+  .spec-grid div{border-right:0;margin-right:0;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:26px}
+  .c-main{padding:80px 0}
+  .c-side{margin:0 -4.2%;padding:70px 6%}
+  .f-top{grid-template-columns:1fr 1fr}
+  .collage .p2{right:0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .util .phones a:not(:first-child){display:none}
+  .logo img{height:50px}
+  .badge-row{flex-direction:column}
+  .badge-row div{border-right:0;border-bottom:1px solid var(--line)}
+  .ph-list a{grid-template-columns:1fr auto}
+  .ph-list small{grid-column:1/-1}
+  .spec-grid{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr}
+  .board{padding:22px 18px;border-width:7px}
+}
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <div class="phones">
+      <a href="tel:4037174379">Main Office <b>(403) 717-4379</b></a>
+      <a href="tel:4036188509">(403) 618-8509</a>
+      <a href="tel:4036197187">(403) 619-7187</a>
+      <a href="mailto:cleanpro@live.com">cleanpro@live.com</a>
+    </div>
+    <div class="hrs"><span class="dot"></span>Mon to Fri, 8:00 AM to 5:00 PM</div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo"><img src="images/logo.png" alt="CleanPro Janitorial Services"></a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#" class="on">Home</a></li>
+        <li><a href="https://cleanprojanitorial.ca/about-us/">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="https://cleanprosupplies.ca/" class="ext" target="_blank" rel="noopener">Cleaning Products ↗</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn btn-y">Get in Touch</a>
+    <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">Commercial Cleaning · Calgary, Alberta</span>
+      <h1>A Trusted Provider of <em>Janitorial</em> Services</h1>
+      <p class="lede">Cleaning facilities for commercial clients <strong>since 2009</strong>, from offices and windows to construction sites.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-y">Get in Touch →</a>
+        <a href="tel:4037174379" class="btn btn-ghost">(403) 717-4379</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="swoosh" viewBox="0 0 200 640" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M150 0 C 20 160, 20 480, 150 640" fill="none" stroke="#ffe500" stroke-width="14"/>
+        <path d="M185 0 C 70 170, 70 470, 185 640" fill="none" stroke="#d80000" stroke-width="8"/>
+        <path d="M200 0 C 105 180, 105 460, 200 640" fill="none" stroke="#1c3f94" stroke-width="5"/>
+      </svg>
+      <div class="img"><img src="images/hero.jpg" alt="CleanPro janitorial team cleaning a commercial office in Calgary"></div>
+    </div>
+  </div>
+  <div class="badges">
+    <div class="wrap">
+      <div class="badge-row">
+        <div><img src="images/bbb.png" alt="BBB Accredited Business"><span>BBB<small>Accredited Business</small></span></div>
+        <div><img src="images/cor.png" alt="COR Certificate of Recognition"><span>COR Certified<small>Workplace Safety</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <div class="year rv">2009<small>Serving Calgary since</small></div>
+    <div class="rv">
+      <h2>Creating <span>Healthy Work Environments</span> Is Our Specialty</h2>
+      <p>CleanPro Janitorial Services is dedicated to providing outstanding commercial cleaning services. We clean everything from windows to construction sites, here in Calgary, Alberta.</p>
+      <div class="links">
+        <a href="https://cleanprojanitorial.ca/about-us/">About Us</a>
+        <a href="#contact">Let's Talk</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">What we do</div><h2>Our Services</h2></div>
+    </div>
+    <div class="svc-grid">
+      <ul class="svc-list rv" id="svcList">
+        <li class="on" data-i="0"><button><span class="n">01</span><span class="t">Floor Maintenance</span><span class="ar">→</span></button><img class="m-img" src="images/svc-floor.jpg" alt=""></li>
+        <li data-i="1"><button><span class="n">02</span><span class="t">General Office Cleaning</span><span class="ar">→</span></button><img class="m-img" src="images/svc-office.jpg" alt=""></li>
+        <li data-i="2"><button><span class="n">03</span><span class="t">Interior &amp; Exterior Window Washing</span><span class="ar">→</span></button><img class="m-img" src="images/svc-windows.jpg" alt=""></li>
+        <li data-i="3"><button><span class="n">04</span><span class="t">Janitorial Services</span><span class="ar">→</span></button><img class="m-img" src="images/svc-janitorial.jpg" alt=""></li>
+        <li data-i="4"><button><span class="n">05</span><span class="t">Kitchen &amp; Kitchen Equipment Cleaning</span><span class="ar">→</span></button><img class="m-img" src="images/svc-kitchen.jpg" alt=""></li>
+      </ul>
+      <div class="svc-stage rv">
+        <div class="frame" id="svcFrame">
+          <img class="on" src="images/svc-floor.jpg" alt="Floor maintenance">
+          <img src="images/svc-office.jpg" alt="General office cleaning">
+          <img src="images/svc-windows.jpg" alt="Window washing">
+          <img src="images/svc-janitorial.jpg" alt="Janitorial services">
+          <img src="images/svc-kitchen.jpg" alt="Kitchen equipment cleaning">
+        </div>
+        <div class="stripe"><i></i><i></i><i></i></div>
+        <div class="cap"><span id="svcName">Floor Maintenance</span><b id="svcNum">01 / 05</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facilities">
+  <div class="wrap fac-wrap">
+    <div class="rv">
+      <span class="eyebrow">Who we clean for</span>
+      <h2>Facilities We Serve</h2>
+      <p>Commercial cleaning for buildings and sites of every kind across Calgary.</p>
+    </div>
+    <div class="board rv">
+      <div class="board-top"><span>DIRECTORY</span><span>CLEANPRO</span></div>
+      <ul>
+        <li><span>Apartment Buildings</span><span>01</span></li>
+        <li><span>Banks</span><span>02</span></li>
+        <li><span>Car Dealerships</span><span>03</span></li>
+        <li><span>Car Rental Agencies</span><span>04</span></li>
+        <li><span>Churches</span><span>05</span></li>
+        <li><span>Common Areas</span><span>06</span></li>
+        <li><span>Construction Sites &amp; Trailers</span><span>07</span></li>
+        <li><span>Function Halls</span><span>08</span></li>
+      </ul>
+      <div class="board-foot">Unit 1, 3620 29th St NE · Calgary</div>
+    </div>
+  </div>
+</section>
+
+<section class="specialty">
+  <div class="bg"><img src="images/specialty.jpg" alt=""></div>
+  <div class="wrap">
+    <span class="eyebrow rv">Beyond the routine</span>
+    <h2 class="rv">Specialty Services</h2>
+    <div class="spec-grid rv">
+      <div><i>01</i><h3>Carpet Shampoo</h3></div>
+      <div><i>02</i><h3>Ceiling Cleaning</h3></div>
+      <div><i>03</i><h3>Emergency Cleanups</h3></div>
+      <div><i>04</i><h3>Flood Clean Up</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="team">
+  <div class="wrap">
+    <div class="collage rv">
+      <img class="p1" src="images/welcome-1.png" alt="CleanPro Janitorial team members">
+      <img class="p2" src="images/front-3.png" alt="CleanPro team member operating a floor scrubber">
+      <span class="tag">Our Team</span>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Our people</span>
+      <h2>Generous Remuneration Packages for Employees</h2>
+      <p>To excel in this industry, we must create clean and well-maintained work environments for our clients. A clean workplace gives a good impression to customers and staff alike.</p>
+      <p>With this in mind, we offer our employees a competitive salary and benefits, so they stay motivated to deliver consistent service.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="c-main rv">
+      <span class="eyebrow">Connect with us</span>
+      <h2>Let's Talk</h2>
+      <p>Contact us for more information about our janitorial services. We'd be glad to hear from you.</p>
+      <div class="ph-list">
+        <a href="tel:4037174379"><small>Main Office</small><b>(403) 717-4379</b><span>→</span></a>
+        <a href="tel:4036188509"><small>Phone</small><b>(403) 618-8509</b><span>→</span></a>
+        <a href="tel:4036197187"><small>Phone</small><b>(403) 619-7187</b><span>→</span></a>
+      </div>
+    </div>
+    <div class="c-side rv">
+      <h3>Office Hours</h3>
+      <table class="hours">
+        <tr><td>Monday to Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr class="closed"><td>Saturday</td><td>Closed</td></tr>
+        <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <h3>Visit</h3>
+      <p class="addr">Unit 1, 3620 29th St NE<br>Calgary, Alberta T1Y 5Z8</p>
+      <a class="mail" href="mailto:cleanpro@live.com">cleanpro@live.com</a>
+      <a href="https://cleanprojanitorial.ca/contact-us/" class="btn">Get in Touch →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <img src="images/logo.png" alt="CleanPro Janitorial Services">
+        <p>Cleaning facilities for commercial clients in Calgary since 2009.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="https://cleanprojanitorial.ca/about-us/">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="https://cleanprosupplies.ca/" target="_blank" rel="noopener">Cleaning Products</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:4037174379">(403) 717-4379</a></li>
+          <li><a href="tel:4036188509">(403) 618-8509</a></li>
+          <li><a href="tel:4036197187">(403) 619-7187</a></li>
+          <li><a href="mailto:cleanpro@live.com">cleanpro@live.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Office</h4>
+        <ul>
+          <li>Unit 1, 3620 29th St NE<br>Calgary, AB T1Y 5Z8</li>
+          <li>Mon to Fri: 8 AM – 5 PM</li>
+          <li>Sat &amp; Sun: Closed</li>
+          <li><a href="https://www.facebook.com/CleanProJanitorial" target="_blank" rel="noopener">Facebook ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© 2026 CleanPro Janitorial Services. All Rights Reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var items=document.querySelectorAll('#svcList li'),
+      imgs=document.querySelectorAll('#svcFrame img'),
+      nm=document.getElementById('svcName'),num=document.getElementById('svcNum');
+  function show(i){
+    items.forEach(function(li,k){li.classList.toggle('on',k===i)});
+    imgs.forEach(function(im,k){im.classList.toggle('on',k===i)});
+    nm.textContent=items[i].querySelector('.t').textContent;
+    num.textContent='0'+(i+1)+' / 05';
+  }
+  items.forEach(function(li,i){
+    li.addEventListener('mouseenter',function(){show(i)});
+    li.querySelector('button').addEventListener('click',function(){show(i)});
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
