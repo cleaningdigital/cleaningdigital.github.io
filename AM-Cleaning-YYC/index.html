@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AM Cleaning YYC | Residential &amp; Commercial Cleaning in Calgary</title>
+<meta name="description" content="AM Cleaning is a family-operated company serving Calgary and nearby communities since 2012. Residential and commercial cleaning done with care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#CC164B; --red-deep:#A10F3A; --ink:#221F23; --ink-2:#2E2A2F;
+  --paper:#FAF6F1; --stone:#F0E8DF; --muted:#6B6468; --line:rgba(34,31,35,.12);
+  --serif:'Gloock',Georgia,serif; --sans:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{overflow-x:clip;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red);display:inline-flex;align-items:center;gap:.7rem}
+.eyebrow svg{width:26px;height:14px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:4px;font-weight:600;font-size:.95rem;transition:.25s;cursor:pointer;border:0;font-family:inherit}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-deep);transform:translateY(-2px)}
+.btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn svg{width:16px;height:16px}
+
+/* top bar */
+.topbar{background:var(--ink);color:#e9e2e6;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:.55rem 0;gap:1rem}
+.topbar a{color:#fff;font-weight:600}
+.topbar .tb-right{display:flex;gap:1.4rem;align-items:center}
+.topbar .fb{display:inline-flex;align-items:center;gap:.4rem}
+.topbar svg{width:14px;height:14px;fill:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0;gap:2rem}
+.logo img{height:54px;width:auto}
+nav ul{display:flex;gap:2rem;list-style:none}
+nav a{font-weight:500;font-size:.95rem;position:relative;padding:.3rem 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--red);transition:.25s}
+nav a:hover::after,nav a.active::after{width:100%}
+.head-cta{display:flex;align-items:center;gap:1.2rem}
+.head-cta .phone{font-weight:700;font-size:.95rem;display:flex;align-items:center;gap:.5rem}
+.head-cta .phone span{width:34px;height:34px;border-radius:50%;background:var(--stone);display:grid;place-items:center}
+.head-cta .phone svg{width:15px;height:15px;fill:var(--red)}
+.burger{display:none;background:none;border:0;width:42px;height:42px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 8px;transition:.3s}
+
+/* hero */
+.hero{position:relative;padding:4.5rem 0 6rem;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+.hero h1{font-size:clamp(3.2rem,7.2vw,6.6rem);margin:1.4rem 0 1.6rem}
+.hero h1 em{font-style:normal;color:var(--red);display:block}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:30rem;margin-bottom:2.2rem}
+.hero .btns{display:flex;gap:1rem;flex-wrap:wrap}
+.hero-meta{display:flex;gap:2.4rem;margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--line);max-width:32rem}
+.hero-meta div{font-size:.85rem;color:var(--muted)}
+.hero-meta strong{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;color:var(--ink);line-height:1.1}
+.house{position:relative;padding:2.5rem 0 0 2rem}
+.house .roof{position:absolute;top:0;left:0;width:100%;height:auto;z-index:0}
+.house .frame{position:relative;z-index:1;clip-path:polygon(50% 0,100% 30%,100% 100%,0 100%,0 30%);aspect-ratio:4/4.6;overflow:hidden;background:var(--stone)}
+.house .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 6s ease}
+.house:hover .frame img{transform:scale(1.1)}
+.stamp{position:absolute;z-index:3;left:-1rem;bottom:2.5rem;width:132px;height:132px;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:0 18px 40px rgba(34,31,35,.25)}
+.stamp svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.stamp b{font-family:var(--serif);font-weight:400;color:#fff;font-size:1.7rem;line-height:1}
+.stamp small{display:block;color:#f3b8c9;font-size:.62rem;letter-spacing:.2em;text-align:center;margin-top:.2rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tour{position:absolute;z-index:3;right:-.5rem;top:42%;background:#fff;padding:1rem 1.2rem;border-left:4px solid var(--red);box-shadow:0 16px 40px rgba(34,31,35,.14);font-size:.82rem;color:var(--muted)}
+.tour a{display:block;font-weight:700;font-size:1.1rem;color:var(--ink)}
+
+/* who we are */
+.who{padding:7rem 0;background:#fff;position:relative}
+.who .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:5rem;align-items:center}
+.who-photo{position:relative}
+.who-photo .ph{position:relative;z-index:1;border-radius:2px;overflow:hidden}
+.who-photo .ph img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.who-photo::before{content:"";position:absolute;inset:2rem -2rem -2rem 2rem;border:2px solid var(--red);z-index:0}
+.who-photo .tag{position:absolute;z-index:2;left:1.5rem;bottom:-1.4rem;background:var(--red);color:#fff;padding:.8rem 1.3rem;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.big-year{font-family:var(--serif);font-size:clamp(5rem,11vw,9rem);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(204,22,75,.22);position:absolute;left:4vw;top:2rem;pointer-events:none}
+.who h2{font-size:clamp(2.2rem,3.8vw,3.4rem);margin:1.2rem 0 1.4rem}
+.who p{color:var(--muted);font-size:1.08rem;margin-bottom:1rem}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0 2.4rem}
+.feat div{display:flex;align-items:center;gap:.9rem;padding:1.1rem 1.2rem;background:var(--paper);border:1px solid var(--line);font-weight:600}
+.feat svg{width:34px;height:34px;flex:none;stroke:var(--red);fill:none;stroke-width:1.6}
+.link-arrow{font-weight:700;display:inline-flex;align-items:center;gap:.6rem;border-bottom:2px solid var(--red);padding-bottom:.25rem}
+.link-arrow svg{width:16px;height:16px;transition:.25s}
+.link-arrow:hover svg{transform:translateX(5px)}
+
+/* services */
+.services{background:var(--ink);color:#fff;padding:7rem 0}
+.services .wrap{display:grid;grid-template-columns:.85fr 1.4fr;gap:5rem;align-items:start}
+.svc-head{position:relative}
+.svc-head h2{font-size:clamp(2.4rem,4vw,3.6rem);margin:1.2rem 0 1.4rem}
+.svc-head p{color:#bdb4b9;margin-bottom:2rem;max-width:24rem}
+.svc-head .call{display:block;margin-top:1.6rem;color:#bdb4b9;font-size:.9rem}
+.svc-head .call a{color:#fff;font-weight:700;font-size:1.25rem;display:block}
+.svc-img{position:relative;margin-top:2.6rem;overflow:hidden;border-radius:2px}
+.svc-img img{width:100%;aspect-ratio:4/3.4;object-fit:cover;transition:transform 1.2s}
+.svc-img:hover img{transform:scale(1.05)}
+.svc-img span{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.7rem 1rem}
+.ledger{list-style:none;border-top:1px solid rgba(255,255,255,.14)}
+.ledger li a{display:grid;grid-template-columns:3.2rem 1fr auto;gap:1.4rem;align-items:center;padding:1.8rem .6rem;border-bottom:1px solid rgba(255,255,255,.14);transition:.3s;position:relative}
+.ledger li a::before{content:"";position:absolute;inset:0;background:var(--red);transform:scaleY(0);transform-origin:bottom;transition:.35s;z-index:0}
+.ledger li a:hover::before{transform:scaleY(1)}
+.ledger li a>*{position:relative;z-index:1}
+.ledger .n{font-family:var(--serif);font-size:1.1rem;color:#f08aa8}
+.ledger li a:hover .n{color:#fff}
+.ledger h3{font-size:1.75rem;margin-bottom:.35rem}
+.ledger p{color:#bdb4b9;font-size:.95rem;max-width:34rem}
+.ledger li a:hover p{color:#ffe3eb}
+.ledger .go{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;transition:.3s}
+.ledger .go svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2}
+.ledger li a:hover .go{background:#fff;transform:rotate(-45deg)}
+.ledger li a:hover .go svg{stroke:var(--red)}
+
+/* values */
+.values{padding:7rem 0 6rem}
+.values-top{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.5rem}
+.values-top h2{font-size:clamp(2.4rem,4vw,3.6rem);margin-top:1rem}
+.values-top p{max-width:22rem;color:var(--muted)}
+.pillars{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.pillar{position:relative;padding:2rem 1.4rem 2rem;min-height:400px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--line);overflow:hidden;transition:background .4s}
+.pillar:last-child{border-right:0}
+.pillar .no{font-weight:700;font-size:.8rem;letter-spacing:.2em;color:var(--red)}
+.pillar .word{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--serif);font-size:3.4rem;line-height:1;align-self:flex-start;margin:1.5rem 0;transition:color .4s}
+.pillar p{font-size:1rem;color:var(--muted);transition:color .4s}
+.pillar::after{content:"";position:absolute;inset:0;background:var(--red);transform:translateY(100%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+.pillar{z-index:0}
+.pillar:hover::after{transform:translateY(0)}
+.pillar:hover .word,.pillar:hover p,.pillar:hover .no{color:#fff}
+
+/* reviews */
+.reviews{background:var(--stone);padding:7rem 0 7.5rem;overflow:hidden}
+.reviews-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3.5rem}
+.reviews-head h2{font-size:clamp(2.4rem,4vw,3.6rem);margin-top:1rem}
+.arrows{display:flex;gap:.6rem}
+.arrows button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--ink);background:none;cursor:pointer;display:grid;place-items:center;transition:.25s}
+.arrows button:hover{background:var(--ink)}
+.arrows button:hover svg{stroke:#fff}
+.arrows svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:2}
+.reel{display:flex;gap:2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem 4vw 2.5rem;scrollbar-width:none;cursor:grab}
+.reel::-webkit-scrollbar{display:none}
+.shot{flex:0 0 250px;scroll-snap-align:center;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(34,31,35,.22);transition:transform .35s;cursor:zoom-in;border:6px solid #fff}
+.shot:nth-child(odd){transform:translateY(28px) rotate(-1.5deg)}
+.shot:nth-child(even){transform:rotate(1.5deg)}
+.shot:hover{transform:translateY(-6px) rotate(0)}
+.shot img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.lightbox{position:fixed;inset:0;background:rgba(20,18,21,.88);display:none;place-items:center;z-index:100;padding:2rem;cursor:zoom-out}
+.lightbox.open{display:grid}
+.lightbox img{max-height:90vh;width:auto;border-radius:18px}
+
+/* contact */
+.contact{padding:7rem 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.15fr;box-shadow:0 30px 70px rgba(34,31,35,.12)}
+.c-info{background:var(--red);color:#fff;padding:4rem 3.4rem;position:relative;overflow:hidden}
+.c-info .deco{position:absolute;right:-70px;bottom:-40px;width:300px;opacity:.18}
+.c-info .eyebrow{color:#ffd0dd}
+.c-info h2{font-size:clamp(2.3rem,3.6vw,3.2rem);margin:1rem 0 1.4rem}
+.c-info p{color:#ffe1e9;margin-bottom:2.4rem}
+.c-row{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem 0;border-top:1px solid rgba(255,255,255,.22)}
+.c-row svg{width:22px;height:22px;flex:none;fill:#fff;margin-top:.2rem}
+.c-row small{display:block;color:#ffd0dd;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.c-row a,.c-row span{font-weight:600;font-size:1.05rem}
+form{background:#fff;padding:4rem 3.4rem}
+form h3{font-size:2rem;margin-bottom:.4rem}
+form .sub{color:var(--muted);margin-bottom:2rem;font-size:.95rem}
+.field{margin-bottom:1.4rem}
+.field label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.45rem}
+.field input{width:100%;padding:.95rem 0;border:0;border-bottom:1.5px solid var(--line);font:inherit;font-size:1.05rem;background:transparent;transition:.25s}
+.field input:focus{outline:none;border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.check{display:flex;gap:.7rem;align-items:flex-start;font-size:.88rem;color:var(--muted);margin-bottom:.9rem}
+.check input{margin-top:.3rem;accent-color:var(--red);width:16px;height:16px;flex:none}
+form .btn{margin-top:1rem;width:100%;justify-content:center;padding:1.1rem}
+
+/* footer */
+footer{background:var(--ink);color:#bdb4b9;padding:5rem 0 0}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem;padding-bottom:4rem}
+.f-grid img{height:62px;width:auto;margin-bottom:1.4rem}
+.f-grid h4{color:#fff;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.3rem}
+.f-grid ul{list-style:none}
+.f-grid li{margin-bottom:.7rem}
+.f-grid a:hover{color:#fff}
+.f-social{display:inline-flex;margin-top:1.4rem;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);align-items:center;justify-content:center;transition:.25s}
+.f-social:hover{background:var(--red);border-color:var(--red)}
+.f-social svg{width:16px;height:16px;fill:#fff}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);padding:1.6rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+.f-bottom a{color:#fff;font-weight:600}
+.f-bottom a:hover{color:#f08aa8}
+
+.mbar{display:none}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1080px){
+  nav,.head-cta .phone{display:none}
+  .burger{display:block}
+  nav.open{display:block;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:1rem 4vw 1.6rem}
+  nav.open ul{flex-direction:column;gap:1rem}
+  .hero .wrap,.who .wrap,.services .wrap,.contact .wrap{grid-template-columns:1fr}
+  .hero .wrap{gap:3rem}
+  .svc-head{position:static}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .pillar{min-height:280px;border-bottom:1px solid var(--line)}
+  .pillar:last-child{grid-column:1/-1}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .big-year{display:none}
+}
+@media (max-width:640px){
+  .topbar .tb-left{display:none}
+  .topbar .wrap{justify-content:center}
+  .head-cta .btn{display:none}
+  .logo img{height:44px}
+  .hero{padding:3rem 0 4rem}
+  .hero-meta{gap:1.4rem}
+  .tour{display:none}
+  .stamp{width:104px;height:104px;left:0}
+  .feat,.two{grid-template-columns:1fr}
+  .who,.services,.values,.reviews,.contact{padding:4.5rem 0}
+  .ledger li a{grid-template-columns:2.2rem 1fr;padding:1.4rem .3rem}
+  .ledger .go{display:none}
+  .ledger h3{font-size:1.4rem}
+  .pillar .word{font-size:2.6rem}
+  .values-top,.reviews-head{flex-direction:column;align-items:flex-start}
+  .c-info,form{padding:2.6rem 1.6rem}
+  .f-grid{grid-template-columns:1fr}
+  .shot{flex-basis:210px}
+  .who-photo::before{inset:1rem -.7rem -.7rem 1rem}
+  .house{padding:1.5rem 0 0 .6rem}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60}
+  .mbar a{padding:1rem;text-align:center;font-weight:700;color:#fff;background:var(--ink)}
+  .mbar a+a{background:var(--red)}
+  footer{padding-bottom:3.4rem}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">Family-operated residential &amp; commercial cleaning in Calgary</div>
+    <div class="tb-right">
+      <span>Request a free tour: <a href="tel:5879991670">(587) 999-1670</a></span>
+      <a class="fb" href="https://www.facebook.com/ampropmanservices" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="images/am-cleaning-logo.webp" alt="AM Cleaning logo"></a>
+    <nav id="nav">
+      <ul>
+        <li><a class="active" href="#top">Home</a></li>
+        <li><a href="https://amcleaningyyc.com/about">About</a></li>
+        <li><a href="https://amcleaningyyc.com/services">Services</a></li>
+        <li><a href="https://amcleaningyyc.com/team">Team</a></li>
+        <li><a href="https://amcleaningyyc.com/contact-us">Contact</a></li>
+        <li><a href="https://amcleaningyyc.com/activities">Community</a></li>
+        <li><a href="https://amcleaningyyc.com/projects">Our Work</a></li>
+      </ul>
+    </nav>
+    <div class="head-cta">
+      <a class="phone" href="tel:5879991670"><span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg></span>(587) 999-1670</a>
+      <a class="btn btn-red" href="#contact">Book A Cleaning</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 13 13 2l12 11"/></svg>Home &amp; Commercial Cleaning</span>
+      <h1>Clean Spaces. <em>Clear Minds.</em></h1>
+      <p class="lead">Trusted Calgary cleaning services. Homes &amp; businesses cleaned with care since 2012.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="#contact">Book A Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-line" href="#contact">Book A Cleaning</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>2012</strong>Serving Calgary since</div>
+        <div><strong>10+</strong>Years of trusted cleaning</div>
+        <div><strong>Family</strong>Operated &amp; local</div>
+      </div>
+    </div>
+    <div class="house reveal">
+      <svg class="roof" viewBox="0 0 600 220" fill="none" preserveAspectRatio="none"><path d="M0 200 300 18 600 200" stroke="#CC164B" stroke-width="10"/><rect x="430" y="40" width="44" height="80" fill="#CC164B"/></svg>
+      <div class="frame"><img src="images/hero-clean-living-room.webp" alt="Bright, freshly cleaned Calgary living room with hardwood floors"></div>
+      <div class="stamp">
+        <svg class="ring" viewBox="0 0 132 132"><defs><path id="c" d="M66 66m-50 0a50 50 0 1 1 100 0a50 50 0 1 1-100 0"/></defs><text fill="#fff" font-size="10.5" font-family="Figtree" font-weight="700" letter-spacing="3.2"><textPath href="#c">FAMILY-OPERATED • CALGARY • SINCE 2012 •</textPath></text></svg>
+        <div><b>AM</b><small>YYC</small></div>
+      </div>
+      <div class="tour">Request a free tour<a href="tel:5879991670">(587) 999-1670</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="who" id="about">
+  <div class="big-year">2012</div>
+  <div class="wrap">
+    <div class="who-photo reveal">
+      <div class="ph"><img src="images/am-cleaning-team.webp" alt="The AM Cleaning team in Calgary"></div>
+      <div class="tag">Family-Operated</div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 13 13 2l12 11"/></svg>Who we are</span>
+      <h2>Trusted cleaning team in Calgary for over 10 years</h2>
+      <p>AM Cleaning is a family-operated company proudly serving Calgary and nearby communities.</p>
+      <p>We deliver reliable, high-quality residential and commercial cleaning, treating every client like family and every space like our own.</p>
+      <div class="feat">
+        <div><svg viewBox="0 0 40 40"><rect x="7" y="5" width="26" height="31" rx="2"/><path d="M14 5V3h12v2M13 16l3 3 6-6M13 27h14"/></svg>Customized Cleaning Plans</div>
+        <div><svg viewBox="0 0 40 40"><path d="M20 4 6 9v10c0 9 6 15 14 18 8-3 14-9 14-18V9z"/><path d="m14 20 4 4 8-8"/></svg>Trained &amp; Trusted Professionals</div>
+      </div>
+      <a class="link-arrow" href="https://amcleaningyyc.com/about">Learn More About Us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="svc-head reveal">
+      <span class="eyebrow" style="color:#f08aa8"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 13 13 2l12 11"/></svg>Our Services</span>
+      <h2>Residential &amp; commercial cleaning</h2>
+      <p>Homes &amp; businesses cleaned with care, with plans customized to your space.</p>
+      <a class="btn btn-red" href="#contact">Book A Free Quote</a>
+      <span class="call">Or call us<a href="tel:5879991670">(587) 999-1670</a></span>
+      <div class="svc-img"><img src="images/clean-kitchen.webp" alt="Spotless kitchen after a residential cleaning in Calgary" loading="lazy"><span>Homes &amp; businesses cleaned with care</span></div>
+    </div>
+    <ul class="ledger reveal">
+      <li><a href="https://amcleaningyyc.com/services"><span class="n">01</span><div><h3>Residential Cleaning</h3><p>Recurring home cleaning on a weekly, biweekly or monthly schedule.</p></div><span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li><a href="https://amcleaningyyc.com/services"><span class="n">02</span><div><h3>Commercial Cleaning</h3><p>Workplace cleaning that keeps your staff productive and makes a great impression on clients.</p></div><span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li><a href="https://amcleaningyyc.com/services"><span class="n">03</span><div><h3>Window Cleaning</h3><p>Interior and exterior glass left clear and free of streaks or residue.</p></div><span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li><a href="https://amcleaningyyc.com/services"><span class="n">04</span><div><h3>Post-Construction &amp; Renovation</h3><p>Dust, debris and construction residue removed so the space is move-in ready.</p></div><span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li><a href="https://amcleaningyyc.com/services"><span class="n">05</span><div><h3>Move-In / Move-Out Cleaning</h3><p>A thorough clean that prepares a space for a fresh start, for renters and realtors.</p></div><span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      <li><a href="https://amcleaningyyc.com/services"><span class="n">06</span><div><h3>Seasonal + Add-On Services</h3><p>Snow removal, pressure washing, lawn maintenance and painting.</p></div><span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="values">
+  <div class="wrap">
+    <div class="values-top reveal">
+      <div>
+        <span class="eyebrow"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 13 13 2l12 11"/></svg>What we stand for</span>
+        <h2>Our Core Values</h2>
+      </div>
+      <p>Treating every client like family and every space like our own.</p>
+    </div>
+    <div class="pillars reveal">
+      <div class="pillar"><span class="no">01</span><span class="word">Integrity</span><p>Always honest, always transparent.</p></div>
+      <div class="pillar"><span class="no">02</span><span class="word">Care</span><p>Treating your space like our own.</p></div>
+      <div class="pillar"><span class="no">03</span><span class="word">Excellence</span><p>Cleaning done right, every time.</p></div>
+      <div class="pillar"><span class="no">04</span><span class="word">Commitment</span><p>Dedicated to exceeding expectations.</p></div>
+      <div class="pillar"><span class="no">05</span><span class="word">Family Focus</span><p>People first, always.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap reviews-head reveal">
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 13 13 2l12 11"/></svg>Testimonials</span>
+      <h2>What Our Clients Say</h2>
+    </div>
+    <div class="arrows">
+      <button id="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <button id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="reel" id="reel">
+    <div class="shot"><img src="images/review-1.webp" alt="Client message review for AM Cleaning" loading="lazy"></div>
+    <div class="shot"><img src="images/review-2.webp" alt="Client message review for AM Cleaning" loading="lazy"></div>
+    <div class="shot"><img src="images/review-3.webp" alt="Client review for AM Cleaning" loading="lazy"></div>
+    <div class="shot"><img src="images/review-4.webp" alt="Client message review for AM Cleaning" loading="lazy"></div>
+    <div class="shot"><img src="images/review-5.webp" alt="Client message review for AM Cleaning" loading="lazy"></div>
+    <div class="shot"><img src="images/review-6.webp" alt="Client email review for AM Cleaning" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap reveal">
+    <div class="c-info">
+      <svg class="deco" viewBox="0 0 300 260" fill="none" stroke="#fff" stroke-width="3"><path d="M10 110 150 10l140 100v150H10z"/><rect x="215" y="35" width="30" height="45"/></svg>
+      <span class="eyebrow"><svg viewBox="0 0 26 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 13 13 2l12 11"/></svg>Contact</span>
+      <h2>Get In Touch With Us</h2>
+      <p>Have questions or need assistance with your house cleaning needs? Our friendly team is ready to provide you with the information and support you need.</p>
+      <div class="c-row"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg><div><small>Phone</small><a href="tel:5879991670">(587) 999-1670</a></div></div>
+      <div class="c-row"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><div><small>Address</small><span>503 Thorndale Rd NW, Calgary, Alberta T2K 3C8</span></div></div>
+      <div class="c-row"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg><div><small>Follow us</small><a href="https://www.facebook.com/ampropmanservices" target="_blank" rel="noopener">Facebook</a></div></div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you! We will be in touch.'">
+      <h3>Book a free quote</h3>
+      <p class="sub">Send us your details and our team will reach out.</p>
+      <div class="field"><label for="n">Full Name</label><input id="n" type="text" autocomplete="name"></div>
+      <div class="two">
+        <div class="field"><label for="e">Email *</label><input id="e" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="p">Phone *</label><input id="p" type="tel" required autocomplete="tel"></div>
+      </div>
+      <label class="check"><input type="checkbox" required> I agree to terms &amp; conditions provided by the company.</label>
+      <label class="check"><input type="checkbox"> By providing my email and phone, I agree to receive messages from the business.</label>
+      <button class="btn btn-red" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img src="images/am-cleaning-logo-white.webp" alt="AM Cleaning">
+        <p>Clean Spaces. Clear Minds. Family-operated residential &amp; commercial cleaning serving Calgary and nearby communities since 2012.</p>
+        <a class="f-social" href="https://www.facebook.com/ampropmanservices" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="https://amcleaningyyc.com/about">About</a></li>
+          <li><a href="https://amcleaningyyc.com/team">Team</a></li>
+          <li><a href="https://amcleaningyyc.com/activities">Community</a></li>
+          <li><a href="https://amcleaningyyc.com/projects">Our Work</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="https://amcleaningyyc.com/services">Residential Cleaning</a></li>
+          <li><a href="https://amcleaningyyc.com/services">Commercial Cleaning</a></li>
+          <li><a href="https://amcleaningyyc.com/services">Window Cleaning</a></li>
+          <li><a href="https://amcleaningyyc.com/services">Post-Construction</a></li>
+          <li><a href="https://amcleaningyyc.com/services">Move-In / Move-Out</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:5879991670">(587) 999-1670</a></li>
+          <li>503 Thorndale Rd NW,<br>Calgary, Alberta T2K 3C8</li>
+          <li><a href="https://amcleaningyyc.com/contact-us">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© Copyright 2026. AM Cleaning - Residential / Commercial Cleaning. All Rights Reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:5879991670">Call Us</a><a href="#contact">Free Quote</a></div>
+<div class="lightbox" id="lb"><img alt="Client review"></div>
+
+<script>
+const burger=document.getElementById('burger'),nav=document.getElementById('nav');
+burger.addEventListener('click',()=>nav.classList.toggle('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const reel=document.getElementById('reel');
+document.getElementById('next').onclick=()=>reel.scrollBy({left:280,behavior:'smooth'});
+document.getElementById('prev').onclick=()=>reel.scrollBy({left:-280,behavior:'smooth'});
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('.shot img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lb.classList.add('open')}));
+lb.addEventListener('click',()=>lb.classList.remove('open'));
+</script>
+</body>
+</html>
