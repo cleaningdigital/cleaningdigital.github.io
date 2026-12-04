@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demibee Tidy | Residential &amp; Commercial Cleaning in Calgary</title>
+<meta name="description" content="Residential & Commercial Cleaning Services in Calgary. One-time and recurring home cleaning, move in/out, event, commercial and post-construction cleaning.">
+<link rel="icon" href="images/demibee-logo-yellow.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2c3445; --navy-2:#222937; --ink:#1a1f2b;
+  --honey:#f2b705; --honey-2:#f7c93a; --amber:#d9821e; --rust:#9a4f1c;
+  --cream:#fbf5e6; --paper:#fffaf0; --line:rgba(44,52,69,.16);
+  --serif:'Gloock',Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--navy);background:var(--cream);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+
+/* photo slots: show image when added, honey fallback until then */
+.ph{background:linear-gradient(135deg,#f7d46a,#e9a43b 60%,#c9762a);background-size:cover;background-position:center;position:relative}
+.ph[data-img]{background-image:var(--img),linear-gradient(135deg,#f7d46a,#e9a43b 60%,#c9762a)}
+
+/* ---------- top coupon ribbon ---------- */
+.ribbon{background:var(--ink);color:var(--cream);font-size:14px}
+.ribbon .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 0}
+.ribbon b{color:var(--honey);font-weight:600}
+.ribbon .code{border:1px dashed rgba(242,183,5,.7);padding:2px 10px;border-radius:4px;color:var(--honey);letter-spacing:.12em;font-weight:600}
+.ribbon .r{display:flex;gap:18px;align-items:center}
+.ribbon a:hover{color:var(--honey)}
+
+/* ---------- header ---------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(44,52,69,.97);backdrop-filter:blur(10px);color:var(--cream);box-shadow:0 1px 0 rgba(242,183,5,.25)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo img{height:62px;width:auto}
+nav.main .btn{padding:12px 22px;white-space:nowrap;box-shadow:0 4px 0 var(--amber)}
+nav.main{display:flex;gap:34px;align-items:center;font-weight:500;font-size:15.5px}
+nav.main a{position:relative;padding:6px 0}
+nav.main a:not(.btn)::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--honey);transition:right .3s}
+nav.main a:not(.btn):hover::after{right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15.5px;padding:15px 26px;border-radius:100px;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.btn-honey{background:var(--honey);color:var(--ink)!important;box-shadow:0 6px 0 var(--amber)}
+.btn-honey:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--amber)}
+.btn-line{border:1.5px solid var(--navy)}
+.btn-line:hover{background:var(--navy);color:var(--cream)}
+.menu-toggle{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.menu-toggle span{display:block;height:2px;background:var(--cream);margin:7px 8px;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:70px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:end}
+.hero-copy{padding-bottom:90px;position:relative;z-index:2}
+.hero h1{font-size:clamp(58px,8.4vw,128px);color:var(--navy)}
+.hero h1 em{font-style:normal;position:relative;display:inline-block}
+.hero h1 em::before{content:"";position:absolute;left:-.06em;right:-.08em;bottom:.08em;height:.32em;background:var(--honey);z-index:-1;transform:skewX(-8deg)}
+.hero .lede{max-width:480px;font-size:19px;margin:30px 0 38px;color:#454d60}
+.hero .cta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.hero .phone{font-weight:600;font-size:18px;display:flex;align-items:center;gap:10px}
+.hero .phone small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:#7a8192}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:46px}
+.hero-tags span{border:1px solid var(--line);border-radius:100px;padding:7px 15px;font-size:14px;background:var(--paper)}
+.hero-art{position:relative;height:640px}
+.hex{position:absolute;inset:0 0 0 0;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%)}
+.hex-photo{position:absolute;right:-40px;top:0;width:620px;height:560px}
+.hex-outline{position:absolute;right:-70px;top:40px;width:620px;height:560px;border:0}
+.hex-outline svg{width:100%;height:100%}
+.hero-badge{position:absolute;left:-10px;bottom:70px;width:210px;transform:rotate(-9deg);filter:drop-shadow(0 18px 24px rgba(44,52,69,.25));animation:bob 6s ease-in-out infinite}
+.hero-ticket{position:absolute;right:30px;bottom:30px;background:var(--navy);color:var(--cream);padding:18px 24px 18px 22px;border-radius:14px;display:flex;gap:16px;align-items:center;box-shadow:0 20px 40px rgba(44,52,69,.3)}
+.hero-ticket .amt{font-family:var(--serif);font-size:46px;color:var(--honey);line-height:1}
+.hero-ticket .t{font-size:13px;line-height:1.35}
+.hero-ticket .t b{display:block;font-size:15px}
+@keyframes bob{50%{transform:rotate(-6deg) translateY(-10px)}}
+.hero-ground{height:16px;background:repeating-linear-gradient(90deg,var(--navy) 0 24px,transparent 24px 34px);opacity:.12}
+
+/* ---------- services index (hover reveal) ---------- */
+.hive{background:var(--paper);padding:120px 0 130px;border-top:1px solid var(--line)}
+.hive-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:60px}
+.hive-head h2{font-size:clamp(42px,5.4vw,78px);max-width:640px}
+.hive-head p{max-width:360px;color:#5a6274}
+.hive-body{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:start}
+.svc-list{list-style:none;border-top:1.5px solid var(--navy)}
+.svc{border-bottom:1px solid var(--line);transition:background .3s}
+.svc a{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:28px 10px}
+.svc .n{font-family:var(--serif);font-size:22px;color:var(--amber)}
+.svc h3{font-size:clamp(28px,3vw,42px);transition:transform .35s}
+.svc p{font-size:15.5px;color:#5a6274;margin-top:6px;max-width:520px}
+.svc .go{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;transition:.3s;flex-shrink:0}
+.svc .go svg{width:20px;transition:transform .3s}
+.svc.on,.svc:hover{background:var(--cream)}
+.svc.on h3,.svc:hover h3{transform:translateX(10px)}
+.svc.on .go,.svc:hover .go{background:var(--honey);border-color:var(--honey)}
+.svc.on .go svg,.svc:hover .go svg{transform:rotate(-45deg)}
+.svc .mob-img{display:none}
+.svc-stage{position:sticky;top:120px}
+.stage-frame{position:relative;aspect-ratio:3/4;border-radius:28px;overflow:hidden;clip-path:polygon(0 0,82% 0,100% 14%,100% 100%,0 100%)}
+.stage-frame .ph{position:absolute;inset:0;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1s}
+.stage-frame .ph.on{opacity:1;transform:scale(1)}
+.stage-cap{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:14px}
+.stage-cap .slogan{font-family:var(--serif);font-size:22px;line-height:1.2;max-width:80%}
+.stage-cap .slogan small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.stage-sticker{position:absolute;right:-26px;top:-30px;width:120px;transform:rotate(12deg);z-index:3;filter:drop-shadow(0 10px 14px rgba(0,0,0,.18))}
+
+/* ---------- deep clean (honey) ---------- */
+.deep{background:var(--honey);position:relative;overflow:hidden;padding:120px 0}
+.deep::after{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cpath d='M28 66L0 50V17L28 1l28 16v33L28 66zm0 32L0 82V66l28 16 28-16v16L28 98z' fill='none' stroke='%232c3445' stroke-opacity='.07' stroke-width='1.2'/%3E%3C/svg%3E");pointer-events:none}
+.deep .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center;position:relative;z-index:1}
+.deep h2{font-size:clamp(44px,5.6vw,84px);color:var(--ink)}
+.deep .intro{font-size:19px;margin:26px 0 34px;max-width:470px;color:#3a3420}
+.deep .opts{display:flex;gap:12px;flex-wrap:wrap}
+.deep .opts span{background:var(--ink);color:var(--honey);padding:10px 18px;border-radius:100px;font-weight:600;font-size:14.5px}
+.label{background:var(--paper);border-radius:22px;padding:44px 46px;box-shadow:0 30px 60px rgba(90,60,0,.25);position:relative;transform:rotate(1.2deg)}
+.label::before{content:"";position:absolute;inset:12px;border:1.5px dashed rgba(44,52,69,.25);border-radius:14px;pointer-events:none}
+.label-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--navy);padding-bottom:16px;margin-bottom:10px}
+.label-top h3{font-size:30px}
+.label-top .eyebrow{color:var(--amber)}
+.label ol{list-style:none;counter-reset:c}
+.label li{counter-increment:c;display:flex;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+.label li::before{content:counter(c,decimal-leading-zero);font-family:var(--serif);color:var(--amber);font-size:18px;min-width:28px}
+.label .benefits{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.label .benefits div{font-size:14px;line-height:1.35;padding:14px;background:var(--cream);border-radius:12px}
+.label .benefits b{display:block;font-family:var(--serif);font-weight:400;font-size:18px;margin-bottom:4px}
+.deep-photo{position:absolute;width:190px;height:190px;border-radius:50%;left:-70px;bottom:-60px;border:8px solid var(--honey);z-index:2}
+
+/* ---------- queen bee story (navy) ---------- */
+.queen{background:var(--navy);color:var(--cream);padding:130px 0;position:relative;overflow:hidden}
+.queen .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+.queen-art{position:relative;aspect-ratio:1;max-width:460px}
+.queen-art .ring{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(242,183,5,.35)}
+.queen-art .ring.r2{inset:40px;border-style:dashed}
+.queen-art .ring.r3{inset:80px;background:rgba(242,183,5,.08);border:0}
+.queen-art img{position:absolute;inset:16%;width:68%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.queen-art .orbit{position:absolute;inset:0;animation:spin 40s linear infinite}
+.queen-art .orbit svg{width:100%;height:100%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.queen .eyebrow{color:var(--honey)}
+.queen h2{font-size:clamp(44px,5.4vw,80px);margin:18px 0 30px}
+.queen h2 span{color:var(--honey)}
+.queen p{font-size:19px;color:rgba(251,245,230,.82);max-width:620px;margin-bottom:18px}
+.queen .quote{font-family:var(--serif);font-size:34px;color:var(--honey);margin:34px 0 40px;display:flex;align-items:center;gap:18px}
+.queen .quote::before{content:"";width:60px;height:2px;background:var(--honey)}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(251,245,230,.18)}
+.who div{padding:24px 20px 0 0}
+.who div+div{padding-left:24px;border-left:1px solid rgba(251,245,230,.18)}
+.who b{font-family:var(--serif);font-weight:400;font-size:22px;display:block;color:var(--cream)}
+.who span{font-size:14.5px;color:rgba(251,245,230,.65)}
+
+/* ---------- specialty (dense grid of tags) ---------- */
+.special{padding:120px 0;background:var(--cream)}
+.special .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}
+.special h2{font-size:clamp(40px,4.6vw,66px);position:sticky;top:130px}
+.special h2 + p{margin-top:22px;color:#5a6274;max-width:340px}
+.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1.5px solid var(--navy)}
+.spec{padding:30px 26px 30px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:flex-start}
+.spec:nth-child(even){padding-left:26px;border-left:1px solid var(--line)}
+.spec .ic{width:46px;height:46px;flex-shrink:0;display:grid;place-items:center;clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);background:var(--honey)}
+.spec .ic svg{width:20px;height:20px}
+.spec h3{font-size:24px;line-height:1.15}
+.spec p{font-size:14.5px;color:#5a6274;margin-top:6px}
+.spec.wide{grid-column:1/-1;border-left:0!important;padding-left:0!important}
+.spec .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.spec .chips span{font-size:13.5px;border:1px solid var(--line);background:var(--paper);padding:5px 12px;border-radius:100px}
+
+/* ---------- coupon + gift ---------- */
+.offers{padding:0 0 120px;background:var(--cream)}
+.offers .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:28px}
+.coupon{background:var(--honey);border-radius:26px;display:grid;grid-template-columns:200px minmax(0,1fr);grid-template-rows:auto auto;position:relative;overflow:hidden;color:var(--ink)}
+.coupon::before,.coupon::after{content:"";position:absolute;width:44px;height:44px;border-radius:50%;background:var(--cream);left:calc(200px - 22px)}
+.coupon::before{top:-22px}.coupon::after{bottom:-22px}
+.coupon .stub{grid-row:1/3;border-right:2px dashed rgba(26,31,43,.35);display:grid;place-items:center;padding:24px}
+.coupon .stub img{width:140px;transform:rotate(-6deg)}
+.coupon .mid{padding:40px 40px 20px}
+.coupon .mid .eyebrow{color:var(--rust)}
+.coupon .big{font-family:var(--serif);font-size:clamp(56px,6vw,96px);white-space:nowrap;line-height:.9;margin:10px 0 14px}
+.coupon .mid p{max-width:360px}
+.coupon .codebox{justify-self:start;margin:0 40px 40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:2px dashed var(--ink);border-radius:14px;padding:16px 24px;text-align:left;background:rgba(255,250,240,.5);cursor:pointer;transition:.25s;font:inherit;color:inherit}
+.coupon .codebox:hover{background:var(--paper)}
+.coupon .codebox small{display:block;white-space:nowrap;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.coupon .codebox b{font-size:28px;letter-spacing:.12em;display:block;white-space:nowrap}
+.coupon .codebox i{font-style:normal;font-size:12px;opacity:.7}
+.gift{background:var(--navy);color:var(--cream);border-radius:26px;padding:42px 36px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.gift .eyebrow{color:var(--honey)}
+.gift h3{font-size:44px;margin:14px 0}
+.gift p{color:rgba(251,245,230,.75);font-size:15.5px}
+.gift a{margin-top:26px;align-self:flex-start;color:var(--honey);font-weight:600;border-bottom:1.5px solid var(--honey);padding-bottom:2px}
+.gift img{position:absolute;right:-30px;top:-20px;width:150px;opacity:.95;transform:rotate(14deg)}
+
+/* ---------- contact ---------- */
+.contact{background:var(--ink);color:var(--cream);padding:120px 0 0;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.contact h2{font-size:clamp(46px,6vw,92px)}
+.contact h2 span{color:var(--honey)}
+.contact .sub{font-size:19px;color:rgba(251,245,230,.75);margin:24px 0 44px;max-width:460px}
+.cline{display:flex;gap:18px;align-items:center;padding:20px 0;border-top:1px solid rgba(251,245,230,.14)}
+.cline:last-of-type{border-bottom:1px solid rgba(251,245,230,.14)}
+.cline .k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(251,245,230,.5);width:110px}
+.cline .v{font-size:20px;font-weight:500}
+.cline a.v:hover{color:var(--honey)}
+.socials{display:flex;gap:12px;margin-top:30px}
+.socials a{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(251,245,230,.3);display:grid;place-items:center;transition:.25s}
+.socials a:hover{background:var(--honey);border-color:var(--honey);color:var(--ink)}
+.socials svg{width:20px;height:20px}
+form.quote{background:var(--paper);color:var(--navy);border-radius:26px;padding:44px;position:relative}
+form.quote h3{font-size:32px;margin-bottom:6px}
+form.quote .hint{font-size:14.5px;color:#6a7284;margin-bottom:26px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;letter-spacing:.04em}
+.field input,.field textarea{width:100%;font:inherit;font-size:16px;color:var(--navy);background:var(--cream);border:1.5px solid transparent;border-radius:12px;padding:14px 16px;outline:0;transition:.2s}
+.field input:focus,.field textarea:focus{border-color:var(--honey);background:#fff}
+.field textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.drop{border:1.5px dashed var(--line);border-radius:12px;padding:16px;text-align:center;font-size:14px;color:#6a7284;margin-bottom:22px;cursor:pointer;display:block}
+.drop:hover{border-color:var(--honey)}
+.drop input{display:none}
+form.quote button{border:0;cursor:pointer;width:100%;justify-content:center;font-family:inherit}
+.skyline{margin-top:100px;display:flex;align-items:flex-end;justify-content:center;gap:24px;opacity:.95}
+.skyline img{height:150px;width:auto}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:rgba(251,245,230,.7);font-size:15px;border-top:1px solid rgba(251,245,230,.12)}
+.f-top{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:40px;padding:70px 0 50px}
+.f-top img{height:62px;width:auto;margin-bottom:18px}
+.f-top h4{font-family:var(--sans);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--honey);margin-bottom:16px;font-weight:600}
+.f-top ul{list-style:none;display:grid;gap:9px}
+.f-top a:hover{color:var(--honey)}
+.f-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:24px 0 30px;border-top:1px solid rgba(251,245,230,.12);font-size:14px}
+.f-bot a{color:var(--honey)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .hero .wrap,.hive-body,.deep .wrap,.queen .wrap,.special .wrap,.contact .wrap,.offers .wrap{grid-template-columns:1fr}
+  .hero-copy{padding-bottom:20px}
+  .hero-art{height:520px}
+  .hex-photo{right:auto;left:50%;transform:translateX(-50%);width:min(560px,100%);height:480px}
+  .hex-outline{display:none}
+  .svc-stage{display:none}
+  .svc .mob-img{display:block;height:200px;border-radius:16px;margin:0 10px 26px}
+  .queen-art{margin-inline:auto;width:80%}
+  .special h2{position:static}
+  .f-top{grid-template-columns:1fr 1fr}
+  .deep-photo{display:none}
+}
+@media (max-width:860px){
+  nav.main{position:fixed;inset:84px 0 auto 0;background:var(--navy);flex-direction:column;gap:6px;padding:20px 24px 30px;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .35s,visibility .35s;visibility:hidden;z-index:-1}
+  nav.main.open{transform:none;visibility:visible}
+  .menu-toggle{display:block}
+  .ribbon .r .soc{display:none}
+}
+@media (max-width:700px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 32px)}
+  .ribbon .wrap{justify-content:center;text-align:center}
+  .ribbon .r{display:none}
+  .hero{padding-top:44px}
+  .hero-art{height:400px}
+  .hex-photo{height:360px}
+  .hero-badge{width:140px;left:0;bottom:40px}
+  .hero-ticket{right:0;bottom:10px;padding:14px 18px}
+  .hero-ticket .amt{font-size:36px}
+  .hive,.deep,.queen,.special{padding:80px 0}
+  .hive-head{flex-direction:column;align-items:flex-start}
+  .svc a{grid-template-columns:44px 1fr auto;gap:12px;padding:22px 4px}
+  .svc .go{width:42px;height:42px}
+  .label{padding:32px 24px;transform:none}
+  .label .benefits{grid-template-columns:1fr}
+  .who{grid-template-columns:1fr}
+  .who div+div{border-left:0;padding-left:0}
+  .spec-grid{grid-template-columns:1fr}
+  .spec:nth-child(even){padding-left:0;border-left:0}
+  .coupon{grid-template-columns:1fr}
+  .coupon::before,.coupon::after{display:none}
+  .coupon .stub{grid-row:auto;border-right:0;border-bottom:2px dashed rgba(26,31,43,.35);padding:24px}
+  .coupon .mid{padding:30px 26px 10px}
+  .coupon .codebox{margin:0 26px 30px;justify-self:stretch;justify-content:center;text-align:center;flex-direction:column;gap:4px}
+  .row2{grid-template-columns:1fr}
+  form.quote{padding:30px 22px}
+  .f-top{grid-template-columns:1fr}
+  .skyline img{height:100px}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon">
+  <div class="wrap">
+    <div><b>$50 off</b> your first cleaning service &nbsp;<span class="code">GIFT4YOU</span></div>
+    <div class="r">
+      <span>Calgary + Area</span>
+      <a href="tel:4034003732">(403) 400-3732</a>
+      <a class="soc" href="https://www.facebook.com/DemibeeTidy" target="_blank" rel="noopener">Facebook</a>
+      <a class="soc" href="https://www.instagram.com/demibeetidy/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Demibee Tidy home"><img src="images/demibee-logo-yellow.png" alt="Demibee Tidy"></a>
+    <nav class="main" id="nav">
+      <a href="#services">Cleaning Services</a>
+      <a href="#special">Special Services</a>
+      <a href="#offers">Promotions</a>
+      <a href="#queen">About</a>
+      <a href="https://demibeetidy.com/articles/">Articles</a>
+      <a class="btn btn-honey" href="#contact">Info &amp; Estimate</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow" style="color:var(--amber);margin-bottom:22px">Residential &amp; Commercial Cleaning · Calgary</div>
+      <h1>Sweet love.<br><em>Clean</em> life.</h1>
+      <p class="lede">Home cleaning that's customized to you, one-time or recurring. Plus move in/out, event, commercial and post-construction cleaning across Calgary + area.</p>
+      <div class="cta">
+        <a class="btn btn-honey" href="#contact">Get your estimate
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="phone" href="tel:4034003732">
+          <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="none" stroke="#2c3445" stroke-width="1.5"/><path d="M15.5 12.5l2.6-.6 1.6 3.8-1.9 1.4a10 10 0 005 5l1.4-1.9 3.8 1.6-.6 2.6c-.2.7-.8 1.1-1.5 1.1C18.7 25.4 14.6 21.3 14.4 14c0-.7.4-1.3 1.1-1.5z" fill="#2c3445"/></svg>
+          <span><small>Call or text</small>(403) 400-3732</span></a>
+      </div>
+      <div class="hero-tags">
+        <span>One-time</span><span>Recurring</span><span>Move In / Out</span><span>Event</span><span>Commercial</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="hex-outline" aria-hidden="true">
+        <svg viewBox="0 0 620 560" preserveAspectRatio="none"><polygon points="155,17 465,17 618,280 465,543 155,543 2,280" fill="none" stroke="#f2b705" stroke-width="2.5"/></svg>
+      </div>
+      <div class="hex-photo"><div class="hex ph" data-img style="--img:url(images/hero-home.jpg)"></div></div>
+      <img class="hero-badge" src="images/badge-hex.png" alt="">
+      <div class="hero-ticket">
+        <div class="amt">$50</div>
+        <div class="t"><b>off your first clean</b>First-time cleaning services</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ground"></div>
+</section>
+
+<!-- SERVICES INDEX -->
+<section class="hive" id="services">
+  <div class="wrap">
+    <div class="hive-head rv">
+      <h2>Every kind of clean, handled by the hive.</h2>
+      <p>Pick the service that fits. Each one comes with a free info &amp; estimate, tailored to your space.</p>
+    </div>
+    <div class="hive-body">
+      <ul class="svc-list">
+        <li class="svc on" data-i="0" data-k="One-time &amp; Recurring" data-s="Customized cleaning for your home.">
+          <a href="https://demibeetidy.com/services/residential-services/">
+            <span class="n">01</span>
+            <div><h3>Residential</h3><p>Home cleaning, one-time and recurring. Customized cleaning built around how you live.</p></div>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <div class="mob-img ph" data-img style="--img:url(images/residential.jpg)"></div>
+        </li>
+        <li class="svc" data-i="1" data-k="Move In / Out" data-s="One less thing to worry about.">
+          <a href="https://demibeetidy.com/services/move-in-out/">
+            <span class="n">02</span>
+            <div><h3>Move In / Out</h3><p>A spotless move-in or move-out clean, so your next chapter starts fresh.</p></div>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <div class="mob-img ph" data-img style="--img:url(images/move-in-out.jpg)"></div>
+        </li>
+        <li class="svc" data-i="2" data-k="Event" data-s="Before, during and after.">
+          <a href="https://demibeetidy.com/services/event-cleaning/">
+            <span class="n">03</span>
+            <div><h3>Event</h3><p>Before, during and after cleanup and maintenance, so you can enjoy the day.</p></div>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <div class="mob-img ph" data-img style="--img:url(images/event.jpg)"></div>
+        </li>
+        <li class="svc" data-i="3" data-k="Commercial" data-s="Cleanup and maintenance for your business.">
+          <a href="https://demibeetidy.com/services/commercial-services/">
+            <span class="n">04</span>
+            <div><h3>Commercial</h3><p>Before, during and after cleanup and maintenance for offices and business spaces.</p></div>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <div class="mob-img ph" data-img style="--img:url(images/commercial.jpg)"></div>
+        </li>
+        <li class="svc" data-i="4" data-k="Post-Construction" data-s="Those guys can leave a mess. Nothing we can't handle.">
+          <a href="https://demibeetidy.com/services/post-construction-cleaning/">
+            <span class="n">05</span>
+            <div><h3>Post-Construction</h3><p>Those guys can leave a mess. Nothing we can't handle.</p></div>
+            <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <div class="mob-img ph" data-img style="--img:url(images/post-construction.jpg)"></div>
+        </li>
+      </ul>
+      <aside class="svc-stage rv">
+        <img class="stage-sticker" src="images/badge-script.png" alt="">
+        <div class="stage-frame">
+          <div class="ph on" data-img style="--img:url(images/residential.jpg)"></div>
+          <div class="ph" data-img style="--img:url(images/move-in-out.jpg)"></div>
+          <div class="ph" data-img style="--img:url(images/event.jpg)"></div>
+          <div class="ph" data-img style="--img:url(images/commercial.jpg)"></div>
+          <div class="ph" data-img style="--img:url(images/post-construction.jpg)"></div>
+        </div>
+        <div class="stage-cap">
+          <div class="slogan" id="slogan"><small>One-time &amp; Recurring</small>Customized cleaning for your home.</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- DEEP CLEAN -->
+<section class="deep">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow" style="color:var(--rust)">Residential Deep Cleaning in Calgary</div>
+      <h2 style="margin-top:18px">The whole home, not just the surface.</h2>
+      <p class="intro">A deep clean takes the care of cleaning one room and applies it to your entire home, reaching the spots regular clean-ups miss.</p>
+      <div class="opts"><span>One-time</span><span>Recurring</span><span>Customized</span></div>
+    </div>
+    <div class="label rv">
+      <div class="label-top"><h3>What we reach</h3><span class="eyebrow">Deep clean</span></div>
+      <ol>
+        <li>Behind large appliances, including the oven</li>
+        <li>Baseboards, dusted and wiped</li>
+        <li>Kitchen and bathroom tiles, scrubbed</li>
+        <li>Inside windows and window tracks</li>
+        <li>Interior walls and doors, washed</li>
+        <li>Cobwebs cleared from high corners</li>
+      </ol>
+      <div class="benefits">
+        <div><b>Healthier</b>Fewer allergens and bacteria</div>
+        <div><b>Longer lasting</b>Household items stay in shape</div>
+        <div><b>Inviting</b>A home you love coming back to</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUEEN BEE -->
+<section class="queen" id="queen">
+  <div class="wrap">
+    <div class="queen-art rv">
+      <div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div>
+      <div class="orbit" aria-hidden="true">
+        <svg viewBox="0 0 400 400"><defs><path id="circ" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs>
+          <text font-family="Outfit" font-size="15" letter-spacing="6" fill="#f2b705"><textPath href="#circ">WE ARE FAMILY · CALGARY + AREA · SWEET LOVE CLEAN LIFE · </textPath></text></svg>
+      </div>
+      <img src="images/badge-oval.png" alt="">
+    </div>
+    <div class="rv">
+      <div class="eyebrow">Meet the Queen Bee</div>
+      <h2>Started by Demi, a busy <span>mom of three.</span></h2>
+      <p>Demibee Tidy grew out of Demi's passion for organized, spotless homes. She's the heart and soul of the company, and family comes first in everything we do.</p>
+      <p>Our mission is simple: bring calm and comfort to your home so you can focus on what matters to you. Every home gets care and attention to detail, and we take pride in our work.</p>
+      <div class="quote">We are family :)</div>
+      <div class="who">
+        <div><b>Busy parents</b><span>Get your evenings and weekends back.</span></div>
+        <div><b>Elderly clients</b><span>Extra help, gently and reliably done.</span></div>
+        <div><b>Businesses</b><span>Spaces kept clean and ready for work.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIAL SERVICES -->
+<section class="special" id="special">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Special services for special spaces.</h2>
+      <p>Beyond the everyday, we handle the jobs that need a little extra.</p>
+      <a class="btn btn-line" style="margin-top:28px" href="https://demibeetidy.com/speciality-services/">See special services</a>
+    </div>
+    <div class="spec-grid rv">
+      <div class="spec wide">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/></svg></span>
+        <div><h3>Real Estate Services</h3>
+          <div class="chips"><span>Pre-Sale Cleaning</span><span>Move-In/Move-Out Cleaning</span><span>Staging Cleaning</span><span>Open House Preparation</span><span>Realtor Partnership Plans</span><span>Foreclosure Cleanouts</span><span>Rental Turnover Cleaning</span></div></div>
+      </div>
+      <div class="spec"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span><div><h3>Medical &amp; Dental Offices</h3></div></div>
+      <div class="spec"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><circle cx="12" cy="8" r="3"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></span><div><h3>Daycare &amp; Dayhome Cleaning</h3></div></div>
+      <div class="spec"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span><div><h3>COVID-19 Disinfection Cleaning</h3></div></div>
+      <div class="spec"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><div><h3>Luxury Home · White Glove Services</h3></div></div>
+      <div class="spec"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><path d="M3 20h18M5 20V10l7-5 7 5v10M10 20v-5h4v5"/></svg></span><div><h3>Vacation Homes &amp; AirBNB</h3></div></div>
+      <div class="spec"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg></span><div><h3>Accidents &amp; Disaster Cleaning Services</h3></div></div>
+      <div class="spec wide"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1a1f2b" stroke-width="2"><path d="M3 20h18M6 20V9h4v11M14 20V4h4v16"/></svg></span><div><h3>Industrial &amp; Construction Sites</h3></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section class="offers" id="offers">
+  <div class="wrap">
+    <div class="coupon rv">
+      <div class="stub"><img src="images/badge-hex.png" alt=""></div>
+      <div class="mid">
+        <div class="eyebrow">Promotion</div>
+        <div class="big">Save $50</div>
+        <p>On your first cleaning service. Residential &amp; commercial cleaning services.</p>
+      </div>
+      <button class="codebox" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('GIFT4YOU');this.querySelector('i').textContent='Copied!'">
+        <small>Your promo code</small><b>GIFT4YOU</b><i>Tap to copy</i>
+      </button>
+    </div>
+    <div class="gift rv">
+      <img src="images/badge-jar.png" alt="">
+      <div>
+        <div class="eyebrow">Gift Cards</div>
+        <h3>Sweet Love<br>Clean Life</h3>
+        <p>Give someone you love the gift of a clean home.</p>
+      </div>
+      <a href="https://demibeetidy.com/gift-card/">Get a gift card</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow" style="color:var(--honey)">Info &amp; Estimate</div>
+      <h2 style="margin-top:18px">Let the bees <span>take it</span> from here.</h2>
+      <p class="sub">Tell us about your space and what you need. We'll get back to you with your estimate.</p>
+      <div class="cline"><span class="k">Phone</span><a class="v" href="tel:4034003732">(403) 400-3732</a></div>
+      <div class="cline"><span class="k">Service area</span><span class="v">Calgary + Area</span></div>
+      <div class="cline"><span class="k">Location</span><span class="v">Calgary, Alberta</span></div>
+      <div class="socials">
+        <a href="https://www.facebook.com/DemibeeTidy" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.5V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a>
+        <a href="https://www.instagram.com/demibeetidy/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <form class="quote rv" onsubmit="event.preventDefault()">
+      <h3>Request your estimate</h3>
+      <p class="hint">Fields marked * are required.</p>
+      <div class="row2">
+        <div class="field"><label for="n">Name *</label><input id="n" required></div>
+        <div class="field"><label for="p">Phone</label><input id="p" type="tel"></div>
+      </div>
+      <div class="field"><label for="e">Email *</label><input id="e" type="email" required></div>
+      <div class="field"><label for="m">Message *</label><textarea id="m" required placeholder="Which service, size of space, preferred dates..."></textarea></div>
+      <label class="drop"><input type="file" multiple>Drag &amp; drop or choose files. You can upload up to 5 files.</label>
+      <button class="btn btn-honey" type="submit">Send my request</button>
+    </form>
+  </div>
+  <div class="skyline"><img src="images/calgary-skyline-honey.png" alt="Calgary skyline"></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <img src="images/demibee-logo-yellow.png" alt="Demibee Tidy">
+        <p>Residential &amp; Commercial Cleaning Services in Calgary.</p>
+      </div>
+      <div>
+        <h4>Cleaning Services</h4>
+        <ul>
+          <li><a href="https://demibeetidy.com/services/residential-services/">Residential</a></li>
+          <li><a href="https://demibeetidy.com/services/move-in-out/">Move In / Out</a></li>
+          <li><a href="https://demibeetidy.com/services/event-cleaning/">Event</a></li>
+          <li><a href="https://demibeetidy.com/services/commercial-services/">Commercial</a></li>
+          <li><a href="https://demibeetidy.com/services/post-construction-cleaning/">Post-Construction</a></li>
+          <li><a href="https://demibeetidy.com/speciality-services/">Special Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="https://demibeetidy.com/about/">About</a></li>
+          <li><a href="https://demibeetidy.com/articles/">Articles</a></li>
+          <li><a href="https://demibeetidy.com/discount-offers/">Promotions</a></li>
+          <li><a href="https://demibeetidy.com/gift-card/">Gift Cards</a></li>
+          <li><a href="https://demibeetidy.com/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:4034003732">(403) 400-3732</a></li>
+          <li>Calgary + Area</li>
+          <li><a href="https://www.facebook.com/DemibeeTidy" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/demibeetidy/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr">2026</span> Demibee Tidy. All rights reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// services hover reveal
+const items=[...document.querySelectorAll('.svc')],frames=[...document.querySelectorAll('.stage-frame .ph')],slogan=document.getElementById('slogan');
+items.forEach(li=>li.addEventListener('mouseenter',()=>{
+  const i=+li.dataset.i;
+  items.forEach(x=>x.classList.toggle('on',x===li));
+  frames.forEach((f,j)=>f.classList.toggle('on',j===i));
+  slogan.innerHTML='<small>'+li.dataset.k+'</small>'+li.dataset.s;
+}));
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>
