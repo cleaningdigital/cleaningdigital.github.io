@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swift Maids | Pressure Washing, Window &amp; Rug Cleaning in Calgary</title>
+<meta name="description" content="Swift Maids is a locally owned Calgary cleaning company offering residential and commercial pressure washing, window cleaning and rug cleaning. Call 587-328-1819 for a free quote.">
+<link rel="icon" href="images/swift-maids-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0D54AE;
+  --blue-deep:#0A3F85;
+  --navy:#061A36;
+  --ink:#0E1B2C;
+  --ice:#EEF4FB;
+  --mist:#DCE8F6;
+  --spray:#2FC6F2;
+  --line:#C9D8EA;
+  --muted:#4F6077;
+  --white:#fff;
+  --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--white);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.display{font-family:Archivo,sans-serif;font-stretch:118%;font-weight:800;letter-spacing:-.02em;line-height:.98}
+.tag{font-family:Archivo,sans-serif;font-stretch:110%;font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);display:inline-flex;align-items:center;gap:10px}
+.tag::before{content:"";width:9px;height:9px;background:var(--spray);transform:rotate(45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Archivo,sans-serif;font-stretch:108%;font-weight:700;font-size:15.5px;padding:16px 26px;border-radius:999px;transition:transform .2s, background .2s, color .2s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-deep)}
+.btn-ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* image slot: placeholder shows until the real photo is added */
+.slot{position:relative;overflow:hidden;background:linear-gradient(140deg,#cfe0f3,#9fbde2 60%,#7aa3d6)}
+.slot::after{content:attr(data-label);position:absolute;inset:auto 14px 12px 14px;font:600 12px/1.3 Karla,sans-serif;color:rgba(6,26,54,.55);letter-spacing:.04em}
+.slot.dirty{background:linear-gradient(140deg,#6d6a62,#55524b 55%,#3f3d38)}
+.slot.dirty::after{color:rgba(255,255,255,.5)}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+
+/* utility bar */
+.util{background:var(--navy);color:#b9c8dd;font-size:14px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:9px 0}
+.util span{display:inline-flex;align-items:center;gap:8px}
+.util svg{width:15px;height:15px;color:var(--spray)}
+.util .r{display:flex;gap:26px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:86px}
+.logo img{height:66px;width:auto}
+nav ul{display:flex;gap:34px;list-style:none;font-weight:600;font-size:15.5px}
+nav a{position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--blue);transition:width .25s}
+nav a:hover::after,nav a.on::after{width:100%}
+.hd-cta{display:flex;align-items:center;gap:18px}
+.hd-phone{display:flex;flex-direction:column;line-height:1.15;text-align:right}
+.hd-phone small{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.hd-phone b{font-family:Archivo,sans-serif;font-stretch:112%;font-size:18px;color:var(--blue)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:.3s}
+
+/* hero */
+.hero{position:relative;background:var(--ice);overflow:hidden;padding:0}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1.08fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,4.5vw,66px);margin:20px 0 22px}
+.hero h1 em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:2%;right:2%;bottom:.04em;height:.12em;background:var(--spray);opacity:.55;z-index:-1}
+.hero p.lede{font-size:19px;color:var(--muted);max-width:520px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 32px}
+.hero-svc{display:flex;flex-wrap:wrap;gap:10px}
+.hero-svc span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:600}
+
+/* before/after */
+.ba{position:relative;aspect-ratio:16/11;user-select:none;touch-action:pan-y;--pos:50%}
+.ba .slot{position:absolute;inset:0}
+.ba .slot{z-index:1}
+.ba .after{clip-path:inset(0 0 0 var(--pos));z-index:2}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;background:#fff;transform:translateX(-50%);z-index:5;pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:50%;width:58px;height:58px;transform:translate(-50%,-50%) rotate(45deg);background:var(--blue);border:3px solid #fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(6,26,54,.35)}
+.ba .knob svg{transform:rotate(-45deg);width:26px;height:26px;color:#fff}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:6;margin:0}
+.ba .lbl{position:absolute;top:16px;z-index:4;font:700 12px/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:.14em;text-transform:uppercase;padding:9px 13px;background:rgba(6,26,54,.75);color:#fff;border-radius:6px}
+.ba .lbl.b{left:16px}.ba .lbl.a{right:16px;background:var(--blue)}
+.hero-main{position:relative}
+.hero-grid{display:block}
+.hero-copy{position:relative;z-index:3;width:44%;padding:64px 0 60px}
+.hero-visual{position:absolute;top:0;right:0;bottom:0;width:53%}
+.hero-visual::before,.hero-visual::after{content:"";position:absolute;top:0;bottom:0;right:0;clip-path:polygon(15% 0,100% 0,100% 100%,0 100%)}
+.hero-visual::before{left:-22px;background:var(--blue);z-index:1}
+.hero-visual::after{left:-40px;background:var(--spray);z-index:0}
+.hero-ba{position:absolute!important;inset:0;aspect-ratio:auto;clip-path:polygon(15% 0,100% 0,100% 100%,0 100%);z-index:2}
+.hero-ba .handle{width:4px;box-shadow:0 0 0 6px rgba(255,255,255,.18),0 0 30px rgba(255,255,255,.7)}
+.hero-ba .knob{width:68px;height:68px;border-radius:50%;transform:translate(-50%,-50%);background:#fff;border:0;box-shadow:0 10px 30px rgba(6,26,54,.35)}
+.hero-ba .knob::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(255,255,255,.8);animation:ring 2.2s ease-out infinite}
+.hero-ba .knob svg{transform:none;color:var(--blue);width:28px;height:28px}
+@keyframes ring{from{transform:scale(.85);opacity:1}to{transform:scale(1.35);opacity:0}}
+.hero-ba .lbl{top:30px;padding:10px 16px;font-size:12.5px;background:rgba(6,26,54,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);border-radius:999px}
+.hero-ba .lbl.b{left:19%}
+.hero-ba .lbl.a{right:30px;background:var(--blue);border-color:var(--blue)}
+.hero-trust{position:absolute;left:16%;right:28px;bottom:28px;z-index:7;pointer-events:none;display:flex;justify-content:space-between;gap:12px;padding:16px 22px;border-radius:16px;background:rgba(6,26,54,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);color:#fff}
+.hero-trust span{display:flex;align-items:center;gap:10px;font-family:Archivo,sans-serif;font-stretch:108%;font-weight:700;font-size:14.5px;white-space:nowrap}
+.hero-trust svg{width:22px;height:22px;color:var(--spray);flex:none}
+.hero-hint{position:absolute;left:var(--pos);top:calc(50% + 52px);transform:translateX(-50%);z-index:6;font:700 11px/1 Archivo,sans-serif;letter-spacing:.2em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.5);pointer-events:none;transition:opacity .4s}
+
+/* areas ticker */
+.ticker{background:var(--blue);color:#fff;overflow:hidden;margin-top:-1px}
+.ticker-track{display:flex;width:max-content;animation:tick 32s linear infinite}
+.ticker-track span{font-family:Archivo,sans-serif;font-stretch:122%;font-weight:700;font-size:22px;padding:20px 28px;display:flex;align-items:center;gap:56px;white-space:nowrap}
+.ticker-track span::after{content:"";width:10px;height:10px;background:var(--spray);transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* services board */
+.services{padding:120px 0 110px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(36px,4.4vw,60px);margin-top:16px;max-width:680px}
+.sec-head p{max-width:400px;color:var(--muted)}
+.board{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:start}
+.svc-list{list-style:none;border-top:1.5px solid var(--ink)}
+.svc-row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);cursor:pointer;transition:padding .3s}
+.svc-row .n{font-family:Archivo,sans-serif;font-stretch:90%;font-weight:600;color:var(--muted);font-size:15px}
+.svc-row h3{font-family:Archivo,sans-serif;font-stretch:118%;font-weight:800;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.015em;line-height:1.05;transition:color .25s}
+.svc-row p{color:var(--muted);font-size:16px;margin-top:8px;max-width:460px;display:none}
+.svc-row .chips{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.svc-row .chips span{font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--ice);color:var(--blue)}
+.svc-row .arrow{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;transition:.25s}
+.svc-row .arrow svg{width:20px;height:20px;transition:transform .25s}
+.svc-row.active h3{color:var(--blue)}
+.svc-row.active p{display:block}
+.svc-row.active .arrow{background:var(--blue);border-color:var(--blue);color:#fff}
+.svc-row.active .arrow svg{transform:rotate(-45deg)}
+.svc-row .m-img{display:none}
+.preview{position:sticky;top:120px;aspect-ratio:4/5;border-radius:200px 200px 200px 200px/120px 120px 120px 120px;overflow:hidden}
+.preview{border-radius:var(--r) 120px var(--r) var(--r)}
+.preview .slot{position:absolute;inset:0;opacity:0;transition:opacity .45s, transform .8s;transform:scale(1.04)}
+.preview .slot.show{opacity:1;transform:none}
+.preview .slot::after{bottom:84px}
+.preview-cap{position:absolute;left:18px;right:18px;bottom:18px;z-index:3;background:rgba(255,255,255,.95);border-radius:10px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.preview-cap a{color:var(--blue);font-size:14.5px}
+
+/* trust strip */
+.trust{background:var(--navy);color:#fff;padding:0}
+.trust-grid{display:grid;grid-template-columns:repeat(6,1fr)}
+.trust-item{padding:40px 22px;border-left:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:16px}
+.trust-item:last-child{border-right:1px solid rgba(255,255,255,.1)}
+.trust-item svg{width:34px;height:34px;color:var(--spray)}
+.trust-item b{font-family:Archivo,sans-serif;font-stretch:108%;font-weight:700;font-size:16.5px;line-height:1.25}
+
+/* about */
+.about{padding:130px 0;position:relative}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.about-img{position:relative}
+.about-img .slot{aspect-ratio:5/4;border-radius:var(--r);clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.about-img .stamp{position:absolute;right:-6px;top:-30px;width:132px;height:132px;transform:rotate(45deg);background:var(--blue);display:grid;place-items:center;border-radius:10px;box-shadow:0 18px 36px rgba(13,84,174,.35)}
+.about-img .stamp div{transform:rotate(-45deg);color:#fff;text-align:center;font-family:Archivo,sans-serif;font-stretch:115%;font-weight:800;font-size:15px;line-height:1.1}
+.about-img .stamp small{display:block;font-weight:600;font-size:11px;letter-spacing:.12em;opacity:.8;margin-top:4px}
+.about h2{font-size:clamp(34px,4vw,54px);margin:18px 0 22px}
+.about p{color:var(--muted);margin-bottom:16px}
+.pillars{margin-top:30px;display:grid;gap:0;border-top:1px solid var(--line)}
+.pillar{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);font-family:Archivo,sans-serif;font-stretch:110%;font-weight:700;font-size:19px}
+.pillar span{width:44px;height:44px;border-radius:12px;background:var(--ice);color:var(--blue);display:grid;place-items:center;font-size:14px}
+
+/* transformations */
+.transform{background:var(--ice);padding:120px 0}
+.ba-row{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:22px}
+.ba-card{background:#fff;border-radius:var(--r);padding:12px 12px 18px}
+.ba-card .ba{aspect-ratio:4/3;border-radius:10px;overflow:hidden}
+.ba-card.big{grid-row:span 2}
+.ba-card.big .ba{aspect-ratio:auto;height:calc(100% - 46px);min-height:420px}
+.ba-card h4{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:17px;margin:14px 6px 0;display:flex;justify-content:space-between}
+.ba-card h4 small{font-family:Karla,sans-serif;font-weight:600;color:var(--muted);font-size:14px}
+.center-link{text-align:center;margin-top:46px}
+
+/* how it works */
+.how{background:var(--navy);color:#fff;padding:120px 0;position:relative;overflow:hidden}
+.how::after{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-300px;border:2px solid rgba(255,255,255,.07);transform:rotate(45deg)}
+.how .tag{color:var(--spray)}
+.how h2{font-size:clamp(36px,4.4vw,60px);margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:70px;counter-reset:s}
+.step{padding:0 36px 0 0;position:relative}
+.step + .step{padding-left:36px;border-left:1px solid rgba(255,255,255,.14)}
+.step .num{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:110px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(47,198,242,.7)}
+.step h3{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:23px;margin:30px 0 12px;line-height:1.2}
+.step p{color:#a9bbd3}
+
+/* why */
+.why{padding:130px 0;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;right:-120px;top:80px;width:420px;height:420px;border:2px solid var(--mist);transform:rotate(45deg)}
+.why-layout{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.why-media{position:relative}
+.why-media .slot{aspect-ratio:3/4;clip-path:polygon(0 0,100% 0,100% 100%,22% 100%,0 82%);border-radius:var(--r) var(--r) 0 0}
+.why-media .why-badge{position:absolute;right:-30px;bottom:56px;z-index:3;background:var(--navy);color:#fff;border-radius:16px;padding:22px 24px;width:260px;box-shadow:0 24px 48px rgba(6,26,54,.28)}
+.why-badge b{display:block;font-family:Archivo,sans-serif;font-stretch:115%;font-weight:800;font-size:22px;line-height:1.1;margin:10px 0 6px}
+.why-badge span{font-size:14px;color:#a9bbd3}
+.why-badge i{display:grid;place-items:center;width:42px;height:42px;background:var(--spray);color:var(--navy);transform:rotate(45deg);border-radius:6px}
+.why-badge i svg{width:20px;height:20px;transform:rotate(-45deg)}
+.why-media .strip{position:absolute;left:-26px;top:40px;bottom:120px;width:10px;background:repeating-linear-gradient(180deg,var(--blue) 0 18px,transparent 18px 30px)}
+.why h2{font-size:clamp(36px,4.4vw,58px);margin:16px 0 18px}
+.why-intro{color:var(--muted);max-width:520px;margin-bottom:40px}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.why-card{position:relative;padding:30px 26px 28px;border-radius:var(--r);background:var(--ice);overflow:hidden;transition:background .35s,color .35s,transform .35s}
+.why-card .no{position:absolute;right:18px;top:12px;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:54px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--line);transition:.35s}
+.why-card .ic{width:52px;height:52px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--blue);margin-bottom:22px;transition:.35s}
+.why-card .ic svg{width:26px;height:26px}
+.why-card h3{font-family:Archivo,sans-serif;font-stretch:110%;font-weight:700;font-size:20px;line-height:1.2;margin-bottom:8px}
+.why-card p{color:var(--muted);font-size:15.5px;transition:.35s}
+.why-card:hover,.why-card.feat{background:var(--blue);color:#fff;transform:translateY(-4px)}
+.why-card:hover p,.why-card.feat p{color:#d6e5f8}
+.why-card:hover .no,.why-card.feat .no{-webkit-text-stroke-color:rgba(255,255,255,.35)}
+.why-card:hover .ic,.why-card.feat .ic{background:rgba(255,255,255,.14);color:#fff}
+.why-list:hover .why-card.feat:not(:hover){background:var(--ice);color:var(--ink);transform:none}
+.why-list:hover .why-card.feat:not(:hover) p{color:var(--muted)}
+.why-list:hover .why-card.feat:not(:hover) .ic{background:#fff;color:var(--blue)}
+.why-list:hover .why-card.feat:not(:hover) .no{-webkit-text-stroke-color:var(--line)}
+
+/* quote */
+.quote{padding:0 0 120px}
+.quote-box{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:22px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px rgba(6,26,54,.08)}
+.quote-info{background:var(--blue)}
+.quote-info{padding:60px 54px;color:#fff;position:relative;overflow:hidden}
+.quote-info::after{content:"";position:absolute;width:300px;height:300px;right:-150px;bottom:-150px;background:rgba(255,255,255,.07);transform:rotate(45deg)}
+.quote-info .tag{color:#cfe6ff}
+.quote-info h2{font-size:clamp(34px,3.8vw,52px);margin:18px 0 20px}
+.quote-info p{color:#d6e5f8;max-width:380px}
+.qi-list{list-style:none;margin-top:38px;display:grid;gap:22px}
+.qi-list li{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:center}
+.qi-list i{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center}
+.qi-list i svg{width:20px;height:20px}
+.qi-list small{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:#a9c8ee;font-weight:700}
+.qi-list b{font-size:17px}
+form{background:#fff;padding:54px;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center}
+form .full{grid-column:1/-1}
+label{display:block;font-size:13.5px;font-weight:700;margin-bottom:8px;color:var(--ink)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;background:#fbfdff;color:var(--ink);transition:border .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue)}
+textarea{min-height:120px;resize:vertical}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg input{display:none}
+.seg label{margin:0;border:1.5px solid var(--line);border-radius:10px;padding:14px;text-align:center;cursor:pointer;font-size:15.5px;transition:.2s}
+.seg input:checked + label{border-color:var(--blue);background:var(--ice);color:var(--blue)}
+form .btn{justify-content:center;width:100%;padding:18px}
+
+/* footer */
+footer{background:var(--navy);color:#a9bbd3;padding:90px 0 0;font-size:15.5px}
+.ft-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:50px;padding-bottom:70px}
+.ft-logo{display:inline-block;background:#fff;border-radius:14px;padding:12px 18px;margin-bottom:22px}
+.ft-logo img{height:64px}
+footer h5{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;color:#fff;font-size:16px;margin-bottom:20px;letter-spacing:.02em}
+footer ul{list-style:none;display:grid;gap:11px}
+footer a:hover{color:#fff}
+.ft-big{border-top:1px solid rgba(255,255,255,.1);overflow:hidden}
+.ft-big div{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:900;font-size:clamp(60px,13.5vw,210px);line-height:.8;color:rgba(255,255,255,.05);white-space:nowrap;text-align:center;padding-top:30px;letter-spacing:-.03em}
+.ft-bot{border-top:1px solid rgba(255,255,255,.1);padding:24px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14.5px}
+.ft-bot a{color:#fff;font-weight:700}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease, transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1100px){
+  nav ul{gap:22px}
+  .hd-phone{display:none}
+  .trust-grid{grid-template-columns:repeat(3,1fr)}
+  .trust-item{border-bottom:1px solid rgba(255,255,255,.1)}
+  .why-layout{gap:50px}
+  .ft-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:920px){
+  .util .r span:first-child{display:none}
+  nav{position:fixed;inset:86px 0 auto 0;background:#fff;border-bottom:1px solid var(--line);padding:10px 20px 24px;transform:translateY(-130%);transition:transform .35s;z-index:-1}
+  nav.open{transform:none}
+  nav ul{flex-direction:column;gap:0}
+  nav li a{display:block;padding:14px 0;border-bottom:1px solid var(--ice)}
+  .burger{display:block}
+  .hd-cta .btn{display:none}
+  .hero-grid,.about-grid,.board,.quote-box{grid-template-columns:1fr}
+  .hero-copy{width:auto;padding:48px 0 40px}
+  .hero-grid{min-height:0}
+  .hero-visual{position:relative;width:auto;aspect-ratio:4/3}
+  .hero-visual::before,.hero-visual::after{display:none}
+  .hero-ba{clip-path:none}
+  .hero-ba .lbl.b{left:16px}
+  .hero-trust{left:16px;right:16px;bottom:16px;padding:12px 14px}
+  .hero-trust span{font-size:12.5px;gap:6px}
+  .hero-trust svg{width:16px;height:16px}
+}
+@media (max-width:600px){
+  .hero-trust span:nth-child(3){display:none}
+  .hero-ba .knob{width:54px;height:54px}
+  .preview{display:none}
+  .svc-row{grid-template-columns:44px 1fr auto}
+  .svc-row .m-img{grid-column:1/-1;aspect-ratio:4/3;border-radius:12px;display:none}
+  .svc-row.active .m-img{display:block}
+  .ba-row{grid-template-columns:1fr}
+  .ba-card.big{grid-row:auto}
+  .ba-card.big .ba{height:auto;min-height:0;aspect-ratio:4/3}
+  .why-layout{grid-template-columns:1fr}
+  .why-media{max-width:460px}
+  .why-media .slot{aspect-ratio:4/3}
+  .why-media .why-badge{right:10px;bottom:24px}
+  .why-media .strip{display:none}
+  .steps{grid-template-columns:1fr;gap:50px}
+  .step,.step + .step{padding:0;border:0}
+  .step .num{font-size:80px}
+  .sec-head{flex-direction:column;align-items:start;gap:16px}
+  .about-img .stamp{width:104px;height:104px;right:10px}
+  .services,.about,.transform,.how,.why{padding:84px 0}
+  .quote-info,form{padding:40px 26px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .util{display:none}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .trust-item{padding:28px 18px}
+  .why-list{grid-template-columns:1fr}
+  .why-media .why-badge{width:200px;padding:16px 18px}
+  form{grid-template-columns:1fr}
+  .ft-top{grid-template-columns:1fr;gap:36px}
+  .hero h1 em{white-space:normal}
+  .ticker-track span{font-size:17px;padding:16px 20px;gap:40px}
+}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="util">
+  <div class="wrap">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>3614 3 St NE, Calgary, AB T2E 2W9</span>
+    <div class="r">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Mon - Fri: 8am to 10pm</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:5873281819">587-328-1819</a></span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Swift Maids home"><img src="images/swift-maids-logo.png" alt="Swift Maids logo"></a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#" class="on">Home</a></li>
+        <li><a href="#services">Cleaning Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#quote">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="hd-cta">
+      <div class="hd-phone"><small>Call us</small><b><a href="tel:5873281819">587-328-1819</a></b></div>
+      <a href="#quote" class="btn btn-blue">Get A Quote</a>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-main">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="tag">Locally owned in Calgary</span>
+      <h1 class="display">Calgary's Premier <em>Cleaning</em> Service Provider</h1>
+      <p class="lede">From driveways and storefronts to windows and rugs, Swift Maids delivers top-tier residential and commercial cleaning that leaves a pristine finish every time.</p>
+      <div class="hero-btns">
+        <a href="#quote" class="btn btn-blue">Get A Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:5873281819" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call Now</a>
+      </div>
+      <div class="hero-svc">
+        <span>Pressure Washing</span><span>Window Cleaning</span><span>Rug Cleaning</span>
+      </div>
+    </div>
+  </div>
+    <div class="hero-visual">
+      <div class="ba hero-ba" data-ba data-sweep>
+        <div class="slot dirty" data-label="hero-before.jpg"><img src="images/hero-before.jpg" alt="Driveway before pressure washing" onerror="this.remove()"></div>
+        <div class="slot after" data-label="hero-after.jpg"><img src="images/hero-after.jpg" alt="Driveway after pressure washing by Swift Maids" onerror="this.remove()"></div>
+        <span class="lbl b">Before</span><span class="lbl a">After</span>
+        <div class="handle"><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div></div>
+        <span class="hero-hint">DRAG</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+      </div>
+      <div class="hero-trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Fully Insured</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></svg>Eco-Friendly Products</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12l-8 8-9-9V4h7z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>No Hidden Fees</span>
+      </div>
+    </div>
+  </div>
+  <div class="ticker" aria-label="Service areas">
+    <div class="ticker-track">
+      <span>Calgary</span><span>Airdrie</span><span>Chestermere</span><span>Cochrane</span><span>Okotoks</span><span>Heritage Pointe</span>
+      <span>Calgary</span><span>Airdrie</span><span>Chestermere</span><span>Cochrane</span><span>Okotoks</span><span>Heritage Pointe</span>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Our Services</span><h2 class="display">Exterior to interior, one crew handles it all.</h2></div>
+      <p>Tailored cleaning for homes that deserve a refresh and businesses that want a better first impression and a healthier workplace.</p>
+    </div>
+    <div class="board">
+      <ul class="svc-list rv">
+        <li class="svc-row active" data-i="0">
+          <span class="n">01</span>
+          <div><h3>Pressure Washing</h3><p>Driveways, walkways, siding and building exteriors washed back to a like-new finish, without the grime, stains or buildup.</p><div class="chips"><span>Residential</span><span>Commercial</span></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="m-img slot" data-label="service-pressure-washing.jpg"><img src="images/service-pressure-washing.jpg" alt="Pressure washing a driveway in Calgary" onerror="this.remove()"></div>
+        </li>
+        <li class="svc-row" data-i="1">
+          <span class="n">02</span>
+          <div><h3>Window Cleaning</h3><p>Streak-free glass inside and out, so your home or storefront lets the light in and looks sharp from the street.</p><div class="chips"><span>Residential</span><span>Commercial</span></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="m-img slot" data-label="service-window-cleaning.jpg"><img src="images/service-window-cleaning.jpg" alt="Professional window cleaning" onerror="this.remove()"></div>
+        </li>
+        <li class="svc-row" data-i="2">
+          <span class="n">03</span>
+          <div><h3>Rug Cleaning</h3><p>Deep cleaning that lifts embedded dirt and stains and brings colour and softness back to your rugs.</p><div class="chips"><span>Residential</span><span>Commercial</span></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="m-img slot" data-label="service-rug-cleaning.jpg"><img src="images/service-rug-cleaning.jpg" alt="Professional rug cleaning" onerror="this.remove()"></div>
+        </li>
+        <li class="svc-row" data-i="3">
+          <span class="n">04</span>
+          <div><h3>Commercial Exteriors</h3><p>Storefronts, entrances and parking areas kept clean and welcoming, scheduled around your business hours.</p><div class="chips"><span>Commercial</span></div></div>
+          <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="m-img slot" data-label="service-commercial.jpg"><img src="images/service-commercial.jpg" alt="Commercial pressure washing of a storefront" onerror="this.remove()"></div>
+        </li>
+      </ul>
+      <div class="preview rv">
+        <div class="slot show" data-label="service-pressure-washing.jpg"><img src="images/service-pressure-washing.jpg" alt="" onerror="this.remove()"></div>
+        <div class="slot" data-label="service-window-cleaning.jpg"><img src="images/service-window-cleaning.jpg" alt="" onerror="this.remove()"></div>
+        <div class="slot" data-label="service-rug-cleaning.jpg"><img src="images/service-rug-cleaning.jpg" alt="" onerror="this.remove()"></div>
+        <div class="slot" data-label="service-commercial.jpg"><img src="images/service-commercial.jpg" alt="" onerror="this.remove()"></div>
+        <div class="preview-cap"><span id="capName">Pressure Washing</span><a href="#quote">More details &rarr;</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><b>Locally Owned &amp; Operated</b></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Fully Insured</b></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg><b>100% Satisfaction Guaranteed</b></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 12l-8 8-9-9V4h7z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><b>No Hidden Fees</b></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></svg><b>Eco-Friendly Cleaning Products</b></div>
+    <div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><b>Trained &amp; Certified Staff</b></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-img rv">
+      <div class="slot" data-label="swift-maids-team.jpg"><img src="images/swift-maids-team.jpg" alt="Swift Maids cleaning team" onerror="this.remove()"></div>
+      <div class="stamp"><div>Proudly<br>Calgary<small>LOCAL</small></div></div>
+    </div>
+    <div class="rv">
+      <span class="tag">About Us</span>
+      <h2 class="display">A local team with an all-in-one approach.</h2>
+      <p>Swift Maids is a proudly local Calgary company. Instead of juggling separate contractors, you get one trusted team for pressure washing, window cleaning and rug cleaning, for your home or your business.</p>
+      <p>Every job is done by trained, certified staff using eco-friendly products, with upfront pricing and no surprises.</p>
+      <div class="pillars">
+        <div class="pillar"><span>01</span>Customer Satisfaction</div>
+        <div class="pillar"><span>02</span>Quality Assurance</div>
+        <div class="pillar"><span>03</span>Professional Standards</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="transform" id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Gallery</span><h2 class="display">Before and After: Cleaning Transformations</h2></div>
+      <p>Drag the handle on any photo to see the difference a Swift Maids clean makes.</p>
+    </div>
+    <div class="ba-row rv">
+      <div class="ba-card big">
+        <div class="ba" data-ba>
+          <div class="slot dirty" data-label="gallery-patio-before.jpg"><img src="images/gallery-patio-before.jpg" alt="Patio before pressure washing" onerror="this.remove()"></div>
+          <div class="slot after" data-label="gallery-patio-after.jpg"><img src="images/gallery-patio-after.jpg" alt="Patio after pressure washing" onerror="this.remove()"></div>
+          <span class="lbl b">Before</span><span class="lbl a">After</span>
+          <div class="handle"><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare patio before and after">
+        </div>
+        <h4>Patio Pressure Washing <small>Residential</small></h4>
+      </div>
+      <div class="ba-card">
+        <div class="ba" data-ba>
+          <div class="slot dirty" data-label="gallery-window-before.jpg"><img src="images/gallery-window-before.jpg" alt="Window before cleaning" onerror="this.remove()"></div>
+          <div class="slot after" data-label="gallery-window-after.jpg"><img src="images/gallery-window-after.jpg" alt="Window after cleaning" onerror="this.remove()"></div>
+          <span class="lbl b">Before</span><span class="lbl a">After</span>
+          <div class="handle"><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare window before and after">
+        </div>
+        <h4>Window Cleaning <small>Commercial</small></h4>
+      </div>
+      <div class="ba-card">
+        <div class="ba" data-ba>
+          <div class="slot dirty" data-label="gallery-rug-before.jpg"><img src="images/gallery-rug-before.jpg" alt="Rug before cleaning" onerror="this.remove()"></div>
+          <div class="slot after" data-label="gallery-rug-after.jpg"><img src="images/gallery-rug-after.jpg" alt="Rug after cleaning" onerror="this.remove()"></div>
+          <span class="lbl b">Before</span><span class="lbl a">After</span>
+          <div class="handle"><div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></div></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare rug before and after">
+        </div>
+        <h4>Rug Cleaning <small>Residential</small></h4>
+      </div>
+    </div>
+    <div class="center-link"><a href="#" class="btn btn-ghost">See all projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="rv"><span class="tag">How It Works</span><h2 class="display">Three steps to a cleaner property.</h2></div>
+    <div class="steps">
+      <div class="step rv"><div class="num">01</div><h3>Contact Us for a Free Quote</h3><p>Reach us by phone, email or through the website and tell us what needs cleaning.</p></div>
+      <div class="step rv"><div class="num">02</div><h3>Schedule Your Cleaning</h3><p>Pick a time that works for you. Our scheduling is flexible around your day.</p></div>
+      <div class="step rv"><div class="num">03</div><h3>Relax and Enjoy</h3><p>Our team handles every detail, so you can enjoy a spotless space without lifting a finger.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap why-layout">
+    <div class="why-media rv">
+      <span class="strip"></span>
+      <div class="slot" data-label="service-commercial.jpg"><img src="images/service-commercial.jpg" alt="Swift Maids commercial pressure washing in Calgary" onerror="this.remove()"></div>
+      <div class="why-badge"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 12l-8 8-9-9V4h7z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></i><b>No Hidden Fees</b><span>Upfront pricing on every job</span></div>
+    </div>
+    <div>
+      <div class="rv">
+        <span class="tag">Why Choose Us</span>
+        <h2 class="display">Why Calgary trusts Swift Maids.</h2>
+        <p class="why-intro">Homeowners and businesses across Calgary count on us for cleaning that is done right, on time and at the price we quoted.</p>
+      </div>
+      <div class="why-list rv">
+        <div class="why-card feat"><span class="no">01</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.6 6.4L21 9l-5 4.4L17.5 20 12 16.6 6.5 20 8 13.4 3 9l6.4-.6z"/></svg></div><h3>Exceptional Expertise</h3><p>Skilled cleaners who know the right method for every surface and every job.</p></div>
+        <div class="why-card"><span class="no">02</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></div><h3>Reliability</h3><p>We show up when we say we will and finish the work the way we promised.</p></div>
+        <div class="why-card"><span class="no">03</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><h3>Professional Expertise</h3><p>Trained and certified staff who bring professional standards to every visit.</p></div>
+        <div class="why-card"><span class="no">04</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Transparency</h3><p>Upfront pricing and clear communication from your first quote to the final walkthrough.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap">
+    <div class="quote-box rv">
+      <div class="quote-info">
+        <span class="tag">Get A Quote</span>
+        <h2 class="display">Tell us what needs cleaning.</h2>
+        <p>Send us a few details and we'll get back to you with a free, no-obligation quote.</p>
+        <ul class="qi-list">
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></i><div><small>Call Now</small><b><a href="tel:5873281819">587-328-1819</a></b></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i><div><small>Address</small><b>3614 3 St NE, Calgary, AB T2E 2W9</b></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><small>Hours</small><b>Mon - Fri: 8am to 10pm</b></div></li>
+        </ul>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! We will be in touch.'">
+        <div class="full"><label for="nm">Name</label><input id="nm" required placeholder="Your full name"></div>
+        <div class="full"><label>Types of Service</label>
+          <div class="seg"><input type="radio" name="t" id="t1" checked><label for="t1">Residential</label><input type="radio" name="t" id="t2"><label for="t2">Commercial</label></div>
+        </div>
+        <div><label for="ph">Phone Number</label><input id="ph" type="tel" required placeholder="587-000-0000"></div>
+        <div><label for="em">Email</label><input id="em" type="email" placeholder="you@email.com"></div>
+        <div class="full"><label for="dt">Details</label><textarea id="dt" placeholder="Pressure washing, window cleaning, rug cleaning... tell us about the job"></textarea></div>
+        <div class="full"><button class="btn btn-blue" type="submit">Get A Quote</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap ft-top">
+    <div>
+      <a href="#" class="ft-logo"><img src="images/swift-maids-logo.png" alt="Swift Maids"></a>
+      <p>Calgary's premier cleaning service provider for residential and commercial pressure washing, window cleaning and rug cleaning.</p>
+    </div>
+    <div>
+      <h5>Services</h5>
+      <ul><li><a href="#services">Pressure Washing</a></li><li><a href="#services">Window Cleaning</a></li><li><a href="#services">Rug Cleaning</a></li><li><a href="#services">Janitorial Services</a></li><li><a href="#services">Gutter Cleaning</a></li></ul>
+    </div>
+    <div>
+      <h5>Service Areas</h5>
+      <ul><li>Calgary</li><li>Airdrie</li><li>Chestermere</li><li>Cochrane</li><li>Okotoks</li><li>Heritage Pointe</li></ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul><li><a href="tel:5873281819">587-328-1819</a></li><li>3614 3 St NE, Calgary, AB T2E 2W9</li><li>Mon - Fri: 8am to 10pm</li></ul>
+    </div>
+  </div>
+  <div class="ft-big"><div>SWIFT MAIDS</div></div>
+  <div class="wrap ft-bot">
+    <span>Copyright &copy; 2026 SwiftMaids. All rights reserved.</span>
+    <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital.</a></span>
+  </div>
+</footer>
+
+<script>
+// before/after sliders
+document.querySelectorAll('[data-ba]').forEach(b=>{
+  const r=b.querySelector('input');
+  const set=()=>b.style.setProperty('--pos',r.value+'%');
+  r.addEventListener('input',set);set();
+});
+// hero sweep on load
+const sw=document.querySelector('[data-sweep]');
+if(sw && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const r=sw.querySelector('input'),hint=sw.querySelector('.hero-hint');let t0=null,done=false;
+  const keys=[[0,50],[900,82],[1900,18],[2800,50]];
+  const step=ts=>{if(done)return;if(!t0)t0=ts;const t=ts-t0;let v=50;
+    for(let i=1;i<keys.length;i++){if(t<=keys[i][0]){const [a,va]=keys[i-1],[b,vb]=keys[i];const k=(t-a)/(b-a),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;v=va+(vb-va)*e;break}}
+    if(t>keys[keys.length-1][0]){v=50;done=true}
+    r.value=v;sw.style.setProperty('--pos',v+'%');if(!done)requestAnimationFrame(step)};
+  setTimeout(()=>requestAnimationFrame(step),700);
+  r.addEventListener('input',()=>{done=true;hint.style.opacity=0},{once:true});
+}
+// services board
+const rows=[...document.querySelectorAll('.svc-row')],shots=[...document.querySelectorAll('.preview .slot')],cap=document.getElementById('capName');
+rows.forEach(row=>{
+  const go=()=>{rows.forEach(x=>x.classList.remove('active'));row.classList.add('active');
+    const i=+row.dataset.i;shots.forEach((s,j)=>s.classList.toggle('show',i===j));cap.textContent=row.querySelector('h3').textContent;};
+  row.addEventListener('mouseenter',()=>{if(matchMedia('(min-width:921px)').matches)go()});
+  row.addEventListener('click',go);
+});
+// mobile nav
+const nav=document.getElementById('nav');
+document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
