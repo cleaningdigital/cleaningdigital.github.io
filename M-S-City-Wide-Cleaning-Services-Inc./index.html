@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning Services in Airdrie | M &amp; S City Wide Cleaning Services</title>
+<meta name="description" content="Top-quality apartment cleaning services in Airdrie. M &amp; S City Wide Cleaning Services uses eco-friendly, safe products. Call 403-990-0971.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1a3f;
+  --navy2:#132a63;
+  --yellow:#ffd21f;
+  --aqua:#2fd4c4;
+  --pink:#ff6b8b;
+  --bg:#f3f7ff;
+  --white:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--navy);line-height:1.6;font-size:17px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.wrap{width:min(1220px,92%);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.8rem;border-radius:100px;font-weight:700;font-size:1rem;border:3px solid var(--navy);transition:.25s;cursor:pointer;font-family:inherit;background:var(--yellow);color:var(--navy);box-shadow:5px 5px 0 var(--navy)}
+.btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--navy)}
+.btn.alt{background:var(--white)}
+.btn.dark{background:var(--navy);color:var(--yellow);border-color:var(--navy);box-shadow:5px 5px 0 var(--aqua)}
+.pill{display:inline-block;padding:.45rem 1rem;border-radius:100px;background:var(--navy);color:var(--yellow);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:#fff;color:var(--navy);border-bottom:4px solid var(--navy)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.brand{display:flex;align-items:center}
+.brand img{height:58px;width:auto}
+.logo-card{display:inline-block;background:#fff;border-radius:22px;padding:1rem 1.4rem;border:3px solid var(--yellow)}
+.logo-card img{height:62px;width:auto}
+nav ul{display:flex;gap:1.8rem;list-style:none;align-items:center}
+nav a.l{font-weight:700;font-size:.95rem}
+nav a.l:hover{color:#d94f1c}
+nav .btn{padding:.7rem 1.3rem;font-size:.92rem;box-shadow:3px 3px 0 var(--navy)}
+.burger{display:none;background:none;border:0;width:42px;height:42px;cursor:pointer}
+.burger span{display:block;height:3px;background:var(--navy);margin:6px 7px;border-radius:3px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:4rem 0 0}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:var(--navy2);right:-160px;top:-180px}
+.hero::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:34px solid var(--aqua);opacity:.25;left:-90px;bottom:60px}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.6rem);margin:1.4rem 0 1.4rem}
+.hero h1 span{color:var(--yellow)}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,var(--aqua) 62%,var(--aqua) 90%,transparent 90%)}
+.hero p.lead{font-size:1.2rem;max-width:33rem;color:#c8d6f5}
+.hero-cta{display:flex;gap:1.2rem;flex-wrap:wrap;margin:2.2rem 0 3.5rem}
+.stage{position:relative;height:560px}
+.disc{position:absolute;inset:20px 10px 10px 40px;border-radius:50%;border:6px solid var(--yellow);overflow:hidden;background:linear-gradient(150deg,var(--aqua),#1a8fa0)}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7);padding:1rem;background:repeating-linear-gradient(45deg,transparent 0 20px,rgba(255,255,255,.08) 20px 40px)}
+.disc img,.tile-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ring{position:absolute;left:-10px;bottom:20px;width:170px;height:170px;border-radius:50%;background:var(--yellow);color:var(--navy);display:grid;place-items:center;z-index:3;box-shadow:6px 6px 0 var(--navy2)}
+.ring svg{position:absolute;inset:0;animation:spin 16s linear infinite}
+.ring b{font-family:'Bricolage Grotesque',sans-serif;font-size:1.05rem;text-align:center;line-height:1.1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sticker{position:absolute;z-index:3;padding:.7rem 1.1rem;border-radius:14px;font-weight:700;font-size:.9rem;border:3px solid var(--navy);box-shadow:4px 4px 0 var(--navy);animation:float 5s ease-in-out infinite}
+.s1{right:0;top:50px;background:var(--aqua);color:var(--navy);transform:rotate(5deg)}
+.s2{right:20px;bottom:90px;background:var(--pink);color:var(--navy);transform:rotate(-4deg);animation-delay:1.5s}
+@keyframes float{50%{translate:0 -12px}}
+
+/* marquee */
+.marq{background:var(--yellow);color:var(--navy);border-top:4px solid var(--navy);border-bottom:4px solid var(--navy);overflow:hidden;transform:rotate(-1.2deg);margin:-1px -2% 0;position:relative;z-index:5}
+.track{display:flex;gap:3rem;white-space:nowrap;width:max-content;animation:slide 28s linear infinite;padding:1.1rem 0;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.6rem;text-transform:uppercase}
+.track span::after{content:"\2726";margin-left:3rem;color:var(--navy2)}
+@keyframes slide{to{transform:translateX(-50%)}}
+.hero-end{height:40px;background:var(--bg)}
+
+/* bento about */
+.about{padding:6.5rem 0 5rem}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.head h2{font-size:clamp(2.2rem,4.6vw,4rem);max-width:40rem;margin-top:1rem}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(150px,auto);gap:1.2rem}
+.tile{border-radius:28px;padding:2rem;border:3px solid var(--navy);position:relative;overflow:hidden;transition:.3s}
+.tile:hover{transform:translateY(-6px) rotate(-.6deg)}
+.t-main{grid-column:span 7;grid-row:span 2;background:var(--white)}
+.t-main h3{font-size:2rem;margin-bottom:1rem}
+.t-main p{color:#34466f;margin-bottom:1rem}
+.t-img{grid-column:span 5;grid-row:span 2;padding:0}
+.tile-img{position:absolute;inset:0;background:linear-gradient(150deg,var(--navy2),var(--aqua))}
+.t-eco{grid-column:span 4;background:var(--aqua)}
+.t-detail{grid-column:span 4;background:var(--yellow)}
+.t-sat{grid-column:span 4;background:var(--pink)}
+.tile .no{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:3.4rem;line-height:1;display:block;margin-bottom:.6rem}
+.tile h3.sm{font-size:1.45rem;margin-bottom:.5rem}
+.tile p.sm{font-size:.98rem}
+
+/* services */
+.services{background:var(--navy);color:#fff;padding:6.5rem 0;position:relative;overflow:hidden}
+.services::before{content:"";position:absolute;right:-120px;top:80px;width:380px;height:380px;border-radius:50%;background:var(--navy2)}
+.services .wrap{position:relative}
+.services .pill{background:var(--yellow);color:var(--navy)}
+.services .head p{max-width:26rem;color:#c8d6f5}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.svc{border-radius:26px;padding:1.8rem 1.6rem 1.6rem;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;border:3px solid #fff;color:var(--navy);transition:.3s;position:relative}
+.svc:hover{transform:translateY(-8px) rotate(1.2deg)}
+.svc .n{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:4rem;line-height:.9;opacity:.9}
+.svc h3{font-size:1.55rem}
+.svc .go{position:absolute;right:1.2rem;top:1.2rem;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--yellow);display:grid;place-items:center;transition:.3s}
+.svc:hover .go{transform:rotate(-45deg)}
+.c1{background:var(--yellow)}.c2{background:var(--aqua)}.c3{background:var(--pink)}.c4{background:#fff}
+.c5{background:var(--aqua)}.c6{background:var(--yellow)}.c7{background:var(--pink);grid-column:span 2}
+
+/* every corner */
+.cover{padding:6rem 0 5rem;overflow:hidden}
+.cover-top{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-bottom:3.5rem}
+.cover h2{font-size:clamp(2.2rem,4.6vw,4rem);margin-top:1rem}
+.cover p{color:#34466f;font-size:1.1rem}
+.cover-photos{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:4rem}
+.cp{position:relative;aspect-ratio:16/10;border-radius:30px;overflow:hidden;border:4px solid var(--navy);box-shadow:8px 8px 0 var(--navy);background:linear-gradient(150deg,var(--aqua),var(--navy2))}
+.cp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cp:nth-child(1){transform:rotate(-1.6deg)}
+.cp:nth-child(2){transform:rotate(1.6deg);margin-top:2rem}
+.big-words{border-top:4px solid var(--navy);border-bottom:4px solid var(--navy);padding:.6rem 0;overflow:hidden}
+.big-words .track{animation-duration:36s;font-size:clamp(3rem,8vw,6.5rem);padding:.3rem 0;color:transparent;-webkit-text-stroke:2px var(--navy)}
+.big-words .track span:nth-child(even){color:var(--navy);-webkit-text-stroke:0}
+.big-words .track span::after{color:var(--pink);-webkit-text-stroke:0}
+
+/* contact */
+.contact{padding:5rem 0 7rem}
+.cbox{background:var(--yellow);border:4px solid var(--navy);border-radius:42px;padding:3.5rem;display:grid;grid-template-columns:.95fr 1.05fr;gap:3.5rem;box-shadow:12px 12px 0 var(--navy);position:relative}
+.cbox h2{font-size:clamp(2.1rem,4vw,3.4rem);margin:1.1rem 0 1.2rem}
+.info{display:grid;gap:1.1rem;margin-top:2rem}
+.info div{background:var(--white);border:3px solid var(--navy);border-radius:18px;padding:.9rem 1.2rem;display:flex;flex-direction:column}
+.info small{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#4a5c88}
+.info a,.info span{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.25rem}
+form{background:var(--navy);color:#fff;border-radius:30px;padding:2.4rem;display:grid;gap:1.1rem;align-self:start;rotate:1.2deg}
+form h3{font-size:1.8rem;color:var(--yellow)}
+label{display:grid;gap:.4rem;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+input,textarea{font:inherit;padding:.9rem 1rem;border-radius:14px;border:3px solid transparent;background:#fff;color:var(--navy);text-transform:none;letter-spacing:0;font-weight:500}
+input:focus,textarea:focus{outline:none;border-color:var(--aqua)}
+textarea{min-height:120px;resize:vertical}
+form .btn{justify-self:start;border-color:var(--yellow)}
+
+/* footer */
+footer{background:var(--navy);color:#c8d6f5;padding:5rem 0 0;font-size:.97rem;position:relative}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:3rem;padding-bottom:3.5rem}
+footer .brand b{color:#fff}
+footer p{margin-top:1.2rem;max-width:22rem}
+footer h4{font-family:'Bricolage Grotesque',sans-serif;color:var(--yellow);font-size:1.2rem;margin-bottom:1.2rem}
+footer ul{list-style:none;display:grid;gap:.6rem}
+footer a:hover{color:var(--yellow)}
+.foot-bar{border-top:2px solid var(--navy2);padding:1.5rem 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.9rem}
+.foot-bar a{color:var(--yellow);font-weight:700;border-bottom:2px solid var(--aqua)}
+
+.rv{opacity:0;transform:translateY(28px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1020px){
+  .hero-grid,.cover-top,.cbox{grid-template-columns:1fr}
+  .stage{height:440px}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .t-main,.t-img{grid-column:span 6}
+  .t-img{min-height:280px}
+  .t-eco,.t-detail,.t-sat{grid-column:span 6}
+  .sgrid{grid-template-columns:repeat(2,1fr)}
+  .c7{grid-column:span 2}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .burger{display:block}
+  nav ul{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:1.5rem 4%;gap:1.2rem;display:none;align-items:flex-start;border-bottom:4px solid var(--navy)}
+  nav ul.open{display:flex}
+  .cbox{padding:2rem}
+}
+@media(max-width:700px){
+  .cover-photos{grid-template-columns:1fr}
+  .cp:nth-child(2){margin-top:0}
+  .brand img{height:48px}
+}
+@media(max-width:560px){
+  .sgrid{grid-template-columns:1fr}
+  .c7{grid-column:auto}
+  .foot-grid{grid-template-columns:1fr}
+  .stage{height:380px}
+  .ring{width:130px;height:130px}
+  .track{font-size:1.2rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="M &amp; S City Wide Cleaning Services home">
+      <img src="images/logo-horizontal.png" alt="M &amp; S City Wide Cleaning Services, Airdrie" width="174" height="58">
+    </a>
+    <nav>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+      <ul id="menu">
+        <li><a class="l" href="#top">Home</a></li>
+        <li><a class="l" href="#about">About us</a></li>
+        <li><a class="l" href="#services">Services</a></li>
+        <li><a class="l" href="#contact">Contact</a></li>
+        <li><a class="btn" href="tel:4039900971">403-990-0971</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Airdrie, Alberta</span>
+      <h1>Top-quality <u>apartment cleaning</u> services in <span>Airdrie</span></h1>
+      <p class="lead">Let M &amp; S City Wide Cleaning Services shine your houses the way you have always desired. Call us today!</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:4039900971">Call us: 403-990-0971</a>
+        <a class="btn alt" href="#services">Our services</a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="disc">
+        <div class="ph">Hero photo<br>images/hero.jpg</div>
+        <img src="images/hero.jpg" alt="Cleaner vacuuming a bright living room in an Airdrie apartment" onerror="this.remove()">
+      </div>
+      <div class="ring">
+        <svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="19" letter-spacing="3" fill="#0a1a3f"><textPath href="#c">CALL US TODAY * CALL US TODAY * </textPath></text></svg>
+        <b>403<br>990<br>0971</b>
+      </div>
+      <div class="sticker s1">Eco-friendly, safe products</div>
+      <div class="sticker s2">Great attention to detail</div>
+    </div>
+  </div>
+  <div style="height:70px"></div>
+</section>
+
+<div class="marq" aria-hidden="true">
+  <div class="track">
+    <span>Bedroom cleaning</span><span>Bathroom cleaning</span><span>Apartment cleaning</span><span>Daily cleaning</span><span>Commercial cleaning</span><span>Ceiling cleaning</span><span>Building cleaning</span>
+    <span>Bedroom cleaning</span><span>Bathroom cleaning</span><span>Apartment cleaning</span><span>Daily cleaning</span><span>Commercial cleaning</span><span>Ceiling cleaning</span><span>Building cleaning</span>
+  </div>
+</div>
+<div class="hero-end"></div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="pill">About us</span>
+        <h2>Dust, stains and smudges? We handle every inch.</h2>
+      </div>
+    </div>
+    <div class="bento rv">
+      <div class="tile t-main">
+        <h3>Thorough dusting, scrubbing and vacuuming.</h3>
+        <p>Are you looking for cleaning services that would provide thorough dusting, scrubbing and vacuuming to every inch of your house in Airdrie? If yes, then our team of professionals at M &amp; S City Wide Cleaning Services is your ideal choice to eliminate all the dust and stains that have always bothered you after a long day at work.</p>
+        <p>When you think of hiring a professional maid service, you need to choose a company that offers you high-quality cleaning services by using only eco-friendly and safe cleaning products.</p>
+        <a class="btn dark" href="#contact" style="margin-top:.6rem">Write to us</a>
+      </div>
+      <div class="tile t-img">
+        <div class="tile-img"><div class="ph">Photo<br>images/about-1.jpg</div><img src="images/about-1.jpg" alt="Spotless bathroom with sparkling fixtures" onerror="this.remove()"></div>
+      </div>
+      <div class="tile t-eco"><span class="no">01</span><h3 class="sm">Eco-friendly and safe</h3><p class="sm">Only eco-friendly and safe cleaning products are used.</p></div>
+      <div class="tile t-detail"><span class="no">02</span><h3 class="sm">Attention to detail</h3><p class="sm">Our professionals put great attention to detail into every job.</p></div>
+      <div class="tile t-sat"><span class="no">03</span><h3 class="sm">Your satisfaction first</h3><p class="sm">We fulfill your specific cleaning needs to perfection.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <span class="pill">Products and services</span>
+        <h2>What we clean for you.</h2>
+      </div>
+      <p>We provide top-notch services for bathrooms, bedrooms and apartment cleaning, and we cover every height and corner of your space.</p>
+    </div>
+    <div class="sgrid rv">
+      <a class="svc c1" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">01</span><h3>Bedroom cleaning</h3></a>
+      <a class="svc c2" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">02</span><h3>Bathroom cleaning</h3></a>
+      <a class="svc c3" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">03</span><h3>Apartment cleaning</h3></a>
+      <a class="svc c4" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">04</span><h3>Daily cleaning</h3></a>
+      <a class="svc c5" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">05</span><h3>Commercial cleaning</h3></a>
+      <a class="svc c6" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">06</span><h3>Ceiling cleaning</h3></a>
+      <a class="svc c7" href="#contact"><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">07</span><h3>Building cleaning</h3></a>
+    </div>
+  </div>
+</section>
+
+<section class="cover">
+  <div class="wrap">
+    <div class="cover-top rv">
+      <div>
+        <span class="pill">Every height and corner</span>
+        <h2>From stubborn smudges to sparkling clean.</h2>
+      </div>
+      <p>From rinsing stubborn smudges in your bathrooms to leaving your carpets, floors and upholstery in your living and bedrooms spotless, we cover every height and corner of your apartment and leave them sparkling clean before we leave!</p>
+    </div>
+    <div class="cover-photos rv">
+      <div class="cp"><div class="ph">Photo<br>images/about-2.jpg</div><img src="images/about-2.jpg" alt="Freshly cleaned sofa with plumped cushions and a neat throw" loading="lazy" onerror="this.remove()"></div>
+      <div class="cp"><div class="ph">Photo<br>images/clean-detail.jpg</div><img src="images/clean-detail.jpg" alt="Freshly vacuumed carpet beside a tidy sofa" loading="lazy" onerror="this.remove()"></div>
+    </div>
+  </div>
+  <div class="big-words" aria-hidden="true">
+    <div class="track">
+      <span>Bathrooms</span><span>Carpets</span><span>Floors</span><span>Upholstery</span><span>Living rooms</span><span>Bedrooms</span>
+      <span>Bathrooms</span><span>Carpets</span><span>Floors</span><span>Upholstery</span><span>Living rooms</span><span>Bedrooms</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div>
+        <span class="pill">Contact</span>
+        <h2>Call us to get full-service cleaning in Airdrie!</h2>
+        <p>Give us a call to get full-service cleaning from our professional team in Airdrie.</p>
+        <div class="info">
+          <div><small>Call us</small><a href="tel:4039900971">403-990-0971</a></div>
+          <div><small>Email</small><a href="mailto:maryjaneligaray@gmail.com">maryjaneligaray@gmail.com</a></div>
+          <div><small>Address</small><span>263 Morningside Green SW, Airdrie, AB T4B 0C2</span></div>
+          <div><small>Language spoken</small><span>English</span></div>
+        </div>
+      </div>
+      <form action="mailto:maryjaneligaray@gmail.com" method="post" enctype="text/plain">
+        <h3>Write us</h3>
+        <label>Name*<input type="text" name="name" required></label>
+        <label>Email*<input type="email" name="email" required></label>
+        <label>Comment*<textarea name="comment" required></textarea></label>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo-card" aria-label="M &amp; S City Wide Cleaning Services home"><img src="images/logo-horizontal.png" alt="M &amp; S City Wide Cleaning Services, Airdrie" width="186" height="62"></a>
+        <p>Top-quality cleaning services in Airdrie, using only eco-friendly and safe cleaning products.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li>Bedroom cleaning</li>
+          <li>Bathroom cleaning</li>
+          <li>Apartment cleaning</li>
+          <li>Daily cleaning</li>
+          <li>Commercial cleaning</li>
+          <li>Ceiling cleaning</li>
+          <li>Building cleaning</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>263 Morningside Green SW,<br>Airdrie, AB T4B 0C2</li>
+          <li><a href="tel:4039900971">403-990-0971</a></li>
+          <li><a href="mailto:maryjaneligaray@gmail.com">maryjaneligaray@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>&copy; 2026 M &amp; S City Wide Cleaning Services. All rights reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>

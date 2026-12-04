@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mrs.Maid | Professional and Affordable Cleaning in Calgary</title>
+<meta name="description" content="Mrs.Maid is a Calgary based company providing professional and affordable residential cleaning in Calgary, Airdrie, Chestermere and Cochrane. Eco-friendly, pet and child friendly products.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23738064'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sage:#738064; --sage-d:#56633f; --moss:#283021; --ink:#1f251a;
+  --linen:#f3efe4; --paper:#fbf9f3; --mist:#e3e7d8; --clay:#c4825a; --line:rgba(40,48,33,.14);
+  --serif:"Young Serif",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.eyebrow{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--sage-d);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.4vw,56px)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15.5px;transition:.25s;border:1.5px solid transparent;cursor:pointer}
+.btn-dark{background:var(--moss);color:var(--linen)}
+.btn-dark:hover{background:var(--sage-d)}
+.btn-line{border-color:var(--moss)}
+.btn-line:hover{background:var(--moss);color:var(--linen)}
+.mark{display:inline-grid;place-items:center;background:var(--sage);color:#fff;border-radius:10px}
+.mark svg{width:70%;height:70%}
+
+/* header */
+.top{background:var(--moss);color:var(--mist);font-size:13.5px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+.top a:hover{color:#fff}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(251,249,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:48px;height:48px}
+.brand b{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:-.01em}
+.links{display:flex;gap:34px;font-weight:500;font-size:15.5px}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;height:1.5px;width:0;background:var(--sage);transition:.25s}
+.links a:hover::after{width:100%}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:.3s}
+
+/* hero */
+.hero{padding:64px 0 40px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,6vw,82px);margin:22px 0 24px}
+.hero h1 em{font-style:normal;color:var(--sage)}
+.hero p.lead{font-size:19px;max-width:520px;color:#46503c}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.areas span{border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:14px;font-weight:500;background:#fff}
+.hero-visual{position:relative;height:620px}
+.hero-visual .ph{position:absolute;inset:0 0 70px 40px;clip-path:polygon(0 0,100% 0,100% 100%,18% 100%,0 82%);overflow:hidden}
+.hero-visual .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translateX(-2%)}}
+.note{position:absolute;left:0;bottom:0;width:300px;background:var(--linen);padding:26px 26px 22px;box-shadow:0 30px 60px -30px rgba(40,48,33,.45);transform:rotate(-2deg)}
+.note::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;background:rgba(115,128,100,.45);transform:translateX(-50%) rotate(3deg)}
+.note p{font-family:var(--serif);font-size:21px;line-height:1.3}
+.note small{display:block;margin-top:12px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-d);font-weight:600}
+.badge-eco{position:absolute;right:-14px;top:36px;width:128px;height:128px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;text-align:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;line-height:1.35;animation:spin 22s linear infinite}
+.badge-eco i{font-style:normal;display:block;font-family:var(--serif);font-size:24px;letter-spacing:0;text-transform:none;animation:spin 22s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* why */
+.why{padding:120px 0 110px}
+.why .wrap{display:grid;grid-template-columns:420px 1fr;gap:80px;align-items:start}
+.circle{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;margin-top:30px}
+.circle img{width:100%;height:100%;object-fit:cover}
+.why-side h2{margin-top:16px}
+.why-side .intro{margin-top:22px;color:#46503c;font-size:18px}
+.pledges{list-style:none;border-top:1px solid var(--line)}
+.pledges li{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:34px 0;border-bottom:1px solid var(--line)}
+.pledges .n{font-family:var(--serif);font-size:44px;color:var(--sage);line-height:1}
+.pledges h3{font-size:27px;margin-bottom:10px}
+.pledges p{color:#4b5442}
+
+/* services switcher */
+.svc{background:var(--linen);padding:110px 0}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:56px;flex-wrap:wrap}
+.svc-head p{max-width:420px;color:#4b5442}
+.switch{display:grid;grid-template-columns:330px 1fr;gap:0;background:var(--paper);border:1px solid var(--line)}
+.tabs{border-right:1px solid var(--line);display:flex;flex-direction:column}
+.tab{all:unset;cursor:pointer;padding:30px 30px;border-bottom:1px solid var(--line);display:block;transition:.25s;position:relative}
+.tab:last-child{border-bottom:0}
+.tab small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--sage-d);margin-bottom:6px}
+.tab span{font-family:var(--serif);font-size:27px;line-height:1.15}
+.tab[aria-selected=true]{background:var(--moss);color:var(--linen)}
+.tab[aria-selected=true] small{color:#b9c4a6}
+.tab:focus-visible{outline:2px solid var(--clay);outline-offset:-4px}
+.tab small.hot{color:var(--clay)}
+.tab small.hot::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--clay);margin-right:8px;vertical-align:1px}
+.panel{display:none;grid-template-columns:1fr 1fr;min-height:470px}
+.panel.on{display:grid;animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.panel .pic{overflow:hidden}
+.panel .pic img{width:100%;height:100%;object-fit:cover}
+.panel .txt{padding:44px 42px}
+.panel h3{font-size:34px;margin-bottom:16px}
+.panel p{color:#4b5442}
+.checks{list-style:none;margin-top:24px;display:grid;gap:10px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500;font-size:15.5px}
+.checks li::before{content:"";flex:0 0 18px;height:18px;margin-top:3px;border-radius:50%;background:var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/11px no-repeat}
+.panel .more{margin-top:28px;display:inline-flex;gap:8px;font-weight:600;border-bottom:1.5px solid var(--sage);padding-bottom:3px}
+
+/* extras index */
+.extras{background:var(--moss);color:var(--linen);padding:110px 0;position:relative;overflow:hidden}
+.extras .eyebrow{color:#b9c4a6}
+.extras-top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
+.dishes{border:1px solid rgba(243,239,228,.25);padding:14px;display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center}
+.dishes img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px 60px 4px 4px}
+.dishes > div{display:flex;flex-direction:column;gap:18px;padding-right:14px}
+.dishes .mark{width:58px;height:58px;flex:0 0 58px;background:var(--clay)}
+.dishes p{font-family:var(--serif);font-size:22px;line-height:1.3}
+.index{display:grid;grid-template-columns:1fr 1fr;column-gap:60px}
+.row{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:26px 0;border-top:1px solid rgba(243,239,228,.18);transition:.3s}
+.row:hover{padding-left:10px}
+.row .k{font-size:13px;color:#b9c4a6;font-weight:600;padding-top:8px}
+.row h3{font-size:28px;margin-bottom:6px}
+.row p{color:#cdd3c2;font-size:15.5px;max-width:470px}
+
+/* packages */
+.pack{padding:120px 0}
+.pack .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:90px;align-items:center}
+.frame{position:relative;padding:0 26px 26px 0}
+.frame::before{content:"";position:absolute;inset:26px 0 0 26px;border:1.5px solid var(--sage)}
+.frame img{position:relative;width:100%;aspect-ratio:1/1;object-fit:cover}
+.pack h2{margin:16px 0 22px}
+.pack p.copy{color:#4b5442;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 14px}
+.chip{all:unset;cursor:pointer;border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600;font-size:14.5px;transition:.2s;background:#fff}
+.chip:hover{border-color:var(--sage)}
+.chip[aria-pressed=true]{background:var(--sage);border-color:var(--sage);color:#fff}
+.chip:focus-visible{outline:2px solid var(--clay)}
+.picked{font-size:14.5px;color:#5c6652;min-height:24px;margin-bottom:24px}
+
+/* area + hours */
+.area{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area .wrap{display:grid;grid-template-columns:1.5fr 1fr}
+.cities{padding:80px 60px 80px 0;border-right:1px solid var(--line)}
+.cities ul{list-style:none;margin-top:26px}
+.cities li{font-family:var(--serif);font-size:clamp(36px,5vw,64px);line-height:1.15;display:flex;align-items:baseline;gap:18px;color:var(--ink)}
+.cities li small{font-family:var(--sans);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-d);font-weight:600}
+.cities li:nth-child(even){padding-left:60px;color:var(--sage)}
+.hours{padding:80px 0 80px 60px;display:flex;flex-direction:column;justify-content:center}
+.hours .big{font-family:var(--serif);font-size:40px;line-height:1.1;margin:18px 0 8px}
+.hours p{color:#4b5442}
+.hours .contact-lines{margin-top:30px;display:grid;gap:14px}
+.hours .contact-lines a{display:flex;gap:12px;align-items:center;font-weight:600;font-size:17px}
+.hours .contact-lines svg{width:20px;height:20px;color:var(--sage)}
+
+/* quote */
+.quote{padding:120px 0;background:linear-gradient(180deg,var(--paper) 0,var(--paper) 30%,var(--mist) 30%)}
+.quote-card{display:grid;grid-template-columns:1fr 1.15fr;background:var(--paper);box-shadow:0 40px 80px -50px rgba(40,48,33,.5);border:1px solid var(--line)}
+.quote-l{background:var(--sage);position:relative;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.quote-l .bigmark{position:absolute;right:-60px;top:-40px;width:380px;height:380px;color:rgba(255,255,255,.14)}
+.quote-l .bigmark+div{position:relative}
+.quote-l > div{position:relative;color:var(--linen);padding:44px}
+.quote-l h3{font-size:34px;margin-bottom:12px}
+.quote-l a{display:block;font-weight:600;font-size:18px;margin-top:6px}
+form{padding:54px 54px 50px}
+form h2{font-size:clamp(32px,3.6vw,46px);margin:14px 0 30px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f{display:flex;flex-direction:column;gap:7px;margin-bottom:18px}
+.f label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#4b5442}
+.f input,.f select,.f textarea{font:inherit;font-size:16px;padding:14px 16px;border:1.5px solid var(--line);background:#fff;border-radius:6px;color:var(--ink);transition:.2s}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--sage);box-shadow:0 0 0 4px rgba(115,128,100,.15)}
+.f textarea{min-height:110px;resize:vertical}
+.form-note{font-size:13.5px;color:#6a7360;margin-top:14px}
+.sent{display:none;margin-top:16px;padding:14px 16px;background:var(--mist);border-left:3px solid var(--sage);font-weight:500}
+
+/* footer */
+footer{background:var(--ink);color:#cdd3c2;padding:80px 0 30px}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(243,239,228,.14)}
+footer .brand b{color:var(--linen)}
+footer h4{color:var(--linen);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a:hover{color:#fff}
+.f-about{margin-top:18px;max-width:330px;font-size:15.5px}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{width:42px;height:42px;border:1px solid rgba(243,239,228,.25);border-radius:50%;display:grid;place-items:center;transition:.2s}
+.social a:hover{background:var(--sage);border-color:var(--sage)}
+.social svg{width:17px;height:17px}
+.f-bot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;font-size:14px}
+.f-bot a{color:var(--linen);font-weight:600;border-bottom:1px solid var(--sage)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* responsive */
+@media (max-width:1080px){
+  .links{display:none}
+  .burger{display:block}
+  .links.open{display:flex;position:absolute;top:78px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper);border-bottom:1px solid var(--line)}
+  .links.open a{padding:16px 24px;border-top:1px solid var(--line)}
+  .hero .wrap,.why .wrap,.pack .wrap,.extras-top,.quote-card,.area .wrap{grid-template-columns:1fr}
+  .why .wrap{gap:40px}
+  .circle{max-width:380px;margin:0}
+  .switch{grid-template-columns:1fr}
+  .tabs{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .tab{border-bottom:0;border-right:1px solid var(--line);flex:1 0 auto;padding:22px 24px}
+  .tab span{font-size:22px}
+  .cities{padding:70px 0 40px;border-right:0}
+  .hours{padding:40px 0 70px;border-top:1px solid var(--line)}
+  .f-top{grid-template-columns:1fr 1fr}
+  .quote-l{min-height:340px}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 32px)}
+  .top .hide-m{display:none}
+  .nav .wrap{height:68px}
+  .links.open{top:68px}
+  .nav-cta .btn{display:none}
+  .brand .mark{width:42px;height:42px}
+  .brand b{font-size:23px}
+  .hero{padding:40px 0 20px}
+  .hero-visual{height:470px}
+  .hero-visual .ph{inset:0 0 90px 0}
+  .note{width:250px;padding:20px}
+  .note p{font-size:18px}
+  .badge-eco{right:8px;top:14px;width:104px;height:104px;font-size:10.5px}
+  .badge-eco i{font-size:19px}
+  .why,.svc,.extras,.pack,.quote{padding:80px 0}
+  .tabs{flex-direction:column;overflow:visible}
+  .tab{border-right:0;border-bottom:1px solid var(--line);padding:18px 22px}
+  .pledges li{grid-template-columns:56px 1fr;gap:12px}
+  .pledges .n{font-size:34px}
+  .panel{grid-template-columns:1fr}
+  .panel .pic{height:240px}
+  .panel .txt{padding:30px 24px}
+  .index{grid-template-columns:1fr}
+  .cities li:nth-child(even){padding-left:28px}
+  .grid2{grid-template-columns:1fr;gap:0}
+  .dishes{grid-template-columns:110px 1fr;gap:16px}
+  .dishes p{font-size:18px}
+  form{padding:38px 22px}
+  .quote-l div{padding:28px 22px}
+  .f-top{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo-mark" viewBox="140 134 616 620"><path fill="currentColor" fill-rule="evenodd" d="M440.1,742.2C432.2,738.2 429.7,727.8 435.3,722.2C437.8,719.7 438.7,719.5 445.6,719.5C455.1,719.5 457.0,721.2 457.0,729.6C457.0,734.1 456.5,735.5 453.9,738.4C452.3,740.3 449.9,742.2 448.7,742.5C447.5,742.9 445.8,743.3 445.0,743.6C444.2,743.8 441.9,743.2 440.1,742.2ZM268.5,742.3C267.4,742.1 262.4,741.0 257.5,739.9C252.5,738.8 246.1,736.8 243.2,735.5C237.1,732.7 225.0,723.1 219.1,716.4C213.8,710.3 204.5,691.1 202.4,681.8C201.5,677.8 200.2,671.8 199.4,668.5C198.7,665.2 197.6,656.2 197.0,648.5C196.4,640.8 195.4,632.0 194.9,629.0C194.4,626.0 192.8,616.3 191.5,607.5C187.7,582.5 186.1,573.5 183.0,559.0C181.4,551.6 179.6,539.6 179.0,532.5C177.2,510.4 173.9,490.0 171.5,486.4C170.7,485.2 167.6,482.8 164.5,481.0C158.0,477.3 152.9,471.1 149.9,463.2C147.3,456.3 146.9,431.2 149.3,424.3C154.3,409.8 174.0,396.1 190.0,396.0C194.3,396.0 197.3,395.5 198.8,394.4L201.0,392.9L201.0,356.7C201.0,316.3 201.5,312.5 207.3,304.1C217.2,289.8 224.3,284.1 236.7,280.5C247.8,277.3 250.4,275.7 252.8,271.0C254.4,267.6 254.6,266.3 253.8,263.7C251.5,256.6 250.8,245.4 251.3,223.3C251.7,201.4 251.9,199.8 254.1,195.8C256.1,192.1 256.5,189.5 257.0,176.2C257.9,157.9 259.6,153.9 269.0,148.3L274.4,145.0L295.5,144.8C334.0,144.4 337.6,144.6 345.0,148.3C350.9,151.2 351.8,152.1 355.0,158.0C358.3,164.3 358.4,165.0 359.1,178.5C359.6,189.9 360.1,193.6 362.1,198.5C364.4,204.3 364.5,205.4 364.3,228.0C364.2,249.0 364.0,252.2 362.1,258.0C357.7,271.8 360.0,275.4 376.5,280.0C380.9,281.2 386.3,283.2 388.5,284.5C395.1,288.3 407.1,301.7 411.0,309.5L414.5,316.4L414.5,354.8C414.6,400.3 413.1,396.0 429.1,396.0C447.8,396.0 448.6,395.4 450.0,380.9C452.6,354.0 456.1,335.7 462.0,318.0C472.0,287.8 473.0,283.2 473.0,265.7C473.0,247.5 472.6,246.4 465.6,247.5C457.8,248.7 451.1,251.0 445.0,254.6C439.6,257.9 438.0,258.3 430.2,258.7C415.3,259.6 413.4,256.3 414.6,231.1C415.5,210.3 418.2,201.0 427.8,186.1C435.1,174.7 439.9,169.4 450.3,161.2C459.5,153.9 463.6,151.8 476.5,147.9L487.5,144.5L576.5,144.5L665.5,144.5L669.5,146.6C680.5,152.5 682.0,156.9 682.0,183.4C682.0,206.6 681.1,210.6 674.5,217.5C667.9,224.2 663.5,225.0 630.9,225.0C604.4,225.0 603.3,225.1 599.0,227.3C595.7,228.9 593.8,230.8 592.1,234.1L589.7,238.6L593.0,245.8C598.6,257.9 605.4,262.6 620.5,264.6C626.1,265.3 633.4,269.1 635.0,272.0C636.9,275.6 636.2,286.4 633.8,289.5C628.0,296.9 619.2,296.8 599.5,289.1C590.8,285.7 588.1,285.3 586.2,287.2C583.9,289.5 585.0,294.6 590.0,304.6C597.8,320.3 610.2,332.4 621.7,335.4C627.1,336.9 633.6,340.0 639.5,344.0C641.7,345.5 645.4,347.9 647.8,349.5C656.0,354.9 669.6,371.4 673.0,380.0C676.4,388.9 680.0,394.8 682.2,395.4C683.5,395.7 688.8,396.0 694.0,396.0C715.6,396.0 731.7,405.0 740.6,422.0C743.4,427.4 743.5,427.8 743.4,442.6C743.3,457.3 743.2,458.0 740.3,464.1C737.0,470.9 730.6,478.2 725.0,481.5C719.9,484.5 717.2,490.3 715.4,501.7C714.6,507.1 713.3,514.9 712.5,519.0C709.5,534.6 708.9,539.4 707.9,551.8C707.4,558.8 706.6,566.8 706.0,569.5C705.5,572.2 704.2,580.7 703.1,588.3C702.0,595.8 700.4,604.6 699.6,607.8C698.8,610.9 697.7,617.5 697.0,622.5C696.4,627.5 694.7,637.3 693.4,644.4C692.0,651.5 690.5,662.7 690.0,669.4C689.4,678.7 688.6,683.3 686.3,689.5C683.1,698.4 672.5,715.2 665.8,722.1C660.1,728.0 646.5,736.8 642.1,737.6C640.1,737.9 635.6,739.1 632.0,740.3C625.7,742.3 623.2,742.4 559.5,742.8L493.5,743.2L490.0,740.8C488.1,739.5 485.9,737.2 485.2,735.8C483.5,732.2 484.7,725.5 487.6,722.1L489.8,719.5L550.7,719.0L611.5,718.4L621.0,715.6C631.8,712.5 637.9,708.8 646.5,700.4C653.3,693.8 658.1,683.2 660.1,671.0C660.6,667.4 661.9,660.7 663.0,656.0C664.1,651.3 665.9,642.1 667.0,635.5C668.1,628.9 669.6,620.3 670.5,616.3C671.3,612.3 672.4,603.8 672.9,597.3C673.4,590.8 674.6,582.4 675.4,578.5C676.2,574.6 677.1,567.7 677.5,563.0C677.9,558.3 679.3,549.8 680.6,544.2C681.9,538.5 683.3,531.3 683.6,528.2C683.9,525.0 685.1,517.5 686.2,511.5C687.2,505.4 688.4,499.1 688.7,497.5C689.0,495.3 688.6,493.7 687.2,492.0L685.2,489.5L627.1,489.2C562.6,488.9 564.0,488.8 562.2,495.3C561.7,497.0 561.5,505.9 561.8,514.9C562.6,541.1 560.6,546.6 547.7,555.3C536.0,563.2 533.7,564.0 522.6,564.0C508.0,564.0 509.1,561.0 508.8,601.0L508.5,634.5L505.4,641.0C501.8,648.7 493.0,658.7 488.0,660.8C485.6,661.9 480.9,662.4 472.8,662.5C459.8,662.6 458.5,663.1 454.9,670.3C451.1,677.6 446.5,681.6 438.5,684.5C424.3,689.7 407.0,686.6 398.7,677.3C396.7,675.2 393.2,671.3 390.7,668.6L386.2,663.6L375.4,662.9C362.0,662.0 358.5,661.0 353.3,656.5C344.3,648.8 340.1,635.6 340.0,615.4C340.0,602.8 339.4,602.1 326.9,601.0C315.9,600.1 313.4,599.0 305.6,591.9C293.5,580.9 292.0,573.5 292.0,526.3L292.0,495.1L289.6,492.3L287.2,489.5L246.5,489.5L205.8,489.5L203.8,492.0C202.2,494.0 202.0,495.2 202.5,498.5C202.9,500.7 204.0,507.4 205.0,513.5C207.4,528.8 210.7,548.5 212.9,561.5C214.0,567.5 215.4,578.6 216.0,586.0C216.6,593.5 217.8,602.5 218.6,606.0C219.4,609.6 220.9,618.5 222.0,625.8C223.1,633.2 224.4,641.0 225.0,643.1C225.6,645.3 227.0,653.0 228.0,660.1C229.8,672.5 231.4,679.3 234.7,688.9C238.0,698.2 254.3,711.0 269.1,715.7L277.5,718.4L339.3,719.0L401.2,719.5L403.5,722.4C408.1,728.2 407.0,735.7 400.9,740.1L397.5,742.5L334.0,742.6C299.1,742.7 269.6,742.6 268.5,742.3ZM428.3,658.9C429.7,658.3 431.3,656.7 431.9,655.4C433.1,652.7 434.0,617.0 434.4,558.5C434.6,526.2 434.8,521.1 436.3,518.3C440.2,510.9 447.3,508.9 453.0,513.6C459.5,519.1 459.3,517.2 459.5,574.2L459.7,625.9L462.4,630.0C466.9,636.9 473.1,637.8 476.7,632.3C478.4,629.8 478.5,624.0 479.0,553.0C479.6,467.5 479.2,471.7 486.6,466.6C491.8,463.1 496.6,463.2 501.7,466.9C508.7,471.9 509.2,474.7 508.9,503.0C508.6,528.9 508.8,530.8 513.2,533.1C516.1,534.7 524.8,534.7 528.6,533.2C535.1,530.5 535.5,527.5 534.2,485.0C533.3,457.3 533.0,453.9 531.0,448.5C529.8,445.2 528.5,439.4 528.0,435.5C526.6,424.0 537.2,425.1 429.2,424.8C377.7,424.7 333.1,424.6 330.3,424.6C320.5,424.4 321.3,418.7 320.7,494.8C320.4,535.8 320.6,562.5 321.2,564.6C323.0,571.4 331.4,574.0 336.8,569.5L339.8,567.0L340.2,545.2C340.6,521.2 341.2,518.5 346.9,513.7C351.7,509.7 356.9,510.0 361.8,514.4L365.5,517.8L366.0,571.8C366.5,629.8 366.2,625.9 371.9,632.2C374.6,635.2 378.5,635.8 381.4,633.7C384.3,631.6 384.9,621.2 385.0,572.7C385.0,523.5 385.1,522.8 390.3,517.2C395.4,511.7 401.6,510.6 407.1,514.3C414.3,519.1 414.0,516.1 414.0,587.7C414.0,636.3 414.3,652.6 415.2,654.6C417.2,659.0 423.6,661.1 428.3,658.9ZM290.0,460.4C291.9,458.6 292.1,456.8 292.6,443.9C293.3,423.5 295.0,424.7 265.8,425.0C188.8,425.6 183.0,425.8 180.3,427.5C176.6,429.9 175.0,434.9 175.0,443.7C175.0,452.1 177.3,457.4 182.3,460.2C184.8,461.7 211.6,462.5 258.2,462.5C286.9,462.5 288.0,462.4 290.0,460.4ZM696.8,462.4C705.3,461.7 705.6,461.6 709.6,457.6C716.5,450.8 717.9,438.6 712.7,430.8C708.7,424.9 708.9,424.9 631.1,424.9C566.7,425.0 560.5,425.1 558.8,426.6C556.5,428.8 556.5,430.1 559.1,444.0C562.0,459.4 562.6,460.8 566.4,461.9C570.2,462.9 684.6,463.4 696.8,462.4ZM386.4,393.7L388.7,391.4L388.3,362.4C387.9,334.3 387.8,333.3 385.2,325.5C381.9,315.6 376.8,310.2 368.2,307.1C349.9,300.6 336.9,289.7 329.2,274.4C326.2,268.6 324.2,268.0 306.5,268.0C288.7,268.0 286.7,268.9 283.4,277.8C278.5,290.9 270.1,297.4 244.5,307.9C240.6,309.5 233.1,317.1 230.8,321.8C228.6,326.4 228.5,327.3 228.2,359.5C227.9,392.3 227.9,392.5 230.0,394.2C232.1,395.9 237.2,396.0 308.2,396.0L384.1,396.0L386.4,393.7ZM646.8,394.8C649.0,392.6 648.0,390.0 642.7,384.2C639.8,381.1 636.8,377.5 636.0,376.4C634.1,373.8 628.7,370.5 609.4,360.5C592.5,351.7 586.5,347.6 582.4,342.3C580.8,340.2 577.0,335.8 574.0,332.5C566.3,324.2 564.4,320.7 562.1,311.1C560.7,305.1 559.5,302.0 557.4,299.9L554.6,297.0L528.3,297.0L502.1,297.0L498.7,300.0C496.8,301.6 494.8,304.2 494.3,305.7C491.7,312.8 488.9,323.4 487.1,333.0C486.0,338.8 484.1,346.4 483.0,349.8C481.9,353.3 481.0,357.2 481.0,358.5C481.0,359.7 479.8,365.2 478.4,370.6C477.0,376.1 475.6,383.2 475.3,386.5C474.3,396.9 465.8,396.0 561.9,396.0C625.7,396.0 645.9,395.7 646.8,394.8ZM556.2,265.3C557.6,264.1 558.0,262.1 558.0,257.2C558.0,246.7 558.9,247.0 531.0,247.0C503.0,247.0 503.8,246.7 503.2,256.3C502.8,262.2 503.0,263.1 505.1,265.2C507.5,267.5 507.6,267.5 531.0,267.2C550.7,266.9 554.8,266.6 556.2,265.3ZM334.8,239.2C335.5,238.2 336.0,234.4 336.0,229.1C336.0,216.3 337.6,217.0 308.3,217.0C278.0,217.0 279.2,216.2 279.7,234.8C279.8,240.4 280.1,240.5 305.8,241.0C331.7,241.5 332.9,241.5 334.8,239.2ZM455.0,220.8C457.5,220.0 473.0,219.6 509.5,219.6C567.9,219.5 561.4,220.5 575.1,209.3C587.0,199.5 590.7,197.2 595.8,196.5C604.5,195.4 608.0,194.1 609.0,191.4C611.2,185.8 609.5,172.6 606.4,170.3C605.0,169.3 594.2,169.0 557.9,169.0C512.1,169.0 511.1,169.0 498.9,171.5C482.2,174.9 479.2,176.0 469.3,182.7C463.2,186.7 459.4,190.2 456.3,194.5C448.6,204.9 443.1,218.8 445.7,221.3C446.7,222.4 451.2,222.1 455.0,220.8ZM652.7,193.4C655.2,190.9 655.3,190.6 654.6,181.7C653.7,170.2 652.8,169.0 645.0,169.0C637.4,169.0 636.7,170.0 636.2,181.6C635.6,194.1 636.7,196.0 644.6,196.0C649.2,196.0 650.5,195.6 652.7,193.4ZM327.4,189.4C329.6,187.2 329.6,174.3 327.4,171.2C325.9,169.1 325.3,169.0 308.5,169.0C288.2,169.0 287.8,169.2 286.6,179.8C285.4,190.6 285.9,190.9 308.7,190.9C323.0,191.0 326.1,190.7 327.4,189.4Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+
+<div class="top">
+  <div class="wrap">
+    <span class="hide-m">Serving Calgary, Airdrie, Chestermere &amp; Cochrane</span>
+    <span><a href="tel:4036189227">403-618-9227</a> &nbsp;·&nbsp; <a href="mailto:mrs.maid@outlook.com">mrs.maid@outlook.com</a></span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Mrs.Maid home">
+      <span class="mark"><svg><use href="#logo-mark"/></svg></span>
+      <b>Mrs.Maid</b>
+    </a>
+    <nav class="links" id="links">
+      <a href="#top">Home</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why choose us</a>
+      <a href="https://mrsmaid.ca/background">Background</a>
+      <a href="#quote">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#quote" class="btn btn-dark">Free quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Calgary based residential cleaning</span>
+      <h1>Professional and affordable <em>cleaning</em> services</h1>
+      <p class="lead">We give our customers their time back by taking over their household duties, so they can come home to a feeling of serenity and spend time on things that truly matter.</p>
+      <div class="actions">
+        <a href="#quote" class="btn btn-dark">Get a free quote <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+        <a href="tel:4036189227" class="btn btn-line"><svg width="18" height="18"><use href="#i-phone"/></svg> 403-618-9227</a>
+      </div>
+      <div class="areas"><span>Calgary</span><span>Airdrie</span><span>Chestermere</span><span>Cochrane</span></div>
+    </div>
+    <div class="hero-visual rv">
+      <div class="ph"><img src="images/living-room-sage.jpg" alt="Bright, freshly cleaned living room with eco-friendly cleaning caddy"></div>
+      <div class="badge-eco"><div><i>Eco</i>pet &amp; child<br>friendly</div></div>
+      <div class="note">
+        <p>“If we ever miss a spot I will come back and clean it for free!”</p>
+        <small>The Mrs.Maid promise</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="why-side rv">
+      <span class="eyebrow">Welcome to Mrs.Maid</span>
+      <h2>Why choose us</h2>
+      <p class="intro">Mrs.Maid is a Calgary based company that provides professional and affordable cleaning services tailored to the specific needs of every client.</p>
+      <div class="circle"><img src="images/kitchen-modern.jpg" alt="Spotless bright kitchen with dining table" loading="lazy"></div>
+    </div>
+    <ol class="pledges">
+      <li class="rv"><span class="n">01</span><div><h3>Your time, given back</h3><p>We take over your household duties, so you can come home to a feeling of serenity and spend time on things that truly matter.</p></div></li>
+      <li class="rv"><span class="n">02</span><div><h3>Eco-friendly products</h3><p>It is our commitment to prioritize your family's health and the environment by using eco-friendly cleaning products that not only leave your space spotless, they are pet &amp; child friendly.</p></div></li>
+      <li class="rv"><span class="n">03</span><div><h3>Your feedback matters</h3><p>Mrs.Maid encourages client feedback to ensure we meet your needs.</p></div></li>
+      <li class="rv"><span class="n">04</span><div><h3>We never miss a spot</h3><p>If we ever miss a spot I will come back and clean it for free!</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="svc-head rv">
+      <div><span class="eyebrow">Our services</span><h2 style="margin-top:14px">Choose your clean</h2></div>
+      <p>From regular upkeep to a full move in or move out, pick the level of clean your home needs.</p>
+    </div>
+    <div class="switch rv">
+      <div class="tabs" role="tablist" aria-label="Cleaning services">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1"><small>Recurring maid service</small><span>Regular Clean</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2"><small class="hot">Most popular</small><span>Deep Clean</span></button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3"><small>Most extensive</small><span>Move in / Move out</span></button>
+      </div>
+      <div>
+        <div class="panel on" role="tabpanel" id="p1" aria-labelledby="t1">
+          <div class="pic"><img src="images/living-room-bright.jpg" alt="Tidy bright living room" loading="lazy"></div>
+          <div class="txt">
+            <h3>Regular Clean</h3>
+            <p>Our regular cleaning service specializes in maintaining a clean home.</p>
+            <ul class="checks"><li>Picking up toys, clearing and cleaning surfaces</li><li>Basic clean of the kitchen, bedrooms and bathrooms</li><li>Floors vacuumed and mopped</li><li>Along with anything else our customer may need assistance with</li></ul>
+            <a href="#quote" class="more" data-svc="Regular Clean">Book a regular clean <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+          <div class="pic"><img src="images/bathroom-tub.jpg" alt="Gleaming bathroom with freestanding tub" loading="lazy"></div>
+          <div class="txt">
+            <h3>Deep Clean</h3>
+            <p>Our deep clean service is our most popular service.</p>
+            <ul class="checks"><li>Wiping down all surfaces, countertops and cabinets</li><li>Outside of appliances, spot clean walls</li><li>Floors vacuumed and mopped, baseboards</li><li>Bathtubs, showers and toilets</li><li>All commonly touched areas such as door handles and light switches</li></ul>
+            <a href="#quote" class="more" data-svc="Deep Clean">Book a deep clean <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+          <div class="pic"><img src="images/kitchen-classic.jpg" alt="Clean kitchen ready for move in" loading="lazy"></div>
+          <div class="txt">
+            <h3>Move in / Move out</h3>
+            <p>Our moving services are our most extensive. They include everything our deep clean does and more! We won't leave anything untouched.</p>
+            <ul class="checks"><li>Everything in our deep clean</li><li>Inside, outside and underneath of appliances</li><li>Inside, outside and underneath of kitchen cabinets</li></ul>
+            <p style="margin-top:20px;font-size:15.5px">Moving is already stressful, so the last thing you need to worry about is cleaning when you can be settling into your new place instead!</p>
+            <a href="#quote" class="more" data-svc="Move in / Move out">Book a move clean <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="extras">
+  <div class="wrap">
+    <div class="extras-top rv">
+      <div><span class="eyebrow">Beyond the clean</span><h2 style="margin-top:14px">Extra help around the home</h2></div>
+      <div class="dishes"><img src="images/dishes-rack.jpg" alt="Freshly washed plates drying on a rack" loading="lazy"><div><span class="mark"><svg><use href="#logo-mark"/></svg></span><p>Unlike most cleaning companies, we do the dishes! Washing, drying and putting them away.</p></div></div>
+    </div>
+    <div class="index">
+      <div class="row rv"><span class="k">01</span><div><h3>Organization</h3><p>Whether you just moved in or have lived there for over 10 years but just can't get organized like you need to, we're here to help!</p></div></div>
+      <div class="row rv"><span class="k">02</span><div><h3>Decluttering</h3><p>Remove items that no longer serve your space, keeping only what you need, use and love.</p></div></div>
+      <div class="row rv"><span class="k">03</span><div><h3>Carpets</h3><p>Removes deep seated dirt and allergens, leaving carpet fresh and helping prolong its life.</p></div></div>
+      <div class="row rv"><span class="k">04</span><div><h3>Upholstery</h3><p>Restores the look of your furniture and removes allergens, pet dander and odors.</p></div></div>
+      <div class="row rv"><span class="k">05</span><div><h3>Windows</h3><p>Streak-free techniques and professional tools so your windows shine and let in more natural light.</p></div></div>
+      <div class="row rv"><span class="k">06</span><div><h3>Dishes</h3><p>We wash, dry and put away your dishes, so you come home to a truly spotless kitchen.</p></div></div>
+      <div class="row rv"><span class="k">07</span><div><h3>Laundry</h3><p>Washing, drying, folding, or even putting clothes away, we handle it with care.</p></div></div>
+      <div class="row rv"><span class="k">08</span><div><h3>Appliances</h3><p>Inside of ovens, microwaves, refrigerators and more, removing grease, spills and buildup.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pack">
+  <div class="wrap">
+    <div class="frame rv"><img src="images/laundry-shelves.jpg" alt="Neatly folded towels and linens on laundry room shelves" loading="lazy"></div>
+    <div class="rv">
+      <span class="eyebrow">Customizable packages</span>
+      <h2>A clean built around your home</h2>
+      <p class="copy">At Mrs. Maid, we know that every home and every client has different needs. That's why we offer fully customizable cleaning packages. Whether you need a deep clean, regular upkeep, or help with specific tasks like laundry or dishes, we tailor our services to fit your lifestyle. Just let us know what matters most to you.</p>
+      <div class="chips" id="chips" aria-label="Pick what matters most">
+        <button class="chip" aria-pressed="false">Regular Clean</button>
+        <button class="chip" aria-pressed="false">Deep Clean</button>
+        <button class="chip" aria-pressed="false">Move in / Move out</button>
+        <button class="chip" aria-pressed="false">Dishes</button>
+        <button class="chip" aria-pressed="false">Laundry</button>
+        <button class="chip" aria-pressed="false">Appliances</button>
+        <button class="chip" aria-pressed="false">Windows</button>
+        <button class="chip" aria-pressed="false">Carpets</button>
+        <button class="chip" aria-pressed="false">Upholstery</button>
+        <button class="chip" aria-pressed="false">Organization</button>
+        <button class="chip" aria-pressed="false">Decluttering</button>
+      </div>
+      <p class="picked" id="picked">Tap what you need and we'll add it to your quote.</p>
+      <a href="#quote" class="btn btn-dark">Build my quote <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="area">
+  <div class="wrap">
+    <div class="cities rv">
+      <span class="eyebrow">Where we clean</span>
+      <ul>
+        <li>Calgary <small>Home base</small></li>
+        <li>Airdrie</li>
+        <li>Chestermere</li>
+        <li>Cochrane</li>
+      </ul>
+    </div>
+    <div class="hours rv">
+      <span class="eyebrow">Hours</span>
+      <p class="big">08:00 a.m. to 05:00 p.m.</p>
+      <p>By appointment only</p>
+      <div class="contact-lines">
+        <a href="tel:4036189227"><svg><use href="#i-phone"/></svg>403-618-9227</a>
+        <a href="mailto:mrs.maid@outlook.com"><svg><use href="#i-mail"/></svg>mrs.maid@outlook.com</a>
+        <a href="https://maps.google.com/?q=Calgary,+Alberta,+Canada" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Calgary, Alberta, Canada</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap">
+    <div class="quote-card rv">
+      <div class="quote-l">
+        <svg class="bigmark" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <div>
+          <h3>Book an appointment</h3>
+          <p>Skip the quote, call or email us to book now!</p>
+          <a href="tel:4036189227">403-618-9227</a>
+          <a href="mailto:mrs.maid@outlook.com">mrs.maid@outlook.com</a>
+        </div>
+      </div>
+      <form id="qform" novalidate>
+        <span class="eyebrow">Contact us</span>
+        <h2>Get a free quote</h2>
+        <div class="grid2">
+          <div class="f"><label for="n">Name</label><input id="n" name="name" autocomplete="name"></div>
+          <div class="f"><label for="e">Email*</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="grid2">
+          <div class="f"><label for="ph">Phone</label><input id="ph" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="f"><label for="s">Service</label>
+            <select id="s" name="service"><option>Regular Clean</option><option>Deep Clean</option><option>Move in / Move out</option><option>Customizable package</option></select></div>
+        </div>
+        <div class="f"><label for="m">Tell us about your home</label><textarea id="m" name="message" placeholder="City, size of home, anything extra you need"></textarea></div>
+        <button class="btn btn-dark" type="submit">Send <svg width="18" height="18"><use href="#i-arrow"/></svg></button>
+        <p class="form-note">We reply by email. Prefer to talk? Call 403-618-9227.</p>
+        <p class="sent" id="sent">Thanks! Your email app is opening with your request ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a href="#top" class="brand"><span class="mark" style="width:48px;height:48px"><svg><use href="#logo-mark"/></svg></span><b>Mrs.Maid</b></a>
+        <p class="f-about">Professional and affordable cleaning services in Calgary, Airdrie, Chestermere &amp; Cochrane.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/groups/739772927804911/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.1L14.1 2C10.9 2 10.2 4.4 10.2 6v2.5H8V12h2.2v10H14V12h2.8l.4-3.5H14z"/></svg></a>
+          <a href="https://www.instagram.com/@mrs.maidcleaningservices" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.linkedin.com/in/harley-roach-279a991a4/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4v11H3zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v4.9h-4z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul><li><a href="#services">Regular Clean</a></li><li><a href="#services">Deep Clean</a></li><li><a href="#services">Move in / Move out</a></li><li><a href="#quote">Customizable Packages</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#top">Home</a></li><li><a href="https://mrsmaid.ca/services">Services</a></li><li><a href="https://mrsmaid.ca/background">Background</a></li><li><a href="#quote">Free quote</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:4036189227">403-618-9227</a></li><li><a href="mailto:mrs.maid@outlook.com">mrs.maid@outlook.com</a></li><li>Calgary, Alberta, Canada</li><li>08:00 a.m. to 05:00 p.m.<br>By appointment only</li></ul></div>
+    </div>
+    <div class="f-bot">
+      <span>Copyright © <span id="yr">2026</span> mrsmaid.ca - All Rights Reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// menu
+const bg=document.getElementById('burger'),ln=document.getElementById('links');
+bg.addEventListener('click',()=>{const o=ln.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+ln.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ln.classList.remove('open');bg.setAttribute('aria-expanded',false)}));
+// tabs
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>sel(i));
+  t.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();sel((i+1)%tabs.length,true)}if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();sel((i+tabs.length-1)%tabs.length,true)}});
+});
+function sel(i,f){tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1;document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on',i===j)});if(f)tabs[i].focus()}
+sel(0);
+// service links prefill
+const svcSel=document.getElementById('s');
+document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{svcSel.value=a.dataset.svc}));
+// chips
+const picked=document.getElementById('picked'),msg=document.getElementById('m');
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');
+  const on=[...document.querySelectorAll('.chip[aria-pressed=true]')].map(x=>x.textContent);
+  picked.textContent=on.length?'In your quote: '+on.join(', '):"Tap what you need and we'll add it to your quote.";
+  if(on.length){svcSel.value='Customizable package';msg.value='I would like: '+on.join(', ')+'.'}
+}));
+// form -> mailto
+document.getElementById('qform').addEventListener('submit',e=>{
+  e.preventDefault();const em=document.getElementById('e');
+  if(!em.value||!em.checkValidity()){em.focus();em.style.borderColor='#b5543a';return}
+  em.style.borderColor='';
+  const f=new FormData(e.target);
+  const body=`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone')}\nService: ${f.get('service')}\n\n${f.get('message')}`;
+  location.href='mailto:mrs.maid@outlook.com?subject='+encodeURIComponent('Free quote request')+'&body='+encodeURIComponent(body);
+  document.getElementById('sent').style.display='block';
+});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

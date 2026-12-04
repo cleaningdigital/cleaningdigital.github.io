@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nataliem Cleaning Ltd | Cleaning Services in Calgary and Saskatoon</title>
+<meta name="description" content="Residential, commercial, post-construction, carpet, deep and move-in/move-out cleaning in Calgary and Saskatoon. Insured and bonded, eco-friendly products. Call (403) 630 6522.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0b0a;
+  --coal:#151412;
+  --page:#fbf8f1;
+  --white:#ffffff;
+  --mint:#e3efee;
+  --gold:#c4952f;
+  --gold-hi:#e0bb55;
+  --gold-lo:#b07c10;
+  --gold-text:#85600b;
+  --gold-soft:#f4e8c6;
+  --line:rgba(11,11,10,.12);
+  --line-d:rgba(251,248,241,.16);
+  --r:22px;
+  --head:'Archivo','Arial Black',Arial,sans-serif;
+  --body:'Manrope',system-ui,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{overflow-x:clip;font-family:var(--body);background:var(--page);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;line-height:1.04;letter-spacing:-.01em;font-weight:800}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text);background:var(--gold-soft);padding:8px 16px;border-radius:99px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--gold-lo)}
+.dark .kicker{background:rgba(224,187,85,.14);color:var(--gold-hi)}
+.dark .kicker i{background:var(--gold-hi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;font-weight:800;font-size:.94rem;border-radius:99px;border:2px solid transparent;transition:.25s;cursor:pointer;font-family:var(--body);white-space:nowrap}
+.btn-gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:var(--ink)}
+.btn-gold:hover{background:var(--ink);color:var(--gold-hi)}
+.btn-dark{background:var(--ink);color:var(--white)}
+.btn-dark:hover{background:var(--gold);color:var(--ink)}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--white)}
+.sec-title{font-size:clamp(1.9rem,3.6vw,3.1rem)}
+
+/* top strip + floating nav */
+.strip{background:var(--ink);color:#d9d3c4;font-size:.8rem}
+.strip .wrap{display:flex;justify-content:space-between;gap:20px;padding:9px 0;flex-wrap:wrap}
+.strip a:hover{color:var(--gold-hi)}
+.strip .l,.strip .r{display:flex;gap:26px;flex-wrap:wrap}
+.strip b{color:var(--gold-hi)}
+header.site{position:sticky;top:12px;z-index:60;margin-bottom:-86px}
+header.site .bar{background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-radius:99px;box-shadow:0 10px 40px rgba(11,11,10,.14);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 12px 10px 26px;margin-top:14px}
+.brand img{width:200px;height:auto}
+nav.main ul{display:flex;gap:26px;align-items:center}
+nav.main a{font-weight:700;font-size:.88rem;position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:.25s}
+nav.main a:hover::after{width:100%}
+.nav-cta{padding:13px 24px;font-size:.84rem}
+.menu-btn{display:none;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:11px 20px;font-weight:800;font-family:var(--body);cursor:pointer}
+
+/* hero */
+.hero{position:relative;background:var(--mint);overflow:hidden;padding:150px 0 44px}
+.hero-img{position:absolute;right:0;top:0;bottom:0;width:62%;background:url(assets/promo.webp) right center/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-copy{max-width:640px;padding:40px 0 56px}
+.hero h1{font-size:clamp(2.2rem,4.3vw,3.9rem);text-transform:uppercase;margin:24px 0 24px}
+.hero h1 em{font-style:normal;display:inline-block;background:var(--ink);color:var(--gold-hi);padding:0 .22em;border-radius:14px;transform:rotate(-1.5deg);margin:4px 0}
+.hero p.lead{font-size:1.1rem;color:#26332f;max-width:32rem}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 0}
+.hero-chip{position:absolute;right:0;bottom:162px;background:#fff;border-radius:18px;padding:14px 20px;box-shadow:0 14px 40px rgba(11,11,10,.18);display:flex;gap:14px;align-items:center;z-index:3}
+.hero-chip .st{color:var(--gold);letter-spacing:3px;font-size:1.05rem}
+.hero-chip b{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-size:1rem;display:block;line-height:1.1}
+.hero-chip span{font-size:.78rem;color:#4a463d}
+.sticker{position:absolute;right:3%;top:150px;transform:rotate(8deg);background:linear-gradient(160deg,var(--gold-hi),var(--gold-lo));color:var(--ink);padding:16px 22px;border-radius:20px;text-align:center;box-shadow:0 14px 34px rgba(11,11,10,.22);z-index:3}
+.sticker b{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-size:2.3rem;display:block;line-height:1;font-weight:900}
+.sticker span{font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;display:block;max-width:130px;margin-top:4px;line-height:1.3}
+/* quote bar */
+.qbar{background:#fff;border-radius:26px;box-shadow:0 22px 60px rgba(11,11,10,.16);padding:18px;display:grid;grid-template-columns:1fr 1fr 1.3fr auto;gap:12px;align-items:end;position:relative;z-index:4}
+.qbar label{display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-text);margin:0 0 5px 14px}
+.qbar input,.qbar select{width:100%;padding:15px 18px;border:1.5px solid var(--line);border-radius:99px;background:var(--page);font:inherit;font-size:.95rem;color:var(--ink)}
+.qbar input:focus,.qbar select:focus{outline:none;border-color:var(--gold-lo);box-shadow:0 0 0 3px rgba(196,149,47,.25)}
+.qbar .btn{padding:17px 30px}
+
+/* marquee */
+.marq{background:var(--ink);color:var(--gold-hi);overflow:hidden;padding:20px 0;margin-top:0}
+.marq .track{display:flex;gap:44px;width:max-content;animation:mq 34s linear infinite;font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-weight:800;text-transform:uppercase;font-size:1.05rem;letter-spacing:.04em;white-space:nowrap}
+.marq .track span{display:flex;align-items:center;gap:44px}
+.marq .track span::after{content:"";width:16px;height:16px;background:currentColor;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* services bento */
+.services{padding:110px 0 100px}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:46px;flex-wrap:wrap}
+.sv-head h2{margin-top:18px}
+.sv-head p{max-width:27rem;color:#4a463d}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:300px;gap:16px;grid-template-areas:"a a a a a a a b b b b b" "c c c c d d d b b b b b" "e e e e e e e e e f f f"}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;isolation:isolate;transition:transform .35s}
+.tile:hover{transform:translateY(-6px)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s}
+.tile:hover img{transform:scale(1.07)}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,10,0) 28%,rgba(11,11,10,.88))}
+.tile .no{position:absolute;top:20px;left:24px;font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-weight:800;font-size:.85rem;background:rgba(255,255,255,.92);color:var(--ink);padding:5px 12px;border-radius:99px}
+.tile .go{position:absolute;top:16px;right:18px;width:42px;height:42px;border-radius:50%;background:var(--gold-hi);color:var(--ink);display:grid;place-items:center;transition:.3s}
+.tile:hover .go{transform:rotate(-45deg);background:#fff}
+.tile .go svg{width:18px;height:18px}
+.tile h3{font-size:clamp(1.15rem,1.7vw,1.5rem);margin-bottom:8px}
+.tile p{font-size:.9rem;color:#e8e3d6;max-width:30rem}
+.tile .tg{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tile .tg span{font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.55);padding:4px 10px;border-radius:99px}
+.t-a{grid-area:a}.t-b{grid-area:b}.t-c{grid-area:c}.t-d{grid-area:d}.t-e{grid-area:e}
+.t-f{grid-area:f;background:linear-gradient(160deg,var(--gold-hi),var(--gold-lo));color:var(--ink);justify-content:space-between}
+.t-f::before{display:none}
+.t-f h3{font-size:clamp(1.3rem,2vw,1.8rem);margin:0}
+.t-f p{color:#2a2410;margin:10px 0 18px}
+.t-f:hover{transform:translateY(-6px)}
+
+/* about */
+.about{background:var(--white);padding:110px 0}
+.about .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.collage{position:relative;height:620px}
+.collage .p1{position:absolute;left:0;top:0;width:78%;height:72%;object-fit:cover;border-radius:var(--r)}
+.collage .p2{position:absolute;right:0;bottom:0;width:58%;height:46%;object-fit:cover;border-radius:var(--r);border:10px solid #fff;box-shadow:0 20px 50px rgba(11,11,10,.18)}
+.collage .big{position:absolute;left:-10px;bottom:24px;font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-weight:900;font-size:clamp(5rem,9vw,8rem);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--gold-lo)}
+.collage .big small{display:block;font-family:var(--body);font-size:.8rem;letter-spacing:.14em;font-weight:800;-webkit-text-stroke:0;color:var(--ink);text-transform:uppercase;margin-top:12px}
+.about h2{margin:18px 0 20px}
+.about .txt p{color:#3f3b33;margin-bottom:14px;max-width:34rem}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 30px}
+.checks li{display:flex;gap:12px;align-items:flex-start;background:var(--page);border-radius:16px;padding:16px 16px}
+.checks svg{flex:none;width:26px;height:26px;background:var(--ink);color:var(--gold-hi);border-radius:50%;padding:5px;margin-top:1px}
+.checks b{display:block;font-size:.95rem;line-height:1.3}
+.checks span{font-size:.82rem;color:#5a5548;line-height:1.4;display:block;margin-top:3px}
+.stat3{display:flex;gap:34px;flex-wrap:wrap}
+.stat3 div b{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-size:2.4rem;font-weight:900;color:var(--gold-text);display:block;line-height:1}
+.stat3 div span{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+
+/* process */
+.process{padding:110px 0 100px;background:var(--gold-soft)}
+.process .head{text-align:center;max-width:620px;margin:0 auto 64px}
+.process .head h2{margin:18px 0 14px}
+.process .head p{color:#4a463d}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative}
+.flow::before{content:"";position:absolute;left:16%;right:16%;top:46px;border-top:3px dotted var(--gold-lo);z-index:0}
+.fs{position:relative;z-index:1;text-align:center;padding:0 18px}
+.fs .dot{width:92px;height:92px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;background:var(--ink);color:var(--gold-hi);font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-weight:900;font-size:1.9rem;box-shadow:0 0 0 10px var(--gold-soft)}
+.fs:nth-child(3) .dot{background:linear-gradient(160deg,var(--gold-hi),var(--gold-lo));color:var(--ink)}
+.fs h3{font-size:1.35rem;margin-bottom:10px}
+.fs p{color:#4a463d;font-size:.95rem;max-width:20rem;margin:0 auto}
+.fs img{width:170px;height:112px;object-fit:cover;border-radius:16px;margin:18px auto 0;border:5px solid #fff;box-shadow:0 10px 26px rgba(11,11,10,.16)}
+
+/* ticket */
+.ticket-sec{background:var(--ink);padding:76px 0}
+.ticket{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;background:linear-gradient(120deg,var(--gold-hi),var(--gold-lo) 80%);color:var(--ink);border-radius:26px;padding:44px 56px;
+  -webkit-mask:radial-gradient(circle 22px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 22px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat;
+  mask:radial-gradient(circle 22px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 22px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.ticket .n{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-weight:900;font-size:clamp(4.5rem,9vw,8rem);line-height:.82}
+.ticket .n small{font-size:.32em;vertical-align:top;margin-left:6px;letter-spacing:.04em}
+.ticket .m{border-left:3px dashed rgba(11,11,10,.45);padding-left:40px}
+.ticket h2{font-size:clamp(1.4rem,2.4vw,2.1rem);margin-bottom:8px}
+.ticket p{max-width:32rem;color:#2a2410}
+
+/* reviews */
+.reviews{padding:110px 0}
+.rv-wrap{display:grid;grid-template-columns:330px 1fr;gap:44px;align-items:start}
+.rv-side h2{margin:18px 0 22px}
+.score{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px}
+.score .st{color:var(--gold-hi);letter-spacing:4px;font-size:1.3rem}
+.score b{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-size:1.7rem;display:block;margin:6px 0 2px}
+.score span{font-size:.85rem;color:#cfc8b6}
+.arrows{display:flex;gap:10px;margin-top:20px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:2px solid var(--ink);background:none;cursor:pointer;display:grid;place-items:center;transition:.25s}
+.arrows button:hover{background:var(--ink);color:var(--gold-hi)}
+.arrows svg{width:20px;height:20px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 26px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rc{flex:0 0 330px;scroll-snap-align:start;background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 10px 34px rgba(11,11,10,.08);display:flex;flex-direction:column;gap:16px;border:1px solid var(--line)}
+.rc:nth-child(odd){margin-top:26px}
+.rc .tag{align-self:flex-start;font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--gold-soft);color:var(--gold-text);padding:6px 12px;border-radius:99px}
+.rc q{quotes:"\201C" "\201D";font-family:var(--head);font-stretch:112%;font-variation-settings:"wdth" 112;font-weight:700;font-size:1.12rem;line-height:1.35;flex:1}
+.rc .by{display:flex;align-items:center;gap:12px;font-size:.88rem;font-weight:800}
+.rc .by i{width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--gold-hi);display:grid;place-items:center;font-style:normal;font-family:var(--head);font-size:.9rem}
+.rc .by span{display:block;font-weight:500;color:#5a5548;font-size:.78rem}
+
+/* area */
+.area{background:var(--coal);color:var(--page);padding:110px 0}
+.area .wrap{display:grid;grid-template-columns:1fr .75fr;gap:70px;align-items:center}
+.area h2{margin:18px 0 18px}
+.area p{color:#cfc8b6;max-width:32rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips h4{width:100%;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-hi);margin-top:10px}
+.chips span{border:1.5px solid var(--line-d);padding:11px 20px;border-radius:99px;font-weight:700;transition:.25s}
+.chips span:hover{background:var(--gold-hi);color:var(--ink);border-color:var(--gold-hi)}
+.chips span.main{background:rgba(224,187,85,.14);border-color:rgba(224,187,85,.5)}
+.mapcard{background:#fff;border-radius:28px;padding:16px;max-width:380px;justify-self:center;transform:rotate(2deg);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.mapcard img{width:100%;border-radius:16px}
+
+/* contact */
+.contact{padding:110px 0;background:var(--page)}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.contact h2{margin:18px 0 18px}
+.contact .info>p{max-width:26rem;color:#3f3b33;margin-bottom:24px}
+.bigtel{display:block;font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;font-weight:900;font-size:clamp(1.8rem,3.2vw,2.8rem);color:var(--ink);margin-bottom:22px;line-height:1}
+.bigtel:hover{color:var(--gold-text)}
+.cl li{display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:.95rem}
+.cl li:last-child{border-bottom:1px solid var(--line)}
+.cl li span{flex:0 0 78px;font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);padding-top:3px}
+.cl a:hover{color:var(--gold-text)}
+form.big{background:#fff;border-radius:28px;padding:40px;box-shadow:0 26px 70px rgba(11,11,10,.14);border:1px solid var(--line)}
+form.big .g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form.big label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+form.big .f{margin-bottom:18px}
+form.big input,form.big select,form.big textarea{width:100%;padding:14px 16px;border:1.5px solid rgba(11,11,10,.2);background:var(--page);font:inherit;color:var(--ink);border-radius:14px}
+form.big input:focus,form.big select:focus,form.big textarea:focus{outline:none;border-color:var(--gold-lo);box-shadow:0 0 0 3px rgba(196,149,47,.25)}
+form.big textarea{min-height:110px;resize:vertical}
+
+/* footer */
+footer.site{background:var(--ink);color:#cfc8b6;padding:90px 0 0;border-radius:44px 44px 0 0}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1fr;gap:50px;padding-bottom:60px}
+.fgrid img{width:240px;margin-bottom:20px}
+.fgrid h5{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;color:#fff;font-size:.92rem;margin-bottom:18px;text-transform:uppercase;letter-spacing:.04em}
+.fgrid li{margin-bottom:10px;font-size:.93rem}
+.fgrid a:hover{color:var(--gold-hi)}
+.tagline{font-family:var(--head);font-stretch:125%;font-variation-settings:"wdth" 125;color:var(--gold-hi);font-weight:700;margin-bottom:14px}
+.soc{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.soc a{border:1px solid var(--line-d);padding:8px 16px;font-size:.8rem;font-weight:700;border-radius:99px}
+.soc a:hover{border-color:var(--gold-hi);color:var(--gold-hi)}
+.legal{border-top:1px solid var(--line-d);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.86rem}
+.legal a{color:var(--gold-hi);font-weight:700}
+.legal a:hover{text-decoration:underline}
+
+/* motion */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media(max-width:1020px){
+  header.site{margin-bottom:-78px}
+  nav.main{position:absolute;left:12px;right:12px;top:calc(100% + 8px);background:#fff;border-radius:24px;box-shadow:0 20px 50px rgba(11,11,10,.2);display:none;padding:18px 24px}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:flex-start;gap:4px}
+  nav.main a{display:block;padding:10px 0}
+  .menu-btn{display:block}
+  .nav-cta{display:none}
+  .hero{padding:130px 0 36px;display:flex;flex-direction:column}
+  .hero .wrap{order:1}
+  .hero-img{position:relative;width:100%;height:360px;order:2;margin-top:-90px;z-index:1;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%);background-position:100% center}
+  .hero-copy{padding:20px 0 0}
+  .qbar{grid-template-columns:1fr 1fr;margin-top:30px}
+  .qbar .btn{grid-column:1/-1}
+  .hero-chip{position:relative;right:auto;bottom:auto;margin-top:22px;display:inline-flex}
+  .sticker{top:auto;bottom:64px;right:12px;transform:rotate(7deg) scale(.72);transform-origin:bottom right;z-index:5}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:minmax(260px,auto);grid-template-areas:"a a" "b c" "b d" "e e" "f f"}
+  .about .wrap,.rv-wrap,.area .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+  .about,.reviews,.area,.contact,.services,.process{padding:76px 0}
+  .collage{height:520px}
+  .flow{grid-template-columns:1fr;gap:44px}
+  .flow::before{display:none}
+  .ticket{grid-template-columns:1fr;gap:18px;padding:36px 34px}
+  .ticket .m{border-left:0;border-top:3px dashed rgba(11,11,10,.45);padding:18px 0 0}
+  .rc:nth-child(odd){margin-top:0}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .mapcard{transform:none}
+}
+@media(max-width:620px){
+  .wrap{width:min(100% - 32px,1240px)}
+  .strip .r{display:none}
+  .brand img{width:150px}
+  header.site .bar{padding:8px 8px 8px 18px}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto;grid-template-areas:"a" "b" "c" "d" "e" "f"}
+  .tile{min-height:270px}
+  .t-b{min-height:380px}
+  .qbar{grid-template-columns:1fr;border-radius:22px}
+  .checks{grid-template-columns:1fr}
+  .collage{height:460px}
+  form.big{padding:26px 20px}
+  form.big .g2{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .rc{flex-basis:84%}
+  .ticket{padding:32px 30px}
+  footer.site{border-radius:30px 30px 0 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="l"><span><b>Open</b> 6:00 AM to 11:00 PM</span><span>Late last-minute jobs welcome, just call</span></div>
+    <div class="r"><a href="tel:+14036306522">(403) 630 6522</a><a href="mailto:info@nataliemcleaning.com">info@nataliemcleaning.com</a></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#top" aria-label="Nataliem Cleaning Ltd home"><img src="assets/logo.webp" alt="Nataliem Cleaning Ltd" width="200" height="53"></a>
+      <nav class="main" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">Gallery</a></li>
+          <li><a href="#faq-link">FAQ</a></li>
+          <li><a href="#blog-link">Blogs</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-gold nav-cta" href="#contact">Get a Free Quote</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img" role="img" aria-label="Cleaner in green gloves wiping a wall, smiling"></div>
+  <div class="sticker"><b>20% off</b><span>New customers, first cleaning</span></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="kicker"><i></i>Calgary and Saskatoon</span>
+      <h1>Simplify life.<br><em>Relax fully.</em><br>Enjoy freely.</h1>
+      <p class="lead">Life's too short to clean your own home. Our trusted team handles homes, offices, carpets, renovations and moves, so you save time, save money and save yourself.</p>
+      <div class="cta">
+        <a class="btn btn-dark" href="#contact">Get a Free Quote</a>
+        <a class="btn btn-ghost" href="tel:+14036306522">Call (403) 630 6522</a>
+      </div>
+    </div>
+    <div class="hero-chip"><div class="st" aria-hidden="true">★★★★★</div><div><b>Excellent</b><span>Based on 84 Google reviews</span></div></div>
+    <form class="qbar" id="qbar" action="#contact">
+      <div><label for="qn">Name</label><input id="qn" type="text" placeholder="Your name" autocomplete="name"></div>
+      <div><label for="qp">Phone</label><input id="qp" type="tel" placeholder="Your phone" autocomplete="tel"></div>
+      <div><label for="qs">Service</label>
+        <select id="qs">
+          <option>Deep Clean / Standard Cleaning</option>
+          <option>Move-In / Move-Out Cleaning</option>
+          <option>Post Construction Cleaning / Post Renovation Cleaning</option>
+          <option>Office / Commercial Space Cleaning</option>
+          <option>Carpet Cleaning</option>
+        </select>
+      </div>
+      <button class="btn btn-gold" type="submit">Get a Free Quote</button>
+    </form>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marq" aria-hidden="true">
+  <div class="track">
+    <span>Residential</span><span>Commercial</span><span>Post Construction</span><span>Carpet Cleaning</span><span>Deep Cleaning</span><span>Move-In / Move-Out</span>
+    <span>Residential</span><span>Commercial</span><span>Post Construction</span><span>Carpet Cleaning</span><span>Deep Cleaning</span><span>Move-In / Move-Out</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sv-head rv">
+      <div>
+        <span class="kicker"><i></i>What we clean</span>
+        <h2 class="sec-title">Five services.<br>One reliable crew.</h2>
+      </div>
+      <p>Residential, commercial, post-construction, carpet, deep and move-in/move-out cleaning, booked the easy way and finished properly.</p>
+    </div>
+    <div class="bento">
+      <a class="tile t-a rv" href="#contact">
+        <img src="assets/post-construction.webp" alt="Newly renovated kitchen ready for post construction cleaning" loading="lazy">
+        <span class="no">01</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h3>Post Construction / Renovation Cleaning</h3>
+        <p>The end of a build or renovation is a thrilling moment. We clear the dust and debris so you can see your vision come to life.</p>
+      </a>
+      <a class="tile t-b rv" href="#contact">
+        <img src="assets/carpet.webp" alt="Technician steam cleaning a carpet" loading="lazy">
+        <span class="no">02</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h3>Carpet Cleaning</h3>
+        <p>Clean carpets matter for more than looks. They are part of your health and comfort at home or at work.</p>
+        <div class="tg"><span>Residential</span><span>Commercial</span></div>
+      </a>
+      <a class="tile t-c rv" href="#contact">
+        <img src="assets/office.webp" alt="Cleaners vacuuming an open-plan office" loading="lazy">
+        <span class="no">03</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h3>Office / Commercial Space Cleaning</h3>
+        <p>A clean and organized workspace fosters productivity.</p>
+      </a>
+      <a class="tile t-d rv" href="#contact">
+        <img src="assets/deep-clean.webp" alt="Hand wiping down a surface with a blue cloth" loading="lazy">
+        <span class="no">04</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h3>Deep Clean / Standard Cleaning</h3>
+        <p>A deep clean or regular visit, built around your needs.</p>
+      </a>
+      <a class="tile t-e rv" href="#contact">
+        <img src="assets/move.webp" alt="Packed boxes in a living room before a move" loading="lazy">
+        <span class="no">05</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h3>Move-In / Move-Out Cleaning</h3>
+        <p>Our move-in and move-out cleaning is here to make the transition seamless, whether you are leaving a place or arriving at one.</p>
+      </a>
+      <div class="tile t-f rv">
+        <h3>Not sure which one?</h3>
+        <div><p>Call or send a message and we will point you right.</p><a class="btn btn-dark" href="#contact">Get a Free Quote</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="collage rv">
+      <img class="p1" src="assets/team.webp" alt="Two Nataliem cleaners smiling while cleaning a modern office" loading="lazy">
+      <img class="p2" src="assets/kitchen.webp" alt="Bright, freshly cleaned kitchen and staircase" loading="lazy">
+      <div class="big">10+<small>Years of experience</small></div>
+    </div>
+    <div class="txt rv">
+      <span class="kicker"><i></i>About Nataliem Cleaning</span>
+      <h2 class="sec-title">Clean, healthy spaces, every day.</h2>
+      <p>We are your trusted partner for a healthier, cleaner home, and we are proud to serve both Calgary and Saskatoon, including the surrounding areas.</p>
+      <p>We disinfect and sanitize as we clean, using eco-friendly products that eliminate bacteria and germs within just 30 seconds. They are safe for kids and pets.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>100% Satisfaction</b><span>Our commitment to your happiness</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>Eco-Friendly Products</b><span>Safe and environmentally friendly</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>Certified Team Expert</b><span>Trained pros for detailed cleaning</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>Insured &amp; Bonded</b><span>Affordable rates, trusted professionals</span></div></li>
+      </ul>
+      <div class="stat3">
+        <div><b>10+</b><span>Years</span></div>
+        <div><b>100%</b><span>Satisfaction</span></div>
+        <div><b>30 sec</b><span>Germ elimination</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker"><i></i>How booking works</span>
+      <h2 class="sec-title">We clean. You relax.</h2>
+      <p>Three steps from first message to a spotless space.</p>
+    </div>
+    <div class="flow">
+      <div class="fs rv"><div class="dot">1</div><h3>Book Appointment</h3><p>Contact us by phone, email or the quote form and tell us what you need.</p></div>
+      <div class="fs rv"><div class="dot">2</div><h3>Get Confirmation</h3><p>A confirmation email lands in your inbox with all your booking details.</p></div>
+      <div class="fs rv"><div class="dot">3</div><h3>Relax, It's Done!</h3><p>Put your feet up. We take care of the rest.</p><img src="assets/relax.webp" alt="Woman relaxing on a sofa in a clean, bright room" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKET -->
+<section class="ticket-sec">
+  <div class="wrap">
+    <div class="ticket rv">
+      <div class="n">20<small>% OFF</small></div>
+      <div class="m">
+        <h2>Your first cleaning, up to 20% off.</h2>
+        <p>New customers get up to 20% off their first cleaning. Book by phone, email or the quote form.</p>
+      </div>
+      <a class="btn btn-dark" href="#contact">Claim Promo</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap rv-wrap">
+    <div class="rv-side rv">
+      <span class="kicker"><i></i>Recent work across Calgary</span>
+      <h2 class="sec-title">Real jobs, in our clients' words.</h2>
+      <div class="score">
+        <div class="st" aria-hidden="true">★★★★★</div>
+        <b>Excellent</b>
+        <span>Based on 84 Google reviews</span>
+      </div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button type="button" id="next" aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="rail rv" id="rail">
+      <article class="rc"><span class="tag">Mahogany · Pre-listing clean</span><q>I reached out on very short notice for a pre-listing clean in Mahogany.</q><div class="by"><i>CP</i><div>Christy Pinkerton<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">Rockland Park · Deep clean</span><q>Stellar job by the team deep cleaning our house in Rockland Park.</q><div class="by"><i>KS</i><div>Kevin Shi<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">Aspenwood · Pre-listing &amp; windows</span><q>They also handled interior and exterior window cleaning using a pure water-fed pole system.</q><div class="by"><i>BG</i><div>berhane gebre<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">2,400 sq ft house · Deep clean</span><q>They were very thorough and everything looked sparkling clean after they were done.</q><div class="by"><i>KS</i><div>Kamlesh Sharma<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">Bowness NW · Regular service</span><q>They are thorough, professional, and genuinely care about the people here.</q><div class="by"><i>FF</i><div>Fran Fisher<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">Recurring clients</span><q>The house is always left in pristine condition after they visit.</q><div class="by"><i>DT</i><div>Denny Townsend<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">Homes &amp; windows</span><q>Always a 10/10 job.</q><div class="by"><i>MD</i><div>MD Beauty Beautique<span>Google review</span></div></div></article>
+      <article class="rc"><span class="tag">Home cleaning</span><q>Very nice people did a great job very receptive to feedback and accommodated requests.</q><div class="by"><i>NB</i><div>Natasha Boparai<span>Google review</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section class="area dark">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker"><i></i>Service area</span>
+      <h2 class="sec-title">Across Calgary, and the towns around it.</h2>
+      <p>We also serve Saskatoon and its surrounding areas.</p>
+      <div class="chips">
+        <h4>Calgary</h4>
+        <span class="main">Downtown &amp; Inner City</span><span class="main">Northwest</span><span class="main">Southwest</span><span class="main">Northeast</span><span class="main">Southeast</span>
+        <h4>Surrounding communities</h4>
+        <span>Airdrie</span><span>Chestermere</span><span>Cochrane</span><span>Okotoks</span>
+      </div>
+    </div>
+    <div class="mapcard rv"><img src="assets/service-area-map.webp" alt="Map of Nataliem Cleaning service areas across Calgary, Airdrie, Chestermere, Cochrane and Okotoks" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="info rv">
+      <span class="kicker"><i></i>Free quote</span>
+      <h2 class="sec-title">Tell us what needs cleaning.</h2>
+      <p>Send the details and we will confirm your booking by email. Prefer to talk? Call any time between 6:00 AM and 11:00 PM.</p>
+      <a class="bigtel" href="tel:+14036306522">(403) 630 6522</a>
+      <ul class="cl">
+        <li><span>Email</span><a href="mailto:info@nataliemcleaning.com">info@nataliemcleaning.com</a></li>
+        <li><span>Office</span><div>300-1000 9 AVE SW, Calgary, Alberta T2P 2Y6</div></li>
+        <li><span>Hours</span><div>6:00 AM to 11:00 PM</div></li>
+      </ul>
+    </div>
+    <form class="big rv" id="quote" action="#" method="post">
+      <div class="g2">
+        <div class="f"><label for="n">Name</label><input id="n" name="name" type="text" required autocomplete="name"></div>
+        <div class="f"><label for="p">Phone</label><input id="p" name="phone" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="f"><label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email"></div>
+      <div class="f"><label for="s">Subject</label>
+        <select id="s" name="subject">
+          <option>Deep Clean / Standard Cleaning</option>
+          <option>Move-In / Move-Out Cleaning</option>
+          <option>Post Construction Cleaning / Post Renovation Cleaning</option>
+          <option>Office / Commercial Space Cleaning</option>
+          <option>Carpet Cleaning</option>
+        </select>
+      </div>
+      <div class="g2">
+        <div class="f"><label for="a">Address</label><input id="a" name="address" type="text" autocomplete="street-address"></div>
+        <div class="f"><label for="d">Service date</label><input id="d" name="date" type="date"></div>
+      </div>
+      <div class="f"><label for="m">Message</label><textarea id="m" name="message"></textarea></div>
+      <button class="btn btn-gold" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site dark">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img src="assets/logo-white.webp" alt="Nataliem Cleaning Ltd" width="240" height="64" loading="lazy">
+        <div class="tagline">Cleaning your worries away!</div>
+        <div class="soc">
+          <a href="https://www.facebook.com/share/1C5gzopRNs/" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/nataliem_cleaning_ltd" rel="noopener">Instagram</a>
+          <a href="https://wa.me/14036306522" rel="noopener">WhatsApp</a>
+          <a href="https://www.tiktok.com/@nataliem.cleaning" rel="noopener">TikTok</a>
+        </div>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">Gallery</a></li>
+          <li><a href="#blog-link">Blog</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Carpet Cleaning</a></li>
+          <li><a href="#services">Office / Commercial Cleaning</a></li>
+          <li><a href="#services">Move-In / Move-Out Cleaning</a></li>
+          <li><a href="#services">Deep Cleaning / Standard Cleaning</a></li>
+          <li><a href="#services">Post Construction / Renovation Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>300-1000 9 AVE SW,<br>Calgary, Alberta T2P 2Y6</li>
+          <li><a href="mailto:info@nataliemcleaning.com">info@nataliemcleaning.com</a></li>
+          <li><a href="tel:+14036306522">(403) 630 6522</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Nataliem Cleaning LTD, All rights reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var mb=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.tagName=='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+  var rail=document.getElementById('rail');
+  function step(d){rail.scrollBy({left:d*348,behavior:'smooth'})}
+  document.getElementById('prev').addEventListener('click',function(){step(-1)});
+  document.getElementById('next').addEventListener('click',function(){step(1)});
+  var q=document.getElementById('qbar');
+  q.addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('n').value=document.getElementById('qn').value;
+    document.getElementById('p').value=document.getElementById('qp').value;
+    document.getElementById('s').value=document.getElementById('qs').value;
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+  });
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.1});
+    els.forEach(function(el){io.observe(el)});
+  } else {els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
