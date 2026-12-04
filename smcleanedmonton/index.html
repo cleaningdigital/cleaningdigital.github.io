@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ServiceMaster Of Edmonton | Commercial Cleaning Services | Office Cleaning</title>
+<meta name="description" content="Refresh your workplace with ServiceMaster Of Edmonton. Office cleaning, furniture and upholstery cleaning, chair cleaning, and post-construction cleanup in Edmonton, Spruce Grove and Stony Plain.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="images/logo-servicemaster-clean.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#021C21;--abyss:#032A31;--deep:#05434C;--teal:#00A0AF;--aqua:#3FD0DC;
+  --sun:#FFED4F;--gold:#F6D31A;--ice:#EEF8F9;--mist:#F7FBFB;--ink:#0D2529;--mut:#557074;--line:#D5E7E9;
+  --pennant:polygon(0 0,100% 62%,26% 100%);
+  --dsp:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --txt:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.2,.75,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--txt);font-size:17px;line-height:1.65;color:var(--ink);background:#fff;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--dsp);letter-spacing:-.02em;line-height:1.05;margin:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1280px,100% - 56px);margin-inline:auto}
+.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.skip{position:absolute;left:12px;top:-60px;background:var(--sun);padding:10px 16px;z-index:200;font-weight:700}
+.skip:focus{top:12px}
+
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:60px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid transparent;transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s,box-shadow .3s;overflow:hidden;isolation:isolate}
+.btn .ar{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;margin-right:-12px;transition:transform .35s var(--ease)}
+.btn:hover .ar{transform:rotate(-45deg)}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:var(--sun);color:var(--night);box-shadow:0 14px 34px -14px rgba(255,237,79,.7)}
+.btn-sun .ar{background:var(--night);color:var(--sun)}
+.btn-sun::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s}
+.btn-sun:hover::after{transform:translateX(120%)}
+.btn-glass{color:#fff;border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06);backdrop-filter:blur(10px)}
+.btn-glass:hover{border-color:#fff;background:rgba(255,255,255,.14)}
+.btn-dark{background:var(--night);color:#fff}
+.btn-dark .ar{background:var(--sun);color:var(--night)}
+.btn-dark:hover{background:var(--deep)}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto;z-index:100;transition:background .4s,box-shadow .4s,transform .4s}
+.hdr .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:92px;transition:height .4s}
+.hdr .brand{display:block;background:#fff;border-radius:14px;padding:9px 14px;box-shadow:0 10px 30px -14px rgba(0,0,0,.5)}
+.hdr .brand img{height:46px;width:auto;transition:height .4s}
+.nav{display:flex;align-items:center;gap:2px;background:rgba(2,28,33,.45);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12);border-radius:60px;padding:6px}
+.nav>a,.dd>button{font:inherit;font-size:15px;font-weight:600;color:#fff;background:none;border:0;padding:10px 15px;text-decoration:none;display:inline-flex;align-items:center;gap:5px;cursor:pointer;border-radius:40px;text-transform:capitalize;transition:background .25s,color .25s}
+.nav>a:hover,.dd>button:hover,.dd:hover>button{background:rgba(255,255,255,.12)}
+.dd{position:relative}
+.dd>button .i{width:14px;height:14px;transition:transform .25s}
+.dd:hover>button .i{transform:rotate(180deg)}
+.dd-m{position:absolute;top:calc(100% + 12px);left:50%;min-width:270px;background:#fff;border-radius:18px;box-shadow:0 30px 60px -20px rgba(2,28,33,.45);padding:10px;opacity:0;visibility:hidden;transform:translate(-50%,10px);transition:.25s var(--ease)}
+.dd-m::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.dd-m a{display:flex;align-items:center;gap:10px;padding:10px 14px;text-decoration:none;font-size:15px;border-radius:10px;color:var(--ink);text-transform:capitalize}
+.dd-m a::before{content:"";width:9px;height:8px;background:var(--teal);clip-path:var(--pennant);transition:transform .25s}
+.dd-m a:hover{background:var(--ice)}
+.dd-m a:hover::before{transform:scale(1.5);background:var(--gold)}
+.dd:hover .dd-m,.dd:focus-within .dd-m{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.hdr-r{display:flex;align-items:center;gap:12px}
+.hdr .ph{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700}
+.hdr .ph span{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2)}
+.hdr .ph small{display:block;font-size:12px;font-weight:500;opacity:.75;line-height:1}
+.hdr.solid{background:rgba(2,28,33,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px -12px rgba(0,0,0,.5)}
+.hdr.solid .bar{height:76px}
+.hdr.solid .brand img{height:40px}
+.hdr.solid .nav{background:transparent;border-color:transparent}
+.burger{display:none;width:50px;height:50px;border-radius:50%;border:0;background:var(--sun);color:var(--night);cursor:pointer;place-items:center}
+.burger .i{width:24px;height:24px}
+
+/* hero */
+.hero{position:relative;min-height:max(720px,100vh);background:var(--night);color:#fff;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.slides{position:absolute;inset:0;z-index:-3}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 9s linear}
+.slide.on img{transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  linear-gradient(95deg,rgba(2,28,33,.96) 0%,rgba(2,28,33,.82) 34%,rgba(3,42,49,.35) 62%,rgba(3,42,49,.15) 100%),
+  linear-gradient(0deg,rgba(2,28,33,.9) 0%,rgba(2,28,33,0) 35%)}
+.glow{position:absolute;z-index:-1;border-radius:50%;filter:blur(80px);opacity:.55;pointer-events:none}
+.glow.a{width:520px;height:520px;background:var(--teal);left:-160px;top:-120px;animation:float 12s ease-in-out infinite}
+.glow.b{width:380px;height:380px;background:#1d7f6c;right:18%;bottom:-160px;opacity:.35;animation:float 14s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(40px,30px)}}
+.pen{position:absolute;z-index:-1;pointer-events:none;clip-path:var(--pennant)}
+.pen.p1{width:190px;aspect-ratio:1.05;right:36%;top:15%;background:var(--sun);animation:penIn 1.4s var(--ease) .4s both,bob 7s ease-in-out 2s infinite}
+.pen.p2{width:90px;aspect-ratio:1.05;right:24%;top:60%;background:transparent;border:0;animation:penIn 1.4s var(--ease) .7s both}
+.pen.p2::before{content:"";position:absolute;inset:0;background:var(--aqua);opacity:.9}
+.pen.p3{width:70px;aspect-ratio:1.05;right:9%;bottom:34%;background:#fff;opacity:.85;animation:penIn 1.4s var(--ease) .9s both,bob 6s ease-in-out 2.4s infinite reverse}
+@keyframes penIn{from{opacity:0;transform:translate(-60px,40px) rotate(-25deg) scale(.6)}to{opacity:1;transform:none}}
+@keyframes bob{50%{transform:translateY(-14px) rotate(4deg)}}
+.hero .in{flex:1;display:flex;align-items:center;padding:150px 0 60px}
+.hero-copy{max-width:760px}
+.kicker{display:inline-flex;align-items:center;gap:12px;padding:8px 16px 8px 8px;border-radius:40px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);font-size:15px;font-weight:600;margin-bottom:28px}
+.kicker b{background:var(--sun);color:var(--night);padding:4px 12px;border-radius:30px;font-size:14px}
+.hero h1{font-size:clamp(46px,7.4vw,112px);font-weight:800;line-height:.93;letter-spacing:-.035em;margin-bottom:28px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block;animation:lineUp 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .ln:nth-child(3)>span{color:transparent;-webkit-text-stroke:2px var(--sun)}
+@keyframes lineUp{from{transform:translateY(105%)}to{transform:none}}
+.hero .lead{font-size:20px;color:#cfe6e8;max-width:560px;margin:0 0 38px;animation:fade 1s .5s both}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;animation:fade 1s .65s both}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-foot{position:relative;padding-bottom:36px}
+.hero-foot .wrap{display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px);border-radius:22px;overflow:hidden;animation:fade 1s .85s both}
+.quick a{display:flex;align-items:center;gap:14px;padding:22px 22px;text-decoration:none;border-right:1px solid rgba(255,255,255,.1);transition:background .3s}
+.quick a:last-child{border-right:0}
+.quick a:hover{background:rgba(255,237,79,.12)}
+.quick .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(0,160,175,.3);color:var(--sun);flex:none;transition:transform .35s var(--ease),background .3s}
+.quick a:hover .ic{transform:rotate(-8deg) scale(1.08);background:var(--sun);color:var(--night)}
+.quick b{display:block;font-family:var(--dsp);font-size:18px}
+.quick small{font-size:13.5px;color:#b9d6d9}
+.dots{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.dots button{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.6)}
+.dots button i{display:block;width:46px;height:3px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden;position:relative}
+.dots button i::after{content:"";position:absolute;inset:0;background:var(--sun);transform:scaleX(0);transform-origin:left}
+.dots button.on{color:#fff}
+.dots button.on i::after{animation:prog 6s linear forwards}
+.dots button:focus-visible{outline:2px solid var(--sun);outline-offset:4px}
+@keyframes prog{to{transform:scaleX(1)}}
+.tm{position:absolute;right:28px;top:50%;writing-mode:vertical-rl;font-size:12px;letter-spacing:.12em;color:rgba(255,255,255,.55)}
+
+/* stats */
+.stats{background:var(--night);color:#fff;padding:0 0 90px;position:relative}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-top:1px solid rgba(255,255,255,.12);padding-top:60px}
+.stat b{display:block;font-family:var(--dsp);font-size:clamp(44px,5vw,72px);font-weight:800;line-height:1;letter-spacing:-.04em;background:linear-gradient(120deg,#fff 30%,var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat b em{font-style:normal;color:var(--sun);-webkit-text-fill-color:var(--sun)}
+.stat>span{display:block;margin-top:10px;color:#a9c8cb;font-size:15px;max-width:230px}
+
+/* intro */
+.sec{padding:130px 0;position:relative}
+.h2{font-size:clamp(36px,4.8vw,68px);font-weight:800;letter-spacing:-.035em;line-height:.98;color:var(--night)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--teal);margin-bottom:20px}
+.tag::before{content:"";width:16px;height:14px;background:var(--sun);clip-path:var(--pennant);box-shadow:none}
+.intro .wrap{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.collage{position:relative;aspect-ratio:1/1.05}
+.collage .c1{position:absolute;inset:0 18% 22% 0;border-radius:28px;overflow:hidden}
+.collage .c1 img,.collage .c2 img{width:100%;height:100%;object-fit:cover}
+.collage .c2{position:absolute;right:0;bottom:0;width:58%;aspect-ratio:16/10;border-radius:24px;overflow:hidden;border:8px solid #fff;box-shadow:0 40px 70px -30px rgba(2,28,33,.5);text-decoration:none;color:#fff}
+.collage .c2::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(2,28,33,.85))}
+.collage .c2 .pl{position:absolute;z-index:2;left:50%;top:42%;transform:translate(-50%,-50%);width:66px;height:66px;border-radius:50%;background:var(--sun);color:var(--night);display:grid;place-items:center}
+.collage .c2 .pl::before,.collage .c2 .pl::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--sun);animation:ping 2.4s ease-out infinite}
+.collage .c2 .pl::after{animation-delay:1.2s}
+@keyframes ping{from{transform:scale(.8);opacity:1}to{transform:scale(1.6);opacity:0}}
+.collage .c2 .pl .i{width:24px;height:24px;fill:currentColor;margin-left:3px}
+.collage .c2 .cap{position:absolute;z-index:2;left:18px;bottom:12px;font-weight:700;font-size:15px}
+.badge{position:absolute;left:-28px;bottom:16%;width:150px;height:150px;border-radius:50%;background:var(--sun);display:grid;place-items:center;box-shadow:0 30px 50px -20px rgba(2,28,33,.5);z-index:3}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.badge text{font:700 11.5px var(--txt);letter-spacing:.18em;fill:var(--night);text-transform:uppercase}
+.badge b{font-family:var(--dsp);font-size:34px;color:var(--night);line-height:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.intro .tx p{color:var(--mut);margin:0 0 18px;max-width:58ch}
+.intro .tx p strong{color:var(--ink)}
+.intro .tx p a{color:var(--deep);font-weight:700;text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:3px}
+.intro .h2{margin-bottom:28px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 36px;padding:0;list-style:none}
+.checks li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15.5px;padding:14px 16px;background:var(--mist);border:1px solid var(--line);border-radius:14px}
+.checks li span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;flex:none}
+.checks .i{width:14px;height:14px;stroke-width:3}
+
+/* services bento */
+.svc{background:var(--mist)}
+.svc .head{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:end;margin-bottom:56px}
+.svc .head p{color:var(--mut);margin:0}
+.bento{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:330px 330px;gap:20px}
+.card{position:relative;border-radius:28px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:30px}
+.card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(2,28,33,0) 30%,rgba(2,28,33,.92) 100%);transition:background .5s}
+.card:hover>img{transform:scale(1.07)}
+.card:hover::before{background:linear-gradient(180deg,rgba(3,42,49,.35) 0%,rgba(2,28,33,.96) 75%)}
+.card .no{position:absolute;top:24px;right:24px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);transition:background .3s,transform .4s var(--ease)}
+.card:hover .no{background:var(--sun);color:var(--night);transform:rotate(-45deg)}
+.card h3{font-size:clamp(24px,2.3vw,34px);font-weight:700;margin-bottom:10px}
+.card p{margin:0;color:#cfe6e8;font-size:15.5px;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .5s}
+.card:hover p,.card:focus-visible p{max-height:200px;opacity:1}
+.card.big{grid-row:span 2}
+.card.big p{max-height:none;opacity:1}
+.card.big h3{font-size:clamp(30px,3vw,46px)}
+.card.wide{grid-column:span 2}
+.more{border-radius:28px;background:var(--sun);padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.more::after{content:"";position:absolute;right:-50px;top:-40px;width:200px;height:190px;background:rgba(2,28,33,.08);clip-path:var(--pennant)}
+.more h3{font-size:28px;color:var(--night);margin-bottom:16px;max-width:15ch;position:relative}
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.chips a{font-size:14px;font-weight:600;padding:8px 14px;border-radius:30px;background:rgba(255,255,255,.65);text-decoration:none;color:var(--night);transition:.25s}
+.chips a:hover{background:var(--night);color:var(--sun)}
+.svc-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;align-items:center}
+.svc-links span{color:var(--mut);font-weight:600;margin-right:6px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:40px;border:1.5px solid var(--line);background:#fff;text-decoration:none;font-weight:700;font-size:15px;color:var(--deep);transition:.25s}
+.pill:hover{border-color:var(--teal);background:var(--teal);color:#fff}
+
+/* ticker */
+.ticker{background:var(--night);padding:26px 0;overflow:hidden;position:relative}
+.ticker .row{display:flex;width:max-content;animation:tick 45s linear infinite}
+.ticker span{font-family:var(--dsp);font-size:clamp(28px,3.6vw,52px);font-weight:800;white-space:nowrap;padding:0 30px;display:inline-flex;align-items:center;gap:30px;text-transform:capitalize;color:#fff;letter-spacing:-.02em}
+.ticker span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--aqua)}
+.ticker span::after{content:"";width:28px;height:26px;background:var(--sun);clip-path:var(--pennant)}
+.ticker:hover .row{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* pillars */
+.pil{background:var(--abyss);color:#fff;overflow:hidden}
+.pil .glow.a{left:auto;right:-200px;top:20%;opacity:.3}
+.pil .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
+.pil .side{position:sticky;top:130px}
+.pil .h2{color:#fff;margin-bottom:24px}
+.pil .side p{color:#a9c8cb;max-width:40ch}
+.pil .prog{margin-top:40px;display:flex;flex-direction:column;gap:6px}
+.pil .prog a{display:flex;align-items:center;gap:14px;text-decoration:none;color:rgba(255,255,255,.45);font-weight:600;padding:8px 0;transition:color .3s}
+.pil .prog a i{width:24px;height:2px;background:currentColor;transition:width .4s var(--ease)}
+.pil .prog a.on{color:var(--sun)}
+.pil .prog a.on i{width:56px}
+.pl-item{display:grid;grid-template-columns:1fr;gap:0;margin-bottom:40px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:28px;overflow:hidden;transition:border-color .4s,background .4s}
+.pl-item.on{border-color:rgba(255,237,79,.45);background:rgba(255,255,255,.07)}
+.pl-item .im{aspect-ratio:16/8;overflow:hidden}
+.pl-item .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.pl-item.on .im img{transform:scale(1.04)}
+.pl-item .bd{padding:34px 36px 38px}
+.pl-item h3{font-size:30px;margin-bottom:14px}
+.pl-item h3 small{display:block;font-family:var(--txt);font-size:14px;font-weight:700;color:var(--sun);letter-spacing:0;margin-bottom:10px}
+.pl-item p{color:#b6d3d6;margin:0 0 12px}
+.pl-item .hl{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:12px;background:var(--sun);color:var(--night);font-weight:700}
+
+/* science */
+.sci .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.sci .vis{position:relative}
+.sci .vis .ph{border-radius:30px;overflow:hidden;aspect-ratio:4/4.4}
+.sci .vis .ph img{width:100%;height:100%;object-fit:cover}
+.sci .p3{position:absolute;right:-30px;top:40px;background:#fff;border-radius:20px;padding:20px 22px;box-shadow:0 30px 60px -24px rgba(2,28,33,.45);width:230px;animation:bob 6s ease-in-out infinite}
+.sci .hc{position:absolute;left:-24px;bottom:50px;background:var(--night);color:#fff;border-radius:20px;padding:18px 20px;display:flex;gap:14px;align-items:center;box-shadow:0 30px 60px -24px rgba(2,28,33,.6);max-width:280px;font-size:15px;font-weight:600;animation:bob 7s ease-in-out 1s infinite reverse}
+.sci .hc span{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--teal);flex:none}
+.sci .h2{margin-bottom:24px}
+.sci .lead{font-size:19px;color:var(--mut);margin:0 0 30px}
+.acc{border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-family:var(--dsp);font-size:21px;font-weight:700;color:var(--night)}
+.acc summary::-webkit-details-marker{display:none}
+.acc .pm{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;flex:none;transition:.35s var(--ease)}
+.acc details[open] .pm{transform:rotate(45deg);background:var(--sun);border-color:var(--sun)}
+.acc details p{margin:0 0 22px;color:var(--mut);max-width:60ch}
+.sci .go{margin-top:34px}
+
+/* about */
+.about{background:linear-gradient(180deg,#fff 0%,var(--ice) 100%)}
+.about .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.about .yr{font-family:var(--dsp);font-weight:800;font-size:clamp(120px,17vw,250px);line-height:.78;letter-spacing:-.06em;background:linear-gradient(180deg,var(--teal),rgba(0,160,175,.08));-webkit-background-clip:text;background-clip:text;color:transparent;margin:0 0 6px}
+.about .h2{margin-bottom:26px}
+.about p{color:var(--mut);max-width:56ch}
+.about .duo{position:relative;aspect-ratio:1/0.95}
+.about .duo .a{position:absolute;left:0;top:0;width:78%;border-radius:28px;overflow:hidden;aspect-ratio:640/449;box-shadow:0 40px 70px -34px rgba(2,28,33,.5)}
+.about .duo .b{position:absolute;right:0;bottom:0;width:58%;border-radius:24px;overflow:hidden;border:8px solid #fff;box-shadow:0 40px 70px -30px rgba(2,28,33,.45)}
+.about .duo img{width:100%;height:100%;object-fit:cover}
+.about .duo .pen{z-index:0;width:210px;aspect-ratio:1.05;left:-34px;bottom:-30px;top:auto;background:var(--sun)}
+.rank{display:flex;align-items:center;gap:20px;margin:30px 0 34px;padding:22px 26px;border-radius:20px;background:var(--night);color:#fff;max-width:520px}
+.rank b{font-family:var(--dsp);font-size:58px;line-height:.9;color:var(--sun);letter-spacing:-.04em}
+.rank span{font-weight:600}
+
+/* plans */
+.plans{padding-top:0;background:var(--ice)}
+.plans .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plan{position:relative;border-radius:30px;padding:50px 46px;overflow:hidden;isolation:isolate}
+.plan .k{font-weight:700;font-size:15px;margin:0 0 14px;display:flex;gap:10px;align-items:center}
+.plan h3{font-size:clamp(40px,4.4vw,62px);font-weight:800;letter-spacing:-.035em;margin-bottom:20px;line-height:.95}
+.plan p{margin:0 0 30px;max-width:48ch}
+.plan.a{background:var(--sun);color:var(--night)}
+.plan.b{background:var(--night);color:#fff}
+.plan.b p{color:#b6d3d6}
+.plan.b h3{background:linear-gradient(120deg,#fff 20%,var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan::after{content:"";position:absolute;z-index:-1;right:-60px;bottom:-70px;width:280px;height:270px;clip-path:var(--pennant);background:rgba(2,28,33,.08);transition:transform .8s var(--ease)}
+.plan.b::after{background:rgba(0,160,175,.3)}
+.plan:hover::after{transform:translate(-20px,-20px) rotate(-6deg)}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+.faq .side p{color:var(--mut)}
+.faq .call{display:flex;gap:14px;align-items:center;margin-top:30px;padding:20px;border-radius:20px;background:var(--ice);text-decoration:none}
+.faq .call span{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--teal);color:#fff}
+.faq .call b{display:block;font-family:var(--dsp);font-size:24px;color:var(--night)}
+.faq .call small{color:var(--mut)}
+.faq-list details{border-radius:22px;background:var(--mist);border:1px solid var(--line);margin-bottom:14px;transition:background .3s,border-color .3s}
+.faq-list details[open]{background:#fff;border-color:var(--teal);box-shadow:0 24px 50px -30px rgba(2,28,33,.35)}
+.faq-list summary{list-style:none;cursor:pointer;padding:24px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:var(--dsp);font-size:20px;font-weight:700;color:var(--night)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list .pm{width:38px;height:38px;border-radius:50%;background:#fff;border:1.5px solid var(--line);display:grid;place-items:center;flex:none;transition:.35s var(--ease)}
+.faq-list details[open] .pm{transform:rotate(45deg);background:var(--sun);border-color:var(--sun)}
+.faq-list details p{margin:0;padding:0 26px 24px;color:var(--mut)}
+
+/* news */
+.news{background:var(--mist)}
+.news .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.post{display:flex;flex-direction:column;background:#fff;border-radius:26px;overflow:hidden;text-decoration:none;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s}
+.post:hover{transform:translateY(-8px);box-shadow:0 40px 60px -34px rgba(2,28,33,.4)}
+.post .im{aspect-ratio:16/11;overflow:hidden;position:relative}
+.post .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.post:hover .im img{transform:scale(1.06)}
+.post .im time{position:absolute;left:16px;top:16px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);padding:6px 12px;border-radius:30px;font-size:13px;font-weight:700;color:var(--night)}
+.post .bd{padding:26px 26px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.post h3{font-size:22px;color:var(--night);line-height:1.15}
+.post p{margin:0;color:var(--mut);font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.post .rd{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--teal);font-size:15px}
+
+/* cta */
+.cta{position:relative;overflow:hidden;color:#fff;padding:150px 0;isolation:isolate;text-align:center}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 50%,rgba(3,42,49,.78),rgba(2,28,33,.95) 70%)}
+.cta .pen.p1{left:6%;top:16%;right:auto;width:150px;animation:bob 7s ease-in-out infinite}
+.cta .pen.p3{right:8%;bottom:20%;width:90px;animation:bob 6s ease-in-out infinite reverse}
+.cta h2{font-size:clamp(42px,6.4vw,96px);font-weight:800;letter-spacing:-.04em;line-height:.95;max-width:14ch;margin:0 auto 40px}
+.cta .acts{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+/* footer */
+.ftr{background:var(--night);color:#a9c8cb;font-size:15px;padding:90px 0 0;position:relative;overflow:hidden}
+.ftr .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:60px}
+.ftr .logo{display:inline-block;background:#fff;border-radius:16px;padding:12px 16px}
+.ftr .logo img{height:54px;width:auto}
+.ftr h4{font-size:18px;color:#fff;margin-bottom:18px}
+.ftr ul{list-style:none;padding:0;margin:0}
+.ftr li{margin-bottom:10px}
+.ftr li a{text-decoration:none;text-transform:capitalize;transition:color .2s,padding .3s}
+.ftr li a:hover{color:var(--sun);padding-left:6px}
+.ftr address{font-style:normal;line-height:1.8;margin-top:24px}
+.ftr address a{color:var(--sun);font-weight:700;text-decoration:none}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);color:var(--sun);transition:.3s}
+.soc a:hover{background:var(--sun);color:var(--night);transform:translateY(-3px)}
+.ftr .big{font-family:var(--dsp);font-weight:800;font-size:clamp(50px,11vw,170px);letter-spacing:-.05em;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(63,208,220,.25);white-space:nowrap;margin:0 0 -.12em;user-select:none}
+.ftr .bot{border-top:1px solid rgba(255,255,255,.1);padding:24px 0 30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;position:relative;background:var(--night)}
+.ftr .bot p{margin:0}
+.ftr .credit a{color:var(--sun);text-decoration:none;font-weight:700}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.mask{clip-path:inset(0 0 100% 0 round 28px);transition:clip-path 1.3s var(--ease)}
+.mask.in{clip-path:inset(0 0 0 0 round 28px)}
+
+@media (max-width:1180px){
+  .nav{position:fixed;inset:0;border-radius:0;background:var(--night);flex-direction:column;align-items:stretch;justify-content:flex-start;padding:110px 28px 40px;overflow:auto;transform:translateX(100%);transition:transform .45s var(--ease);border:0;gap:0;z-index:-1}
+  .nav.open{transform:none}
+  .hdr.solid .nav{background:var(--night)}
+  .nav>a,.dd>button{font-size:22px;font-family:var(--dsp);padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0;width:100%;justify-content:space-between}
+  .nav>a:hover,.dd>button:hover,.dd:hover>button{background:none;color:var(--sun)}
+  .dd-m{position:static;transform:none;opacity:1;visibility:visible;box-shadow:none;background:transparent;display:none;padding:6px 0 12px;min-width:0}
+  .dd:hover .dd-m,.dd:focus-within .dd-m{transform:none}
+  .dd.open .dd-m{display:block}
+  .dd-m a{color:#cfe6e8}
+  .dd-m a:hover{background:rgba(255,255,255,.06)}
+  .burger{display:grid}
+  .hdr .ph small,.hdr .ph em{display:none}
+  .quick{grid-template-columns:1fr 1fr}
+  .quick a:nth-child(2){border-right:0}
+  .quick a:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .card{min-height:320px}
+  .card.big{grid-row:auto;grid-column:span 2;min-height:420px}
+  .card.wide{grid-column:span 2}
+  .ftr .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 40px)}
+  .sec{padding:90px 0}
+  .hero .in{padding:130px 0 40px}
+  .hero::before{background:linear-gradient(180deg,rgba(2,28,33,.55) 0%,rgba(2,28,33,.72) 45%,rgba(2,28,33,.95) 100%)}
+  .pen.p1{width:110px;right:-20px;top:auto;bottom:40%}
+  .pen.p2,.hero .pen.p3{display:none}
+  .hero-foot .wrap{grid-template-columns:1fr}
+  .dots{flex-direction:row;justify-content:flex-start}
+  .dots button span{display:none}
+  .tm{display:none}
+  .stats .wrap{grid-template-columns:1fr 1fr;gap:40px 20px}
+  .intro .wrap,.pil .wrap,.sci .wrap,.about .wrap,.faq .wrap,.plans .wrap,.svc .head{grid-template-columns:1fr;gap:50px}
+  .pil .side{position:static}
+  .pil .prog{display:none}
+  .badge{left:-6px;width:118px;height:118px}
+  .badge b{font-size:26px}
+  .sci .p3{right:-6px;width:170px;padding:14px}
+  .sci .hc{left:-6px}
+  .news-grid{grid-template-columns:1fr}
+  .news .head{flex-direction:column;align-items:start}
+  .cta{padding:110px 0}
+}
+@media (max-width:600px){
+  .hdr .bar{height:78px}
+  .hdr .brand img{height:36px}
+  .hdr .ph{display:none}
+  .hero .pen.p1{display:none}
+  .quick{grid-template-columns:1fr 1fr}
+  .quick a{flex-direction:column;align-items:flex-start;gap:10px;padding:18px 16px}
+  .quick small{display:none}
+  .checks{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .card.big,.card.wide{grid-column:auto}
+  .card p{max-height:none;opacity:1}
+  .card::before{background:linear-gradient(180deg,rgba(2,28,33,.1) 0%,rgba(2,28,33,.6) 40%,rgba(2,28,33,.95) 100%)}
+  .pl-item .bd{padding:26px 24px 30px}
+  .plan{padding:38px 28px}
+  .ftr .grid{grid-template-columns:1fr}
+  .collage{aspect-ratio:1/1.15}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}.mask{clip-path:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+<symbol id="i-spray" viewBox="0 0 24 24"><path d="M3 3h.01M7 5h.01M11 7h.01M3 7h.01M7 9h.01M3 11h.01"/><rect x="15" y="5" width="4" height="4"/><path d="m19 9 2 2v10a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1V11l2-2"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r=".6"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2C5.2 20 12 20 12 20s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6z"/><path d="m9.8 15.5 5.7-3.5-5.7-3.5z"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr"><div class="wrap bar">
+  <a class="brand" href="https://smcleanedmonton.ca/"><img src="images/logo-servicemaster-clean.webp" alt="ServiceMaster Clean" width="700" height="278"></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <div class="dd"><button type="button" aria-expanded="false">services<svg class="i"><use href="#i-down"/></svg></button>
+      <div class="dd-m"><a href="https://smcleanedmonton.ca/services">our services</a><a href="https://smcleanedmonton.ca/services/carpet-cleaning">commercial carpet cleaning</a><a href="https://smcleanedmonton.ca/services/office-furniture-cleaning">upholstery cleaning</a><a href="https://smcleanedmonton.ca/services/disinfection-services">disinfection services</a><a href="https://smcleanedmonton.ca/services/floor-care">floor care</a><a href="https://smcleanedmonton.ca/services/post-construction">post construction cleanup</a><a href="https://smcleanedmonton.ca/services/other">other services</a></div></div>
+    <a href="https://smcleanedmonton.ca/pricing">pricing</a>
+    <div class="dd"><button type="button" aria-expanded="false">specialty buildings<svg class="i"><use href="#i-down"/></svg></button>
+      <div class="dd-m"><a href="https://smcleanedmonton.ca/specialty-building-services/long-term-healthcare">long-term healthcare</a><a href="https://smcleanedmonton.ca/specialty-building-services/education-facilities">education facilities</a><a href="https://smcleanedmonton.ca/specialty-building-services/industrial">industrial</a><a href="https://smcleanedmonton.ca/specialty-building-services/financial-legal-offices">financial/legal offices</a></div></div>
+    <a href="https://smcleanedmonton.ca/solutions">our difference</a>
+    <div class="dd"><button type="button" aria-expanded="false">about<svg class="i"><use href="#i-down"/></svg></button>
+      <div class="dd-m"><a href="https://smcleanedmonton.ca/about">about us</a><a href="https://smcleanedmonton.ca/about/employment">employment</a><a href="https://smcleanedmonton.ca/about/benefits">benefits</a></div></div>
+    <div class="dd"><button type="button" aria-expanded="false">resources<svg class="i"><use href="#i-down"/></svg></button>
+      <div class="dd-m"><a href="https://smcleanedmonton.ca/casestudy">case studies</a><a href="https://smcleanedmonton.ca/faq">FAQs</a><a href="https://smcleanedmonton.ca/news">articles &amp; news</a><a href="https://smcleanedmonton.ca/sustainable-building-certifications">sustainable building certifications</a></div></div>
+    <a href="https://smcleanedmonton.ca/contact">contact</a>
+  </nav>
+  <div class="hdr-r">
+    <a class="ph" href="tel:587-410-4240"><span><svg class="i"><use href="#i-phone"/></svg></span><em style="font-style:normal"><small>Call us</small>587-410-4240</em></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-menu"/></svg></button>
+  </div>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="slides">
+    <div class="slide on"><img src="images/hero-lobby-mopping.webp" alt="" width="1166" height="651"></div>
+    <div class="slide"><img src="images/carpet-machine-office.webp" alt="" width="990" height="739"></div>
+    <div class="slide"><img src="images/window-cleaning-building.webp" alt="" width="990" height="739"></div>
+  </div>
+  <div class="glow a"></div><div class="glow b"></div>
+  <div class="pen p1" aria-hidden="true"></div><div class="pen p2" aria-hidden="true"></div><div class="pen p3" aria-hidden="true"></div>
+  <div class="in"><div class="wrap">
+    <div class="hero-copy">
+      <div class="kicker"><b>We are</b>ServiceMaster Of Edmonton</div>
+      <h1><span class="ln"><span>The commercial</span></span><span class="ln"><span>specialty cleaning</span></span><span class="ln"><span>experts</span></span></h1>
+      <p class="lead">Office cleaning, furniture and upholstery cleaning, chair cleaning and post-construction cleanup in Edmonton, Spruce Grove and Stony Plain.</p>
+      <div class="acts"><a class="btn btn-sun" href="https://smcleanedmonton.ca/contact">Get a quote<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a><a class="btn btn-glass" href="https://smcleanedmonton.ca/pricing">Our pricing</a></div>
+    </div>
+  </div></div>
+  <span class="tm">THE COMMERCIAL CLEANING EXPERTS™</span>
+  <div class="hero-foot"><div class="wrap">
+    <nav class="quick" aria-label="Quick links">
+      <a href="https://smcleanedmonton.ca/contact"><span class="ic"><svg class="i"><use href="#i-help"/></svg></span><span><b>Get help</b><small>Talk to our team</small></span></a>
+      <a href="https://smcleanedmonton.ca/services"><span class="ic"><svg class="i"><use href="#i-spray"/></svg></span><span><b>Services</b><small>Carpet, floors, upholstery</small></span></a>
+      <a href="https://smcleanedmonton.ca/contact"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><span><b>Contact us</b><small>Request a proposal</small></span></a>
+      <a href="https://smcleanedmonton.ca/pricing"><span class="ic"><svg class="i"><use href="#i-tag"/></svg></span><span><b>Our pricing</b><small>From $120 per month</small></span></a>
+    </nav>
+    <div class="dots" role="group" aria-label="Hero images">
+      <button class="on" data-i="0" aria-label="Floor care"><span>Floor care</span><i></i></button>
+      <button data-i="1" aria-label="Carpet cleaning"><span>Carpet cleaning</span><i></i></button>
+      <button data-i="2" aria-label="Window cleaning"><span>Window cleaning</span><i></i></button>
+    </div>
+  </div></div>
+</section>
+
+<section class="stats" aria-label="Quick facts"><div class="wrap">
+  <div class="stat rv"><b data-count="1994" data-plain="1">1994</b><span>Founded by Scott and Cara Smith</span></div>
+  <div class="stat rv d1"><b><em>#</em><span data-count="3">3</span></b><span>In North America in sales within the ServiceMaster Clean family</span></div>
+  <div class="stat rv d2"><b><span data-count="100000">100,000</span></b><span>Square feet: the largest facilities we clean nightly</span></div>
+  <div class="stat rv d3"><b><span data-count="100">100</span><em>%</em></b><span>Satisfaction is our goal, with fair prices</span></div>
+</div></section>
+
+<section class="sec intro"><div class="wrap">
+  <div class="collage rv">
+    <div class="c1 mask"><img src="images/lobby-floor-care.webp" alt="Technician mopping a bright office lobby in winter" width="1536" height="1024" loading="lazy"></div>
+    <a class="c2" href="https://www.youtube.com/watch?v=AgtlSZ65icw" target="_blank" rel="noopener"><img src="images/franchisee-story.webp" alt="" width="480" height="268" loading="lazy"><span class="pl"><svg class="i"><use href="#i-play"/></svg></span><span class="cap">Franchisee Story: We Deliver</span></a>
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#circ">ServiceMaster Of Edmonton • since 1994 • </textPath></text></svg>
+      <b>30+</b>
+    </div>
+  </div>
+  <div class="tx">
+    <span class="tag rv">Welcome to ServiceMaster Clean</span>
+    <h2 class="h2 rv d1">A commercial cleaning company you can trust</h2>
+    <p class="rv d2">For nearly 30 years, <strong>ServiceMaster of Edmonton</strong> has been providing <a href="https://smcleanedmonton.ca/services/carpet-cleaning">commercial carpet cleaning</a>, <a href="https://smcleanedmonton.ca/services/floor-care">commercial floor care</a> and <a href="https://smcleanedmonton.ca/services/office-furniture-cleaning">office furniture cleaning</a> to commercial facilities in the Edmonton area. We are a small family business supported by ServiceMaster Clean, delivering top-notch local service with the support and innovation of a major brand.</p>
+    <p class="rv d2">Our skilled team knows the latest techniques, equipment and products, with effective strategies for even the toughest stains, dirt and grime.</p>
+    <ul class="checks rv d3">
+      <li><span><svg class="i"><use href="#i-check"/></svg></span>Office buildings</li>
+      <li><span><svg class="i"><use href="#i-check"/></svg></span>Warehouses and factories</li>
+      <li><span><svg class="i"><use href="#i-check"/></svg></span>Retail stores</li>
+      <li><span><svg class="i"><use href="#i-check"/></svg></span>Restaurants</li>
+    </ul>
+    <a class="btn btn-dark rv d3" href="https://smcleanedmonton.ca/about">About us<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+  </div>
+</div></section>
+
+<section class="sec svc"><div class="wrap">
+  <div class="head">
+    <div><span class="tag rv">What we do</span><h2 class="h2 rv d1">Commercial cleaning services</h2></div>
+    <p class="rv d2">Commercial carpet, commercial floor cleaning and upholstery cleaning are our primary services, backed by science-led disinfection.</p>
+  </div>
+  <div class="bento">
+    <a class="card big rv" href="https://smcleanedmonton.ca/services/carpet-cleaning"><img src="images/carpet-extraction-wand.webp" alt="" width="1166" height="651" loading="lazy"><span class="no"><svg class="i"><use href="#i-arrow"/></svg></span><h3>Commercial carpet cleaning</h3><p>Office carpet cleaning and maintenance programs with the highest standards of care, significantly increasing the lifespan of your carpet investment.</p></a>
+    <a class="card wide rv d1" href="https://smcleanedmonton.ca/services/office-furniture-cleaning"><img src="images/upholstery-cubicle.webp" alt="" width="1166" height="651" loading="lazy"><span class="no"><svg class="i"><use href="#i-arrow"/></svg></span><h3>Upholstery cleaning</h3><p>We remove dust, grime, allergens and bacteria from office chairs, sofas, fabric workstation panels and all types of upholstery.</p></a>
+    <a class="card rv d2" href="https://smcleanedmonton.ca/services/disinfection-services"><img src="images/disinfection-spray.webp" alt="" width="1166" height="651" loading="lazy"><span class="no"><svg class="i"><use href="#i-arrow"/></svg></span><h3>Disinfection services</h3><p>Our 3-step Protect-3 Advance system keeps your workplace continuously safe and healthy.</p></a>
+    <div class="more rv d3">
+      <h3>That’s not all. We also offer</h3>
+      <div class="chips"><a href="https://smcleanedmonton.ca/services/other">Post construction</a><a href="https://smcleanedmonton.ca/services/other">Office walls</a><a href="https://smcleanedmonton.ca/services/other">Windows</a><a href="https://smcleanedmonton.ca/services/other">Workstation sanitizing</a><a href="https://smcleanedmonton.ca/services/other">Computer &amp; data rooms</a><a href="https://smcleanedmonton.ca/services/other">Industrial kitchens</a><a href="https://smcleanedmonton.ca/services/other">Air vents</a></div>
+    </div>
+  </div>
+  <div class="svc-links rv"><span>Explore</span><a class="pill" href="https://smcleanedmonton.ca/services/floor-care">Floor care</a><a class="pill" href="https://smcleanedmonton.ca/services/post-construction">Post construction cleanup</a><a class="pill" href="https://smcleanedmonton.ca/services">All services</a></div>
+</div></section>
+
+<div class="ticker" aria-label="Facilities we clean"><div class="row">
+  <span>offices</span><span>oilfields</span><span>healthcare facilities</span><span>tech companies</span><span>elderly care homes</span><span>schools</span><span>recreational centres</span><span>cinemas</span><span>stores</span><span>hotels</span><span>restaurants</span>
+  <span aria-hidden="true">offices</span><span aria-hidden="true">oilfields</span><span aria-hidden="true">healthcare facilities</span><span aria-hidden="true">tech companies</span><span aria-hidden="true">elderly care homes</span><span aria-hidden="true">schools</span><span aria-hidden="true">recreational centres</span><span aria-hidden="true">cinemas</span><span aria-hidden="true">stores</span><span aria-hidden="true">hotels</span><span aria-hidden="true">restaurants</span>
+</div></div>
+
+<section class="sec pil"><div class="glow a"></div><div class="wrap">
+  <div class="side">
+    <span class="tag" style="color:var(--aqua)">Our difference</span>
+    <h2 class="h2">How can we help you…</h2>
+    <p>Nothing to lose and only 100% satisfaction to gain. Try our services today.</p>
+    <div class="prog" id="prog">
+      <a href="#pl1" class="on"><i></i>Through innovation</a>
+      <a href="#pl2"><i></i>Through diversity</a>
+      <a href="#pl3"><i></i>Through expert training</a>
+      <a href="#pl4"><i></i>Through quality assurance</a>
+    </div>
+    <div style="margin-top:40px"><a class="btn btn-sun" href="https://smcleanedmonton.ca/solutions">Our difference<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>
+  </div>
+  <div>
+    <article class="pl-item on" id="pl1"><div class="im"><img src="images/innovation.webp" alt="Yellow chairs on freshly cleaned commercial carpet" width="600" height="400" loading="lazy"></div><div class="bd"><h3><small>Through innovation</small>On the cutting edge of carpet and hard floor care</h3><p>Using innovative cleaning products and methods, as well as low-moisture equipment for commercial carpet cleaning, we help to reduce our customers’ environmental footprint.</p></div></article>
+    <article class="pl-item" id="pl2"><div class="im"><img src="images/window-cleaning-building.webp" alt="Window cleaner washing the glass of an office building" width="990" height="739" loading="lazy"></div><div class="bd"><h3><small>Through diversity</small>Hard pressed to find a facility type we haven’t cleaned</h3><p>Offices, oilfields, healthcare facilities, tech companies, elderly care homes, schools, recreational centres, cinemas, stores, hotels and restaurants. Our diverse workforce cleans facilities from 1,000 square feet to 100,000 on a nightly basis.</p><span class="hl">That’s a lot of flooring!</span></div></article>
+    <article class="pl-item" id="pl3"><div class="im"><img src="images/team-training.webp" alt="Cleaning team training on a floor scrubber" width="990" height="739" loading="lazy"></div><div class="bd"><h3><small>Through expert training</small>Really good at our craft, and getting better</h3><p>Our team undergoes rigorous training in advanced techniques provided by ServiceMaster, a renowned industry leader. Our commercial carpet cleaners have at least two years of experience, and regular training keeps everyone current on new and updated processes.</p></div></article>
+    <article class="pl-item" id="pl4"><div class="im"><img src="images/quality-inspection.webp" alt="Supervisor inspecting a freshly cleaned boardroom" width="990" height="739" loading="lazy"></div><div class="bd"><h3><small>Through quality assurance</small>Regular updates and trusted advice</h3><p>Commercial customers can expect regular service updates, and carpet maintenance customers receive free carpet stain cleaning. Our prices are fair and your 100% satisfaction is our goal.</p></div></article>
+  </div>
+</div></section>
+
+<section class="sec sci"><div class="wrap">
+  <div class="vis rv">
+    <div class="ph mask"><img src="images/disinfection-spray.webp" alt="Technician applying disinfectant with an electrostatic sprayer" width="1166" height="651" loading="lazy" style="object-position:30% 50%"></div>
+    <div class="p3"><img src="images/protect3-advance.webp" alt="Protect 3 Advance" width="586" height="176" loading="lazy"></div>
+    <div class="hc"><span><svg class="i"><use href="#i-shield"/></svg></span>Health Canada approved products and proven protocols</div>
+  </div>
+  <div>
+    <span class="tag rv">Protect-3 Advance</span>
+    <h2 class="h2 rv d1">Bring more science to the cleaning industry</h2>
+    <p class="lead rv d2">Cleaning and disinfection services built for today’s facilities, where health, compliance and operational consistency matter every day.</p>
+    <div class="acc rv d3">
+      <details open><summary>Science-led cleaning and disinfection<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Our process starts with thorough cleaning to remove visible soil so disinfectants can perform as intended. From routine service to electrostatic application, we help facility and property managers maintain spaces that are clean, safer and ready for inspection.</p></details>
+      <details><summary>Preventative cleaning for complex facilities<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Offices, multi-tenant properties, healthcare environments, education, industrial sites and public facing spaces. Our teams apply consistent methods, document service delivery and align with customer protocols.</p></details>
+      <details><summary>Scale, structure and accountability<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>For property managers and national partners, we perform across single sites, regional portfolios and multi-location operations, with the quality assurance and communication needed to simplify oversight.</p></details>
+    </div>
+    <div class="go rv"><a class="btn btn-dark" href="https://smcleanedmonton.ca/services/disinfection-services">More information<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>
+  </div>
+</div></section>
+
+<section class="sec about"><div class="wrap">
+  <div>
+    <p class="yr rv" aria-hidden="true">1994</p>
+    <span class="tag rv">About ServiceMaster Clean</span>
+    <h2 class="h2 rv d1">30+ years of expert commercial cleaning services</h2>
+    <p class="rv d2">Founded in 1994 by Scott and Cara Smith, ServiceMaster Clean of Edmonton serves the Greater Edmonton area with commercial carpet cleaning, hard floor cleaning and restoration, upholstery cleaning and office specialty cleaning including windows, computer room cleaning and workstation sanitizing.</p>
+    <div class="rank rv d2"><b>#3</b><span>In North America in sales within the ServiceMaster Clean family</span></div>
+    <a class="btn btn-dark rv d3" href="https://smcleanedmonton.ca/contact">More information<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a>
+  </div>
+  <div class="duo rv">
+    <div class="pen" aria-hidden="true"></div>
+    <div class="a mask"><img src="images/edmonton-team.webp" alt="The ServiceMaster Clean of Edmonton team" width="640" height="449" loading="lazy"></div>
+    <div class="b"><img src="images/servicemaster-truck.webp" alt="ServiceMaster Clean yellow service van" width="483" height="350" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="sec plans" aria-label="Commercial cleaning features"><div class="wrap">
+  <div class="plan a rv"><p class="k">Commercial cleaning features</p><h3>From $120 per month</h3><p>Specialty commercial cleaning designed to fit your budget. Regular carpet cleaning, floor care, office furniture cleaning, or another specialty cleaning or disinfection service, built into a customized plan around your needs.</p><a class="btn btn-dark" href="https://smcleanedmonton.ca/pricing">More info<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>
+  <div class="plan b rv d1"><p class="k">Commercial cleaning features</p><h3>Guaranteed service</h3><p>Reliable service, consistent quality and strong value for your business. We stand behind our work with a service guarantee, responsive support and value-added services.</p><a class="btn btn-sun" href="https://smcleanedmonton.ca/contact">More info<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a></div>
+</div></section>
+
+<section class="sec faq"><div class="wrap">
+  <div class="side">
+    <span class="tag rv">FAQs</span>
+    <h2 class="h2 rv d1">Questions, answered</h2>
+    <p class="rv d2">Carpet care, timing and contracts. For anything else, our team is a call away.</p>
+    <a class="call rv d3" href="tel:587-410-4240"><span><svg class="i"><use href="#i-phone"/></svg></span><span style="background:none;width:auto;height:auto;display:block"><small>Call ServiceMaster Of Edmonton</small><b>587-410-4240</b></span></a>
+    <p class="rv"><a class="pill" href="https://smcleanedmonton.ca/faq">More FAQs</a></p>
+  </div>
+  <div class="faq-list">
+    <details class="rv" open><summary>Can I use off the shelf carpet cleaners for spot removal?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>We recommend using only ServiceMaster Clean products, which are designed for specific types of spots. For more information, contact us at 587-410-4240.</p></details>
+    <details class="rv d1"><summary>How long will it take to have my carpets cleaned at my business?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>It depends on the size of the area and the process used: low moisture, portable extraction or truck-mount extraction. A trained ServiceMaster Of Edmonton carpet technician will help you choose a program that best meets your needs and schedule.</p></details>
+    <details class="rv d2"><summary>Do I have to sign a long-term contract?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>A contract is not a requirement. We develop a detailed proposal and task schedule that meets your needs and budget. You can adjust your cleaning requirements at any time, and you may cancel with 30 days written notice.</p></details>
+  </div>
+</div></section>
+
+<section class="sec news"><div class="wrap">
+  <div class="head"><div><span class="tag rv">Articles &amp; news</span><h2 class="h2 rv d1">Latest ServiceMaster Clean news</h2></div><a class="pill rv" href="https://smcleanedmonton.ca/news">All articles</a></div>
+  <div class="news-grid">
+    <a class="post rv" href="https://smcleanedmonton.ca/post/2026-11-25-Workplace-Health-The-Role-of-Cleaning-in-Reducing-Sick-Days"><span class="im"><img src="images/boardroom-cleaning.webp" alt="" width="1200" height="630" loading="lazy"><time datetime="2026-11-25">Nov 25, 2026</time></span><span class="bd"><h3>Workplace health: the role of cleaning in reducing sick days</h3><p>As winter coincides with the rise of flu and respiratory viruses, reducing the hazards that cause contagious illness is crucial to health, safety and productivity.</p><span class="rd">Read article<svg class="i"><use href="#i-arrow"/></svg></span></span></a>
+    <a class="post rv d1" href="https://smcleanedmonton.ca/post/2026-10-21-Get-Ready-for-Winter-Seasonal-Cleaning-Tips-for-Your-Workplace"><span class="im"><img src="images/lobby-floor-care.webp" alt="" width="1536" height="1024" loading="lazy"><time datetime="2026-10-21">Oct 21, 2026</time></span><span class="bd"><h3>Get ready for winter: seasonal cleaning tips for your workplace</h3><p>In Canada, one weather system can send snow, slush, salt and dirt through the front door, taking a toll on carpets and hard flooring.</p><span class="rd">Read article<svg class="i"><use href="#i-arrow"/></svg></span></span></a>
+    <a class="post rv d2" href="https://smcleanedmonton.ca/post/2026-09-22-How-Often-Should-You-Clean-the-Carpets-at-Your-Business"><span class="im"><img src="images/low-moisture-carpet.webp" alt="" width="1000" height="667" loading="lazy"><time datetime="2026-09-22">Sep 22, 2026</time></span><span class="bd"><h3>How often should you clean the carpets at your business?</h3><p>Well-cared-for carpets create a welcoming atmosphere, improve indoor air quality and extend the lifespan of your carpeting.</p><span class="rd">Read article<svg class="i"><use href="#i-arrow"/></svg></span></span></a>
+  </div>
+</div></section>
+
+<section class="cta">
+  <img src="images/carpet-machine-office.webp" alt="" width="990" height="739" loading="lazy">
+  <div class="pen p1" aria-hidden="true"></div><div class="pen p3" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="rv">The clean you expect. The service you deserve.</h2>
+    <div class="acts rv d1"><a class="btn btn-sun" href="https://smcleanedmonton.ca/contact">Get a quote<span class="ar"><svg class="i"><use href="#i-arrow"/></svg></span></a><a class="btn btn-glass" href="tel:587-410-4240"><svg class="i"><use href="#i-phone"/></svg>587-410-4240</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr"><div class="wrap">
+  <div class="grid">
+    <div>
+      <a class="logo" href="https://smcleanedmonton.ca/"><img src="images/logo-servicemaster-clean.webp" alt="ServiceMaster Clean" width="700" height="278" loading="lazy"></a>
+      <address>ServiceMaster Of Edmonton<br>32 Sioux Road<br>Sherwood Park, AB, T8A 4X1<br>Tel: <a href="tel:587-410-4240">587-410-4240</a></address>
+      <div class="soc"><a href="https://www.facebook.com/ServiceMasterEDM" aria-label="Facebook"><svg class="i"><use href="#i-fb"/></svg></a><a href="https://www.instagram.com/smcleanedmonton/" aria-label="Instagram"><svg class="i"><use href="#i-ig"/></svg></a><a href="https://www.linkedin.com/company/smcleanedmonton/" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a><a href="https://www.youtube.com/@smcleanedmonton" aria-label="YouTube"><svg class="i"><use href="#i-yt"/></svg></a></div>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="https://smcleanedmonton.ca/services/carpet-cleaning">commercial carpet cleaning</a></li><li><a href="https://smcleanedmonton.ca/services/office-furniture-cleaning">upholstery cleaning</a></li><li><a href="https://smcleanedmonton.ca/services/disinfection-services">disinfection services</a></li><li><a href="https://smcleanedmonton.ca/services/floor-care">floor care</a></li><li><a href="https://smcleanedmonton.ca/services/post-construction">post construction cleanup</a></li><li><a href="https://smcleanedmonton.ca/services/other">other services</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="https://smcleanedmonton.ca/pricing">pricing</a></li><li><a href="https://smcleanedmonton.ca/solutions">our difference</a></li><li><a href="https://smcleanedmonton.ca/about">about</a></li><li><a href="https://smcleanedmonton.ca/faq">FAQ</a></li><li><a href="https://smcleanedmonton.ca/news">news</a></li><li><a href="https://smcleanedmonton.ca/contact">contact us</a></li></ul></div>
+    <div><h4>More</h4><ul><li><a href="https://smcleanedmonton.ca/sitemap">sitemap</a></li><li><a href="https://smcleanedmonton.ca/privacy">privacy</a></li><li><a href="https://smcleanedmonton.ca/terms">terms</a></li><li><a href="https://smcleanedmonton.ca/accessibility">accessibility</a></li><li><a href="http://www.servicemaster.ca">ServiceMaster of Canada</a></li><li><a href="http://servicemasterrestore.ca">ServiceMaster Restore</a></li></ul></div>
+  </div>
+  <p class="big" aria-hidden="true">ServiceMaster Clean</p>
+</div>
+<div class="bot"><div class="wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap">
+  <p>An independent business licensed to serve you by ServiceMaster of Canada. Copyright © 2026 ServiceMaster Canada. All rights reserved.</p>
+  <p class="credit">Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a>.</p>
+</div></div>
+</footer>
+
+<script>
+(function(){
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr=document.getElementById('hdr');
+  function onS(){hdr.classList.toggle('solid',window.scrollY>40)}onS();window.addEventListener('scroll',onS,{passive:true});
+  var b=document.getElementById('burger'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.querySelector('use').setAttribute('href',o?'#i-x':'#i-menu');document.body.style.overflow=o?'hidden':''});
+  document.querySelectorAll('.dd>button').forEach(function(x){x.addEventListener('click',function(){var o=x.parentNode.classList.toggle('open');x.setAttribute('aria-expanded',o)})});
+  // hero slides
+  var sl=document.querySelectorAll('.slide'),dt=document.querySelectorAll('.dots button'),cur=0,tm;
+  function go(i){sl[cur].classList.remove('on');dt[cur].classList.remove('on');cur=i;sl[cur].classList.add('on');void dt[cur].offsetWidth;dt[cur].classList.add('on');clearTimeout(tm);if(!rm)tm=setTimeout(function(){go((cur+1)%sl.length)},6000)}
+  dt.forEach(function(d,i){d.addEventListener('click',function(){go(i)})});
+  if(!rm)tm=setTimeout(function(){go(1)},6000);
+  // reveal
+  var els=document.querySelectorAll('.rv,.mask');
+  if('IntersectionObserver' in window&&!rm){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll&&e.target.querySelectorAll('.mask').forEach(function(m){m.classList.add('in')})}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+    // counters
+    var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);var el=e.target,to=+el.dataset.count,plain=el.dataset.plain,from=plain?1900:0,t0=performance.now(),d=1600;
+      (function f(t){var p=Math.min(1,(t-t0)/d),v=Math.round(from+(to-from)*(1-Math.pow(1-p,3)));el.textContent=plain?v:v.toLocaleString('en-CA');if(p<1)requestAnimationFrame(f)})(t0)})},{threshold:.6});
+    document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
+    // pillars progress
+    var items=document.querySelectorAll('.pl-item'),links=document.querySelectorAll('#prog a');
+    var pio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){items.forEach(function(x){x.classList.toggle('on',x===e.target)});links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -45% 0px'});
+    items.forEach(function(x){pio.observe(x)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
