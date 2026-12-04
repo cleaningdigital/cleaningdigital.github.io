@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Excellent Furnace Cleaning | Furnace & Duct Cleaning in Edmonton for Over 35 Years</title>
+<meta name="description" content="Furnace and air duct cleaning, central vacuum cleaning and home air purification across Edmonton. $129 for 10 vents and one furnace unit. Call (780) 994-0886.">
+<meta name="theme-color" content="#0A1F30">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,700..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A1F30; --navy-2:#0F2B42; --navy-3:#17405F;
+  --blue:#00A3E0; --red:#E3342F; --red-2:#C42A25;
+  --snow:#F1F6F9; --white:#FFFFFF; --ink:#0A1F30; --muted:#4F6476; --line:#D8E3EA;
+  --bg:var(--snow); --surface:#fff; --text:var(--ink);
+  --display:"Big Shoulders Display","Big Shoulders",Impact,"Arial Narrow",sans-serif;
+  --body:"Figtree","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#06131D; --surface:#0E2333; --text:#E9F2F8; --muted:#9DB2C1; --line:#1E3A4F; } }
+:root[data-theme="dark"]{ --bg:#06131D; --surface:#0E2333; --text:#E9F2F8; --muted:#9DB2C1; --line:#1E3A4F; }
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth; scroll-padding-top:110px}
+html,body{overflow-x:clip}
+body{margin:0; background:var(--bg); color:var(--text); font:17px/1.6 var(--body); -webkit-font-smoothing:antialiased; overflow-x:hidden}
+img{max-width:100%; height:auto; display:block}
+a{color:inherit}
+p{margin:0}
+:focus-visible{outline:3px solid var(--blue); outline-offset:3px}
+.wrap{width:min(1280px, 100% - 48px); margin-inline:auto}
+.disp{font-family:var(--display); font-weight:900; text-transform:uppercase; line-height:.86; letter-spacing:-.005em; margin:0}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; font:700 16px/1 var(--body); text-decoration:none; padding:18px 28px; border-radius:100px; border:2px solid transparent; cursor:pointer; transition:background .25s, color .25s, border-color .25s}
+.btn svg{width:18px; height:18px; flex:none; transition:transform .25s}
+.btn:hover svg{transform:translateX(3px)}
+.btn-red{background:var(--red); color:#fff}
+.btn-red:hover{background:#fff; color:var(--red)}
+.btn-ghost{border-color:rgba(255,255,255,.35); color:#fff}
+.btn-ghost:hover{background:#fff; color:var(--navy); border-color:#fff}
+.grain::after{content:""; position:absolute; inset:0; pointer-events:none; opacity:.07; mix-blend-mode:overlay; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- floating header ---------- */
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:90; background:var(--navy)}
+.head{position:fixed; z-index:80; top:calc(env(safe-area-inset-top,0px) + 14px); left:50%; transform:translateX(-50%); width:min(1280px, 100% - 28px); background:#fff; border-radius:100px; padding:8px 8px 8px 24px; display:flex; align-items:center; gap:18px; color:var(--navy); box-shadow:0 20px 40px -24px rgba(0,0,0,.55)}
+.logo img{height:44px; width:auto}
+.nav{display:flex; gap:2px; margin-left:auto; align-items:center}
+.nav > a,.drop > button{font:600 15px var(--body); color:var(--navy); text-decoration:none; padding:10px 14px; border-radius:100px; background:none; border:0; cursor:pointer}
+.nav > a:hover,.drop > button:hover{background:var(--snow)}
+.nav > a[aria-current]{color:var(--red)}
+.drop{position:relative}
+.drop > button::after{content:""; display:inline-block; width:6px; height:6px; border-right:2px solid; border-bottom:2px solid; transform:rotate(45deg) translate(-2px,-2px); margin-left:9px}
+.drop-menu{position:absolute; top:calc(100% + 14px); left:-10px; min-width:290px; background:#fff; border-radius:20px; padding:10px; display:none; box-shadow:0 30px 60px -24px rgba(10,31,48,.45)}
+.drop:hover .drop-menu,.drop:focus-within .drop-menu,.drop.open .drop-menu{display:block}
+.drop-menu a{display:block; padding:12px 14px; border-radius:12px; text-decoration:none; font-size:15px; color:var(--navy)}
+.drop-menu a:hover{background:var(--snow); color:var(--red)}
+.head-phone{font:800 17px var(--body); text-decoration:none; white-space:nowrap; padding:0 6px}
+.head-phone:hover{color:var(--red)}
+.head .btn{padding:14px 22px}
+.menu-btn{display:none; margin-left:auto; background:var(--navy); color:#fff; border:0; border-radius:100px; padding:12px 20px; font:700 15px var(--body)}
+
+/* ---------- hero ---------- */
+.hero{position:relative; background:var(--navy); color:#fff; overflow:hidden; padding:150px 0 130px}
+.hero::before{content:""; position:absolute; width:900px; height:900px; right:-250px; top:-200px; background:radial-gradient(circle, rgba(0,163,224,.22), transparent 62%)}
+#snow{position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:3}
+.hero .wrap{position:relative; z-index:2; display:grid; grid-template-columns:1.3fr .7fr; gap:40px; align-items:end}
+.where{display:inline-flex; align-items:center; gap:10px; font-weight:600; font-size:15px; color:#9ED8F0}
+.where::before{content:""; width:9px; height:9px; border-radius:50%; background:var(--red); box-shadow:0 0 0 0 rgba(227,52,47,.6); animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(227,52,47,0)}100%{box-shadow:0 0 0 0 rgba(227,52,47,0)}}
+.hero h1{font-size:clamp(70px, 11.2vw, 176px); margin-top:22px}
+.hero h1 .o{color:transparent; -webkit-text-stroke:2px #fff}
+.hero h1 .r{color:var(--red)}
+.hero-sub{font:800 clamp(24px, 2.6vw, 38px)/1 var(--display); text-transform:uppercase; color:#BFE6F6; margin-top:20px; letter-spacing:.01em}
+.hero-lead{font-size:18.5px; color:#B9CDDB; max-width:33em; margin-top:22px}
+.hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:34px; align-items:center}
+.stars-line{display:flex; align-items:center; gap:10px; margin-left:10px; font-size:14.5px; color:#B9CDDB}
+.stars-line b{color:#FFB400; letter-spacing:2px; font-size:17px}
+.window{position:relative; justify-self:end; width:100%; max-width:440px}
+.window-frame{border-radius:999px 999px 28px 28px; overflow:hidden; aspect-ratio:745/1040; border:10px solid #fff; box-shadow:0 50px 80px -40px rgba(0,0,0,.8); background:#fff}
+.window-frame img{width:100%; height:100%; object-fit:cover; object-position:40% 70%}
+.badge{position:absolute; left:-62px; bottom:70px; width:150px; height:150px; border-radius:50%; background:var(--red); display:grid; place-items:center; box-shadow:0 20px 40px -16px rgba(0,0,0,.6)}
+.badge svg{position:absolute; inset:0; width:100%; height:100%; animation:spin 22s linear infinite}
+.badge b{font:900 46px/1 var(--display); color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- ticker ---------- */
+.ticker{position:relative; z-index:4; background:var(--red); color:#fff; transform:rotate(-2deg); margin:-46px -20px 0; padding:20px 0; overflow:hidden; box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.ticker-track{display:flex; width:max-content; animation:slide 32s linear infinite}
+.ticker span{font:900 clamp(34px,4.4vw,60px)/1 var(--display); text-transform:uppercase; white-space:nowrap; padding-right:40px; display:flex; align-items:center; gap:40px}
+.ticker span::after{content:""; width:22px; height:22px; background:#fff; clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- EPA reveal ---------- */
+.epa{padding:150px 0 120px}
+.reveal{font:900 clamp(40px, 6.6vw, 104px)/.92 var(--display); text-transform:uppercase; max-width:21ch; margin:0}
+.reveal .w{opacity:.14; transition:opacity .35s}
+.reveal .w.on{opacity:1}
+.reveal .w.hl.on{color:var(--red)}
+.epa-src{display:block; margin-top:22px; font-weight:700; color:var(--muted)}
+.epa-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:70px; align-items:center; margin-top:90px}
+.epa-grid p{color:var(--muted); font-size:18px}
+.chips{display:flex; flex-wrap:wrap; gap:8px; list-style:none; padding:0; margin:26px 0 0}
+.chips li{border:1.5px solid var(--line); border-radius:100px; padding:8px 16px; font-weight:600; font-size:14.5px}
+.diagram{background:var(--navy); border-radius:32px; padding:36px; position:relative; overflow:hidden}
+.house{width:100%; height:auto}
+.house .flow{stroke-dasharray:2 14; stroke-linecap:round; animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.legend{display:flex; gap:22px; flex-wrap:wrap; font-size:14px; color:#B9CDDB; margin-top:14px}
+.legend span::before{content:""; display:inline-block; width:22px; height:6px; border-radius:3px; margin-right:8px; vertical-align:middle; background:var(--c)}
+
+/* ---------- stacking services ---------- */
+.svc{padding:40px 0 140px}
+.svc-head{display:flex; justify-content:space-between; align-items:end; gap:40px; flex-wrap:wrap; margin-bottom:56px}
+.svc-head h2{font-size:clamp(56px, 8vw, 124px)}
+.svc-head p{max-width:30em; color:var(--muted)}
+.stack{display:grid; gap:40px}
+.card{position:sticky; top:calc(110px + var(--i) * 22px); display:grid; grid-template-columns:1fr 1fr; min-height:min(640px, 78vh); border-radius:36px; overflow:hidden; box-shadow:0 -20px 50px -30px rgba(10,31,48,.45)}
+.card .txt{padding:56px; display:flex; flex-direction:column; justify-content:center}
+.card h3{font-size:clamp(48px, 5.6vw, 88px)}
+.card .txt p{margin-top:22px; font-size:17.5px; max-width:32em}
+.card .pic{position:relative; overflow:hidden}
+.card .pic > img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.c1{background:#fff; color:var(--ink)} .c1 .txt p{color:var(--muted)}
+.c2{background:var(--navy); color:#fff} .c2 .txt p{color:#B9CDDB}
+.c3{background:var(--red-2); color:#fff} .c3 .txt p{color:#FFE3E1}
+.c2 .pic{order:-1}
+.offer{display:flex; align-items:center; gap:18px; margin-top:30px}
+.offer b{font:900 72px/.8 var(--display); color:var(--red)}
+.offer span{font-size:15.5px; line-height:1.45; color:var(--muted)}
+.ba{position:absolute; left:24px; bottom:24px; width:52%; background:#fff; padding:8px; border-radius:18px; box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+.ba img{border-radius:12px; width:100%}
+.ba small{display:block; padding:8px 6px 2px; font-size:13px; color:var(--muted)}
+.steps{list-style:none; padding:0; margin:26px 0 0; counter-reset:s; display:grid; gap:16px}
+.steps li{counter-increment:s; display:grid; grid-template-columns:52px 1fr; gap:14px; align-items:center; color:#fff; font-weight:500}
+.steps li::before{content:counter(s); width:52px; height:52px; border-radius:50%; background:rgba(255,255,255,.14); display:grid; place-items:center; font:900 24px var(--display)}
+.more{display:inline-flex; align-items:center; gap:10px; margin-top:30px; font-weight:700; text-decoration:none; align-self:flex-start; border-bottom:2px solid currentColor; padding-bottom:4px}
+.more:hover{opacity:.75}
+.c1 .more{color:var(--red)}
+
+/* ---------- giant price ---------- */
+.price{position:relative; background:var(--navy); color:#fff; padding:130px 0; overflow:hidden}
+.price::before{content:""; position:absolute; inset:0; background:repeating-linear-gradient(180deg, rgba(255,255,255,.035) 0 10px, transparent 10px 26px)}
+.price .wrap{position:relative; z-index:2; display:grid; grid-template-columns:.85fr 1.15fr; gap:40px; align-items:center}
+.price h2{font-size:clamp(48px, 5.4vw, 84px)}
+.price .note{color:#B9CDDB; margin-top:22px; max-width:28em; font-size:18px}
+.big{font:900 clamp(150px, 24vw, 360px)/.78 var(--display); display:flex; align-items:flex-start; justify-content:flex-end; letter-spacing:-.02em}
+.big sup{font-size:.32em; color:var(--red); margin:.08em .04em 0 0}
+.calc{margin-top:40px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:24px; padding:26px 28px}
+.calc-row{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; font-weight:600}
+.calc-row output{font:900 34px/1 var(--display)}
+.range{-webkit-appearance:none; appearance:none; width:100%; height:22px; margin:20px 0 8px; border-radius:8px; background:repeating-linear-gradient(90deg, #5F7B90 0 3px, #24465F 3px 11px); cursor:pointer}
+.range::-webkit-slider-thumb{-webkit-appearance:none; width:38px; height:38px; border-radius:50%; background:var(--red); border:5px solid #fff; box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.range::-moz-range-thumb{width:28px; height:28px; border-radius:50%; background:var(--red); border:5px solid #fff}
+.calc small{color:#9DB7C8; font-size:14px}
+.calc .btn{margin-top:20px}
+
+/* ---------- reviews marquee ---------- */
+.reviews{padding:140px 0 120px; overflow:hidden}
+.rv-head{display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:24px; margin-bottom:56px}
+.rv-head h2{font-size:clamp(56px, 8vw, 124px)}
+.g{display:flex; align-items:center; gap:12px; font-weight:600; color:var(--muted)}
+.g b{color:#FFB400; font-size:22px; letter-spacing:3px}
+.lane{display:flex; width:max-content; gap:20px; animation:slide 60s linear infinite; padding:10px 0}
+.lane.rev{animation-direction:reverse; animation-duration:70s; margin-top:10px}
+.lanes:hover .lane{animation-play-state:paused}
+.q{width:380px; flex:none; background:var(--surface); border:1px solid var(--line); border-radius:26px; padding:28px 28px 24px; display:flex; flex-direction:column; justify-content:space-between; gap:20px}
+.q blockquote{margin:0; font-size:18px; font-weight:500; line-height:1.5}
+.q footer{display:flex; align-items:center; gap:12px}
+.q i{width:42px; height:42px; border-radius:50%; background:var(--navy); color:#fff; display:grid; place-items:center; font:900 20px var(--display); font-style:normal}
+.q:nth-child(3n+2) i{background:var(--red)} .q:nth-child(3n+3) i{background:#0089BD}
+.q cite{font-style:normal; font-weight:700; display:block; line-height:1.2}
+.q small{color:#F5A400; letter-spacing:2px}
+
+/* ---------- awards ---------- */
+.awards{background:#050F17; color:#fff; padding:130px 0; position:relative; overflow:hidden}
+.aw-head{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:end}
+.aw-head h2{font-size:clamp(52px, 6.6vw, 104px)}
+.aw-head p{color:#A9BFCD; font-size:17.5px}
+.aw-row{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:70px}
+.aw{margin:0; position:relative}
+.aw img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:28px; background:#000; transition:transform .5s}
+.aw:hover img{transform:translateY(-8px) rotate(-1.5deg)}
+.aw.light img{background:#fff; object-fit:contain; padding:14px}
+.aw .yr{position:absolute; top:-30px; right:16px; font:900 72px/1 var(--display); color:transparent; -webkit-text-stroke:2px #FFB400; z-index:2}
+.aw figcaption{margin-top:18px; color:#A9BFCD; font-size:15.5px}
+.aw figcaption b{display:block; color:#fff; font:900 26px/1.1 var(--display); text-transform:uppercase}
+
+/* ---------- contact ---------- */
+.contact{padding:120px 0 90px; position:relative}
+.contact .lead{font-weight:700; font-size:20px; color:var(--muted)}
+.phone{display:block; font:900 clamp(52px, 16vw, 250px)/.82 var(--display); text-decoration:none; letter-spacing:-.01em; margin-top:16px; white-space:nowrap; transition:color .25s}
+.phone:hover{color:var(--red)}
+.ct-grid{display:grid; grid-template-columns:1fr 1fr 1.2fr; gap:28px; margin-top:60px}
+.box{background:var(--surface); border:1px solid var(--line); border-radius:26px; padding:30px}
+.box h3{font:900 30px/1 var(--display); text-transform:uppercase; margin:0 0 14px}
+.box address{font-style:normal; color:var(--muted)}
+.box address a{color:var(--text); font-weight:700}
+.box table{width:100%; border-collapse:collapse; font-size:15.5px}
+.box td{padding:8px 0; border-bottom:1px solid var(--line)}
+.box td:last-child{text-align:right; font-weight:700}
+.box.go{background:var(--red); color:#fff; border-color:var(--red); display:flex; flex-direction:column; justify-content:space-between; gap:20px}
+.box.go p{color:#FFE3E1}
+.box.go .btns{display:flex; flex-wrap:wrap; gap:10px}
+.btn-white{background:#fff; color:var(--red-2)} .btn-white:hover{background:var(--navy); color:#fff}
+.fraud{display:grid; grid-template-columns:auto 1fr; gap:18px; margin-top:28px; border:2px dashed var(--red); border-radius:22px; padding:22px 26px; font-size:15px; color:var(--muted)}
+.fraud svg{width:30px; height:30px; fill:var(--red)}
+.fraud b{color:var(--text); display:block; font-size:16.5px; margin-bottom:4px}
+
+/* ---------- footer ---------- */
+.foot{background:var(--navy); color:#A9BFCD; padding:90px 0 30px; font-size:15px; position:relative; overflow:hidden}
+.foot-grid{display:grid; grid-template-columns:1.5fr 1fr 1.1fr 1fr; gap:44px; position:relative; z-index:2}
+.foot-logo{display:inline-block; background:#fff; padding:12px 18px; border-radius:16px}
+.foot-logo img{height:46px; width:auto}
+.foot h4{font:900 24px/1 var(--display); text-transform:uppercase; color:#fff; margin:4px 0 18px}
+.foot ul{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+.foot a{text-decoration:none}
+.foot a:hover{color:#fff; text-decoration:underline}
+.social{display:flex; gap:10px; margin-top:22px}
+.social a{width:44px; height:44px; border-radius:50%; background:var(--navy-3); display:grid; place-items:center; transition:background .2s}
+.social a:hover{background:var(--red)}
+.social svg{width:18px; height:18px; fill:#fff}
+.foot-word{font:900 clamp(80px, 19vw, 290px)/.8 var(--display); text-transform:uppercase; color:transparent; -webkit-text-stroke:1.5px #1D4563; margin:70px 0 0; white-space:nowrap; user-select:none}
+.foot-bottom{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding-top:26px; border-top:1px solid #1C3A52; font-size:14px; position:relative; z-index:2}
+.foot-bottom a{color:#fff; font-weight:700}
+
+.mbar{display:none}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .ticker-track,.lane,.badge svg,.house .flow,.where::before{animation:none}
+  .reveal .w{opacity:1}
+}
+@media (max-width:1100px){
+  .nav,.head-phone,.head .btn-red{display:none}
+  .menu-btn{display:block}
+  .head{border-radius:28px}
+  .nav.show{display:flex; position:absolute; top:calc(100% + 8px); left:0; right:0; flex-direction:column; align-items:stretch; background:#fff; border-radius:24px; padding:12px; box-shadow:0 30px 60px -24px rgba(0,0,0,.5)}
+  .nav.show .drop-menu{position:static; display:block; box-shadow:none; padding:0 0 0 14px}
+  .hero .wrap,.epa-grid,.price .wrap,.aw-head,.card{grid-template-columns:1fr}
+  .window{justify-self:center; max-width:400px; margin-top:30px}
+  .card{position:relative; top:auto}
+  .card .pic{min-height:360px; order:-1}
+  .big{justify-content:flex-start}
+  .ct-grid{grid-template-columns:1fr 1fr}
+  .box.go{grid-column:1 / -1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  body{font-size:16px; padding-bottom:78px}
+  .wrap{width:calc(100% - 36px)}
+  .head{padding-left:16px}
+  .logo img{height:36px}
+  .hero{padding:118px 0 110px}
+  .badge{left:-14px; width:118px; height:118px; bottom:40px}
+  .badge b{font-size:36px}
+  .stars-line{margin-left:0}
+  .epa{padding:110px 0 80px}
+  .card .txt{padding:32px 26px 36px}
+  .card .pic{min-height:260px}
+  .ba{width:60%; left:14px; bottom:14px}
+  .price,.awards,.reviews{padding:90px 0}
+  .q{width:300px}
+  .aw-row{grid-template-columns:1fr; gap:56px}
+  .ct-grid,.foot-grid{grid-template-columns:1fr}
+  .mbar{display:grid; grid-template-columns:1fr 1fr; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:85; background:#fff; padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px)); box-shadow:0 -10px 30px -12px rgba(0,0,0,.3)}
+  .mbar .btn{padding:15px}
+  .mbar .call{background:var(--navy); color:#fff}
+}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <a class="logo" href="https://excellentfurnace.ca/" aria-label="Excellent Furnace Cleaning home"><img src="images/logo.png" alt="Excellent Furnace Cleaning" width="501" height="146"></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="https://excellentfurnace.ca/" aria-current="page">Home</a>
+    <div class="drop">
+      <button type="button" aria-haspopup="true">Services</button>
+      <div class="drop-menu">
+        <a href="https://excellentfurnace.ca/furnace-duct-cleaning/">Furnace & Duct Cleaning</a>
+        <a href="https://excellentfurnace.ca/cantral-vaccum-cleaning/">Central Vacuum Cleaning</a>
+        <a href="https://excellentfurnace.ca/home-air-purefication-system/">Home Air Purification System</a>
+        <a href="https://excellentfurnace.ca/service/">All services</a>
+      </div>
+    </div>
+    <a href="https://excellentfurnace.ca/pricing/">Pricing</a>
+    <a href="https://excellentfurnace.ca/gallery/">Gallery</a>
+    <a href="https://excellentfurnace.ca/about-us/">About</a>
+    <a href="https://excellentfurnace.ca/contact-us/">Contact Us</a>
+  </nav>
+  <a class="head-phone" href="tel:7809940886">(780) 994-0886</a>
+  <a class="btn btn-red" href="https://excellentfurnace.ca/book-now/">Book now</a>
+</header>
+
+<main>
+<section class="hero grain">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="where">Serving all over the Edmonton area</span>
+      <h1 class="disp">Furnace <span class="r">&amp;</span><br><span class="o">duct</span> cleaning</h1>
+      <p class="hero-sub">Edmonton’s leader for over 35 years</p>
+      <p class="hero-lead">Improve your indoor air quality by removing the dirt, dust and microbial growth from your home with our furnace and air duct cleaning.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-red" href="https://excellentfurnace.ca/book-now/">Book now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="https://excellentfurnace.ca/request-a-quote/">Request a quote</a>
+        <span class="stars-line"><b aria-hidden="true">★★★★★</b>Five star reviews on Google</span>
+      </div>
+    </div>
+    <div class="window">
+      <div class="window-frame"><img src="images/hero-home.jpg" alt="A family relaxing with their dog in a bright living room on a snowy Edmonton day, with a clean floor vent in front" width="745" height="1200"></div>
+      <div class="badge" aria-label="Over 35 years in Edmonton">
+        <svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75 75 m-56 0 a56 56 0 1 1 112 0 a56 56 0 1 1 -112 0"/></defs><text fill="#fff" font-family="Figtree, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2"><textPath href="#circ">OVER 35 YEARS ✦ EDMONTON FURNACE CLEANING ✦ </textPath></text></svg>
+        <b>35+</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Furnace & Duct Cleaning</span><span>Central Vacuum Cleaning</span><span>Home Air Purification</span><span>$129 for 10 vents</span>
+    <span>Furnace & Duct Cleaning</span><span>Central Vacuum Cleaning</span><span>Home Air Purification</span><span>$129 for 10 vents</span>
+  </div>
+</div>
+
+<section class="epa" aria-label="Why clean your furnace and ducts">
+  <div class="wrap">
+    <p class="reveal" id="reveal">The air inside your home can be many times <span class="hl">dirtier</span> than the air outside. And your loved ones are breathing it too.</p>
+    <span class="epa-src">According to the EPA</span>
+    <div class="epa-grid">
+      <div>
+        <p>Your heating and cooling system recirculates air through ductwork in every room as it runs. Over time those ducts collect dust, dirt, pollen, dander and many other allergens. If you’ve noticed dust on the outside of your register vents, imagine what’s stuck on the duct walls. As air moves through your home, some of it is released back into the air you breathe, many times each day.</p>
+        <ul class="chips"><li>Dust</li><li>Dirt</li><li>Pollen</li><li>Dander</li><li>Allergens</li><li>Microbial growth</li></ul>
+      </div>
+      <figure class="diagram grain" style="margin:0">
+        <svg class="house" viewBox="0 0 520 440" role="img" aria-label="Diagram of a house: the furnace in the basement sends air up through supply ducts to vents in every room, and return ducts carry it back to the furnace.">
+          <g fill="none" stroke="#3A6782" stroke-width="2"><path d="M40 170 L260 40 L480 170"/><rect x="70" y="170" width="380" height="250" rx="2"/><line x1="70" y1="290" x2="450" y2="290"/><line x1="70" y1="350" x2="450" y2="350" stroke-dasharray="4 6"/></g>
+          <g fill="#7FA8C0" font-size="13" font-family="Figtree, Arial, sans-serif"><text x="84" y="196">Upstairs</text><text x="84" y="314">Main floor</text><text x="84" y="374">Basement</text></g>
+          <rect x="226" y="366" width="68" height="50" rx="6" fill="#1C4A63" stroke="#5E8DA8"/>
+          <text x="260" y="396" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" font-family="Figtree, Arial, sans-serif">Furnace</text>
+          <g stroke="#E3342F" stroke-width="8" fill="none" stroke-linejoin="round"><path d="M282 366 V 240 H 400 V 290"/><path d="M282 240 V 200 H 400 V 170"/><path d="M282 300 H 360 V 290"/></g>
+          <g stroke="#FFD7D5" stroke-width="3" fill="none" class="flow"><path d="M282 366 V 240 H 400 V 290"/><path d="M282 240 V 200 H 400 V 170"/><path d="M282 300 H 360 V 290"/></g>
+          <g stroke="#00A3E0" stroke-width="8" fill="none" stroke-linejoin="round"><path d="M120 290 V 250 H 238 V 366"/><path d="M150 170 V 210 H 238"/></g>
+          <g stroke="#CDEFFC" stroke-width="3" fill="none" class="flow"><path d="M120 250 H 238 V 366"/><path d="M150 210 H 238 V 250"/></g>
+          <g fill="#E9F4FA"><rect x="384" y="282" width="32" height="8" rx="1"/><rect x="344" y="282" width="32" height="8" rx="1"/><rect x="384" y="170" width="32" height="8" rx="1"/><rect x="104" y="282" width="32" height="8" rx="1"/><rect x="134" y="170" width="32" height="8" rx="1"/></g>
+          <g fill="#9DB3C1"><circle cx="300" cy="236" r="2.5"/><circle cx="330" cy="244" r="2"/><circle cx="372" cy="237" r="2.5"/><circle cx="190" cy="254" r="2"/><circle cx="214" cy="246" r="2.5"/><circle cx="278" cy="320" r="2"/><circle cx="242" cy="300" r="2"/><circle cx="350" cy="196" r="2.5"/></g>
+        </svg>
+        <figcaption class="legend"><span style="--c:#E3342F">Supply ducts out to your vents</span><span style="--c:#00A3E0">Return ducts back to the furnace</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-labelledby="svc-t">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 class="disp" id="svc-t">Our services</h2>
+      <p>You don’t have to live with dusty, allergen-filled air. Our technicians only use approved equipment, with years of proven success, to deliver the highest quality cleaning all over the Edmonton area.</p>
+    </div>
+    <div class="stack">
+      <article class="card c1" style="--i:0">
+        <div class="txt">
+          <h3 class="disp">Furnace &amp; duct cleaning</h3>
+          <p>We clean your furnace and the full run of supply and return ductwork, removing the dust, dirt, pollen, dander and microbial growth that collects inside, so the air moving through your home is cleaner.</p>
+          <div class="offer"><b>$129</b><span>for 10 vents and one furnace unit.<br>Each additional vent is $8.</span></div>
+          <a class="more" href="https://excellentfurnace.ca/furnace-duct-cleaning/">Furnace & duct cleaning details</a>
+        </div>
+        <div class="pic">
+          <img src="images/duct-cleaning.jpg" alt="Technician brushing and vacuuming inside a floor air duct" width="1200" height="756" style="object-position:35% 85%">
+          <figure class="ba" style="margin:0"><img src="images/duct-before-after.jpg" alt="Inside an air duct before and after our cleaning" width="296" height="170"><small>Before and after, from our work</small></figure>
+        </div>
+      </article>
+      <article class="card c2" style="--i:1">
+        <div class="pic"><img src="images/air-purification.jpg" alt="A home furnace with an air purification system installed on the ductwork" width="1200" height="756"></div>
+        <div class="txt">
+          <h3 class="disp">Home air purification</h3>
+          <p>Along with furnace, duct and central vacuum cleaning, we offer home air purification systems that work with your furnace to help keep the air in your home cleaner every day.</p>
+          <a class="more" href="https://excellentfurnace.ca/home-air-purefication-system/">Home air purification details</a>
+        </div>
+      </article>
+      <article class="card c3" style="--i:2">
+        <div class="txt">
+          <h3 class="disp">Central vacuum cleaning</h3>
+          <p>A central vacuum running at full efficiency is a great addition to any household. To keep it working at its best, regular cleaning of the full system is recommended.</p>
+          <ol class="steps">
+            <li>We empty the canister using our high power vacuum truck.</li>
+            <li>We neatly dispose of the dust and debris.</li>
+            <li>We run high pressure air through each vacuum port to clear blockages and get maximum air flow.</li>
+          </ol>
+          <a class="more" href="https://excellentfurnace.ca/cantral-vaccum-cleaning/">Central vacuum cleaning details</a>
+        </div>
+        <div class="pic"><img src="images/central-vacuum.jpg" alt="Technician emptying a central vacuum canister in a garage, with the vacuum hose running to a work truck in the snowy driveway" width="1376" height="768" style="object-position:30% 50%"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="price grain" aria-labelledby="pr-t">
+  <div class="wrap">
+    <div>
+      <h2 class="disp" id="pr-t">Great package savings</h2>
+      <p class="note">Furnace and air duct cleaning for 10 vents and one furnace unit is $129. Each additional vent is $8. Drag to match the vents in your home.</p>
+      <div class="calc">
+        <div class="calc-row"><label for="vents">How many vents?</label><output id="vn" for="vents">10</output></div>
+        <input class="range" type="range" id="vents" min="10" max="40" value="10">
+        <small id="what">10 vents and one furnace unit</small><br>
+        <a class="btn btn-red" href="https://excellentfurnace.ca/book-now/">Book this clean <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <p class="big" aria-live="polite"><sup>$</sup><span id="price">129</span></p>
+  </div>
+</section>
+
+<section class="reviews" aria-labelledby="rv-t">
+  <div class="wrap rv-head">
+    <h2 class="disp" id="rv-t">Client feedback</h2>
+    <div class="g"><b aria-hidden="true">★★★★★</b>Five star reviews posted on Google</div>
+  </div>
+  <div class="lanes" id="lanes"></div>
+</section>
+
+<section class="awards grain" aria-labelledby="aw-t">
+  <div class="wrap">
+    <div class="aw-head">
+      <h2 class="disp" id="aw-t">Award winning, year after year</h2>
+      <p>Excellent Furnace Cleaning Ltd. has been recognized by the Quality Business Awards with a quality rating over 95%, ranked first for air duct cleaning in Edmonton in 2023 and named the best air duct cleaning in Strathcona County in 2025 and 2026.</p>
+    </div>
+    <div class="aw-row">
+      <figure class="aw light"><span class="yr" aria-hidden="true">2023</span><img src="images/award-2023-winner.jpg" alt="2023 Winner, Quality Business Awards, quality rating over 95%"><figcaption><b>#1 best rated</b>Air duct cleaning in Edmonton</figcaption></figure>
+      <figure class="aw"><span class="yr" aria-hidden="true">2025</span><img src="images/award-2025-winner.jpg" alt="Quality Business Awards 2025 Winner, Excellent Furnace Cleaning Ltd."><figcaption><b>Quality Business Awards</b>Best air duct cleaning, Strathcona County</figcaption></figure>
+      <figure class="aw"><span class="yr" aria-hidden="true">2026</span><img src="images/award-2026-winner.jpg" alt="Quality Business Awards 2026 Winner, Excellent Furnace Cleaning Ltd."><figcaption><b>Quality Business Awards</b>Best air duct cleaning, Strathcona County</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-t">
+  <div class="wrap">
+    <p class="lead" id="ct-t">Ready for cleaner air at home? Call us.</p>
+    <a class="phone" href="tel:7809940886">780.994.0886</a>
+    <div class="ct-grid">
+      <div class="box">
+        <h3>Contact</h3>
+        <address>Excellent Furnace Cleaning Ltd.<br>508 SilverBerry Rd NW, T6T 1T2<br>Edmonton, Alberta, Canada<br><br><a href="mailto:excellent0886@gmail.com">excellent0886@gmail.com</a></address>
+      </div>
+      <div class="box">
+        <h3>Working hours</h3>
+        <table>
+          <tr><td>Monday</td><td>8:30 AM to 5:30 PM</td></tr>
+          <tr><td>Tuesday</td><td>8:30 AM to 5:30 PM</td></tr>
+          <tr><td>Wednesday</td><td>8:30 AM to 5:30 PM</td></tr>
+          <tr><td>Thursday</td><td>8:30 AM to 5:30 PM</td></tr>
+          <tr><td>Friday</td><td>8:30 AM to 5:30 PM</td></tr>
+        </table>
+      </div>
+      <div class="box go">
+        <h3>Book your cleaning</h3>
+        <p>Book your furnace and duct cleaning online, or request a quote.</p>
+        <div class="btns"><a class="btn btn-white" href="https://excellentfurnace.ca/book-now/">Book now</a><a class="btn btn-ghost" href="https://excellentfurnace.ca/request-a-quote/">Request a quote</a></div>
+      </div>
+    </div>
+    <div class="fraud" role="note">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>
+      <div><b>Fraud warning</b>Some people may call you falsely presenting themselves as our representatives. Calls from any phone number other than 780-994-0886, as listed on our website, are scammers. Excellent Furnace Cleaning Ltd. is not liable for any losses, damages, work performed or other inconvenience resulting from the actions of these scammers.</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="foot-logo" href="https://excellentfurnace.ca/"><img src="images/logo.png" alt="Excellent Furnace Cleaning" width="501" height="146"></a>
+        <p style="margin-top:20px; max-width:30em">Excellent Furnace Cleaning Ltd., 508 SilverBerry Rd NW, T6T 1T2, Edmonton, Alberta, Canada.</p>
+        <p style="margin-top:10px"><a href="tel:7809940886">780.994.0886</a><br><a href="mailto:excellent0886@gmail.com">excellent0886@gmail.com</a></p>
+        <div class="social">
+          <a href="https://www.facebook.com/profile.php?id=100072312859965" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 9h3V5.5h-3c-2.5 0-4 1.7-4 4.1V12H7.5v3.5H10V22h3.6v-6.5h2.9l.5-3.5h-3.4V9.9c0-.6.3-.9.9-.9z"/></svg></a>
+          <a href="https://twitter.com/ExcellentFurnac" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a>
+          <a href="https://www.instagram.com/excellentfurnace/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1c-1.6.1-3 .4-4.2 1.6S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4 0-8zm-2.1 9.7a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.7s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.1 4.5C7.4 4 10.4 4.1 12 4.1s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.2 4.4-.3 5.7z"/></svg></a>
+        </div>
+      </div>
+      <div><h4>About</h4><ul><li><a href="https://excellentfurnace.ca/about-us/">About us</a></li><li><a href="https://excellentfurnace.ca/pricing/">Pricing</a></li><li><a href="https://excellentfurnace.ca/gallery/">Gallery</a></li><li><a href="https://excellentfurnace.ca/contact-us/">Contact us</a></li></ul></div>
+      <div><h4>Our services</h4><ul><li><a href="https://excellentfurnace.ca/cantral-vaccum-cleaning/">Central Vacuum Cleaning</a></li><li><a href="https://excellentfurnace.ca/home-air-purefication-system/">Home Air Purification System</a></li><li><a href="https://excellentfurnace.ca/furnace-duct-cleaning/">Residential Duct Cleaning Edmonton</a></li></ul></div>
+      <div><h4>Working hours</h4><ul><li>Monday to Friday</li><li>8:30 AM to 5:30 PM</li></ul></div>
+    </div>
+    <p class="foot-word" aria-hidden="true">Excellent</p>
+    <div class="foot-bottom"><span>© 2026 Excellentfurnace.ca | All Rights Reserved</span><span>Design by <a href="https://cleaningdigital.ca/">Cleaning Digital</a>.</span></div>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn call" href="tel:7809940886">Call now</a><a class="btn btn-red" href="https://excellentfurnace.ca/book-now/">Book now</a></div>
+
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* price */
+  var r=document.getElementById('vents'),p=document.getElementById('price'),vn=document.getElementById('vn'),w=document.getElementById('what');
+  function upd(){var v=+r.value;p.textContent=129+Math.max(0,v-10)*8;vn.textContent=v;w.textContent=v+' vents and one furnace unit';}
+  r.addEventListener('input',upd);upd();
+
+  /* reviews lanes */
+  var R=[['Will Bagshaw','They did a fantastic job cleaning our furnace and were thorough and transparent with us. Would 100% recommend.'],
+    ['Gurpreet Singh','Gurminder did an excellent job with duct cleaning, and the work was very neat and clean. I recommend him to everyone.'],
+    ['Roby Felix','Got my furnace cleaned today. They explained everything to me before they started cleaning. Did an awesome job. Really happy with the service.'],
+    ['Dillan Billard','Fast, efficient, friendly. I could go on but I’m sure the other 5 star ratings could expand on it, 10/10.'],
+    ['Simrat Singh','Highly recommended, great job done by Gurminder and team. Easy dealing, professional and clean. See you guys next time. Thanks.'],
+    ['Olivia','Professional, efficient and educational!'],
+    ['Doug Mah','Provide excellent services & job well done. The team work ethic is very efficient.'],
+    ['Matthew Alexis','Great work and on time.']];
+  function card(x){return '<figure class="q" style="margin:0"><blockquote>'+x[1]+'</blockquote><footer><i>'+x[0][0]+'</i><span><cite>'+x[0]+'</cite><small aria-label="5 stars">★★★★★</small></span></footer></figure>';}
+  var a=R.slice(0,4).map(card).join(''), b=R.slice(4).map(card).join('');
+  document.getElementById('lanes').innerHTML='<div class="lane">'+a+a+a+'</div><div class="lane rev">'+b+b+b+'</div>';
+  document.querySelectorAll('.lane').forEach(function(l,i){ l.querySelectorAll('.q').forEach(function(q,k){ if(k>=4) q.setAttribute('aria-hidden','true'); }); });
+
+  /* word reveal */
+  var rv=document.getElementById('reveal');
+  var html=[];rv.childNodes.forEach(function(n){ if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(function(t){html.push(/\S/.test(t)?'<span class="w">'+t+'</span>':t)})} else html.push('<span class="w hl">'+n.textContent+'</span>');});
+  rv.innerHTML=html.join('');
+  var words=rv.querySelectorAll('.w');
+  function onScroll(){ var b=rv.getBoundingClientRect(),vh=innerHeight; var pr=Math.min(1,Math.max(0,(vh*.85-b.top)/(b.height+vh*.3))); var n=Math.round(pr*words.length); words.forEach(function(x,i){x.classList.toggle('on',i<n)}); }
+  if(reduce){words.forEach(function(x){x.classList.add('on')})} else {addEventListener('scroll',onScroll,{passive:true}); onScroll();}
+
+  /* snow */
+  var c=document.getElementById('snow'),ctx=c.getContext('2d'),fl=[],run=!reduce,vis=true,W,H,dpr;
+  function size(){dpr=Math.min(2,devicePixelRatio||1);W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+  size(); addEventListener('resize',size);
+  var N=Math.round(Math.min(140, W/10));
+  for(var i=0;i<N;i++) fl.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.4+.6,s:Math.random()*.7+.3,d:Math.random()*Math.PI*2});
+  function draw(){ ctx.clearRect(0,0,W,H); ctx.fillStyle='rgba(255,255,255,.8)'; ctx.beginPath();
+    fl.forEach(function(f){ f.y+=f.s; f.d+=.01; f.x+=Math.sin(f.d)*.4; if(f.y>H+5){f.y=-5;f.x=Math.random()*W;} ctx.moveTo(f.x,f.y); ctx.arc(f.x,f.y,f.r,0,Math.PI*2); }); ctx.fill(); }
+  function loop(){ if(run&&vis) draw(); requestAnimationFrame(loop); }
+  if(run){ new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(c); loop(); } else draw();
+
+  /* menu */
+  var mb=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('show');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';});
+  document.querySelectorAll('.drop > button').forEach(function(x){x.addEventListener('click',function(){x.parentNode.classList.toggle('open')})});
+})();
+</script>
+</body>
+</html>

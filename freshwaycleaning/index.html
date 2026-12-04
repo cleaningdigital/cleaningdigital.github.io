@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Freshway Cleaning | Professional Cleaning in Edmonton, AB</title>
+<meta name="description" content="Freshway Cleaning delivers reliable, professional cleaning services with spotless results you can see and trust. Residential and commercial cleaning in Edmonton, starting at $27 per hour.">
+<meta name="theme-color" content="#223D3C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23223D3C'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='700' font-size='40' text-anchor='middle' fill='%23DEFF4F'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pine:#223D3C; --pine-deep:#162A29; --pine-soft:#2C4E4C; --lime:#DEFF4F;
+  --bg:#F3F6F1; --surface:#FFFFFF; --ink:#142625; --ink-soft:#4A5E5C; --line:#D5DDD6; --field:#FFFFFF;
+  --svc:#FFB1D0; --svc-ink:#142625;
+  --font:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#101D1C;--surface:#172726;--ink:#EAF1EC;--ink-soft:#A9BAB6;--line:#2C4241;--field:#0E1A19;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#101D1C;--surface:#172726;--ink:#EAF1EC;--ink-soft:#A9BAB6;--line:#2C4241;--field:#0E1A19;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--pine)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1260px,100% - 2.5rem);margin-inline:auto}
+.display{font-weight:850;font-stretch:70%;font-variation-settings:"wdth" 70;line-height:.88;letter-spacing:-.015em;margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--lime);color:#142625;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px}
+
+/* reveal: big headings rise line by line */
+[data-reveal]{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+.no-js [data-reveal]{opacity:1;transform:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;font:inherit;font-weight:700;font-size:1rem;text-decoration:none;padding:1rem 1.6rem;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:background-color .25s,color .25s,border-color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-lime{background:var(--lime);color:#142625}
+.btn-lime:hover{background:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+.btn-pine{background:var(--pine);color:#fff}
+.btn-pine:hover{background:#142625;color:var(--lime)}
+.btn-line{border-color:currentColor;color:inherit;background:transparent}
+
+/* Top bar + header */
+.topbar{background:var(--lime);color:#142625;font-size:.9rem;font-weight:600}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:40px;padding-block:.35rem}
+.topbar a{text-decoration:none;font-weight:800}
+.topbar a:hover{text-decoration:underline}
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--pine);color:#fff;transition:box-shadow .3s}
+.site-header.scrolled{box-shadow:0 10px 30px -10px rgba(0,0,0,.45)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:80px;transition:min-height .3s}
+.site-header.scrolled .wrap{min-height:66px}
+.brand img{height:50px;width:auto;transition:height .3s}
+.site-header.scrolled .brand img{height:42px}
+.nav{display:flex;align-items:center;gap:2rem}
+.nav ul{display:flex;gap:1.9rem;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;color:rgba(255,255,255,.8);padding:.4rem 0;background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 2px no-repeat;transition:background-size .3s,color .2s}
+.nav ul a:hover,.nav ul a[aria-current="page"]{color:#fff;background-size:100% 2px}
+.nav .btn{padding:.75rem 1.3rem}
+.menu-btn{display:none;background:none;border:2px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+
+/* Hero */
+.hero{background:var(--pine);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:rgba(255,255,255,.08)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2rem;align-items:center;min-height:min(780px,calc(100vh - 120px));padding-top:3rem}
+.hero-copy{padding-bottom:4rem;position:relative;z-index:2}
+.hero-kicker{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.6rem;padding:.45rem .95rem .45rem .5rem;border-radius:999px;background:rgba(255,255,255,.08);font-weight:600;font-size:.95rem;color:rgba(255,255,255,.9)}
+.hero-kicker img{width:26px;height:auto;border-radius:3px}
+.hero h1{font-size:clamp(4rem,8.2vw,8.6rem)}
+.hero h1 .ln span{white-space:nowrap}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln span{display:block;animation:lineup 1s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.08s}
+.hero h1 .ln:nth-child(3) span{animation-delay:.16s;color:var(--lime)}
+.hero-lede{font-size:1.2rem;line-height:1.55;color:rgba(255,255,255,.84);max-width:33rem;margin:2rem 0 2.2rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-meta{display:flex;gap:2.2rem;flex-wrap:wrap;margin:2.6rem 0 0;padding:0;list-style:none}
+.hero-meta li{display:flex;flex-direction:column;font-size:.92rem;color:rgba(255,255,255,.7)}
+.hero-meta strong{color:#fff;font-size:1.05rem}
+@keyframes lineup{from{transform:translateY(105%)}to{transform:none}}
+
+.hero-art{position:relative;align-self:stretch;min-height:640px}
+.halo{position:absolute;left:50%;bottom:-160px;width:620px;height:620px;margin-left:-280px;border-radius:50%;background:var(--lime);animation:pop .9s .2s cubic-bezier(.2,.9,.3,1.2) both}
+.halo::after{content:"";position:absolute;inset:-34px;border-radius:50%;border:2px dashed rgba(222,255,79,.35);animation:spin 40s linear infinite}
+.glove-wrap{position:absolute;bottom:0;left:50%;height:92%;aspect-ratio:356/879;margin-left:-100px;animation:rise 1.1s .35s cubic-bezier(.2,.8,.2,1) both;z-index:2}
+.glove{width:100%;height:100%!important;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.sparkle{position:absolute;width:40%;left:62%;top:-4%;pointer-events:none;mix-blend-mode:screen;animation:glint 1.4s 1.3s ease-out both}
+.tag{position:absolute;left:0;top:30%;z-index:3;width:178px;background:#fff;color:#142625;text-decoration:none;padding:2.5rem 1.2rem 1.3rem;border-radius:14px 14px 24px 24px;transform:rotate(-8deg);box-shadow:0 24px 40px -14px rgba(0,0,0,.5);transition:transform .3s;animation:swing 1.2s 1s ease-out both;transform-origin:50% -60px}
+.tag::before{content:"";position:absolute;top:14px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--pine);box-shadow:inset 0 2px 3px rgba(0,0,0,.35)}
+.tag::after{content:"";position:absolute;top:-56px;left:50%;width:2px;height:72px;background:rgba(255,255,255,.55)}
+.tag:hover{transform:rotate(-2deg)}
+.tag small{display:block;font-weight:600;font-size:.88rem;line-height:1.2}
+.tag strong{display:block;font-weight:900;font-stretch:66%;font-variation-settings:"wdth" 66;font-size:4.8rem;line-height:.88;letter-spacing:-.02em;margin:.2rem 0;color:var(--pine)}
+.tag span{font-weight:700;font-size:.95rem}
+.seal{position:absolute;right:0;bottom:14%;width:150px;height:150px;z-index:3}
+.seal svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font-weight:900;font-stretch:66%;font-variation-settings:"wdth" 66;font-size:2.4rem;color:var(--lime);line-height:1}
+.bubble{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9) 0 6%,rgba(255,255,255,.18) 18%,rgba(222,255,79,.08) 60%,rgba(255,255,255,.28) 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);animation:float linear infinite;z-index:1;pointer-events:none}
+@keyframes rise{from{transform:translateY(80px) rotate(5deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+@keyframes glint{0%{transform:scale(.1) rotate(-50deg);opacity:0}55%{transform:scale(1.3) rotate(10deg);opacity:1}100%{transform:none;opacity:1}}
+@keyframes swing{0%{transform:rotate(14deg);opacity:0}40%{opacity:1}70%{transform:rotate(-12deg)}100%{transform:rotate(-8deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%{transform:translateY(0) translateX(0)}50%{transform:translateY(-60px) translateX(14px)}100%{transform:translateY(0) translateX(0)}}
+
+/* Marquee */
+.marquee{background:var(--pine-deep);color:var(--lime);overflow:hidden;border-block:1px solid rgba(255,255,255,.06)}
+.marquee-track{display:flex;width:max-content;animation:scroll 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee ul{display:flex;align-items:center;list-style:none;margin:0;padding:1.3rem 0}
+.marquee li{display:flex;align-items:center;gap:2.4rem;padding-right:2.4rem;font-weight:800;font-stretch:72%;font-variation-settings:"wdth" 72;font-size:clamp(1.6rem,3vw,2.5rem);white-space:nowrap;line-height:1}
+.marquee li::after{content:"";width:22px;height:22px;background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Why */
+.why{padding-block:8rem}
+.why .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:5rem;align-items:center}
+.why-visual{position:relative;padding-bottom:4rem}
+.why-photo{border-radius:220px 220px 28px 28px;overflow:hidden;aspect-ratio:4/5;max-width:440px;background:#0795F9}
+.why-photo img{width:100%;height:100%!important;object-fit:cover;object-position:72% 50%}
+.label{position:absolute;right:0;bottom:0;width:min(400px,78%);background:var(--surface);border:3px solid var(--ink);padding:1.2rem 1.4rem 1rem;box-shadow:14px 14px 0 var(--lime);transform:rotate(2deg)}
+.label h3{font-weight:900;font-stretch:70%;font-variation-settings:"wdth" 70;font-size:2.5rem;line-height:1;margin:0 0 .15rem}
+.label .serving{display:flex;justify-content:space-between;font-size:.85rem;padding-bottom:.5rem;border-bottom:10px solid var(--ink)}
+.label .head{display:flex;justify-content:space-between;font-weight:800;font-size:.8rem;padding:.4rem 0;border-bottom:4px solid var(--ink)}
+.label dl{margin:0}
+.label .row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.62rem 0;border-bottom:1px solid var(--ink)}
+.label dt{font-weight:700;font-size:.97rem}
+.label dd{margin:0;font-weight:850;white-space:nowrap}
+.label .fine{font-size:.78rem;color:var(--ink-soft);margin:.7rem 0 0;line-height:1.45;border-top:7px solid var(--ink);padding-top:.5rem}
+.why h2{font-size:clamp(3.4rem,7vw,6.6rem)}
+.why-copy>p{color:var(--ink-soft);font-size:1.18rem;max-width:30rem;margin:1.6rem 0 2rem}
+.checks{list-style:none;margin:0 0 2.4rem;padding:0;display:grid;gap:.9rem}
+.checks li{display:flex;align-items:center;gap:.9rem;font-weight:700;font-size:1.08rem}
+.checks li::before{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--pine) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23DEFF4F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+
+/* Who */
+.who{background:var(--pine);color:#fff;padding-block:8rem;position:relative;overflow:hidden}
+.who .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4rem;align-items:start}
+.who-head{position:sticky;top:130px}
+.who h2{font-size:clamp(3rem,6.4vw,6rem);color:#fff}
+.who-head p{color:rgba(255,255,255,.75);font-size:1.12rem;max-width:26rem;margin:1.6rem 0 2rem}
+.who-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.who-list li{position:relative;display:grid;grid-template-columns:68px 1fr;gap:1.4rem;align-items:start;padding:2rem 2rem 2rem 1.6rem;border-radius:22px;background:var(--pine-soft);transition:background-color .35s,color .35s,transform .35s}
+.who-list li:hover{background:var(--lime);color:#142625;transform:translateX(-8px)}
+.who-list .ico{width:68px;height:68px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:#142625;transition:background-color .35s,color .35s}
+.who-list li:hover .ico{background:var(--pine);color:var(--lime)}
+.who-list .ico svg{width:32px;height:32px}
+.who-list h3{font-weight:850;font-stretch:72%;font-variation-settings:"wdth" 72;font-size:clamp(1.9rem,3vw,2.6rem);line-height:1;margin:.25rem 0 .6rem}
+.who-list p{margin:0;opacity:.85;font-size:1.06rem;max-width:34rem}
+
+/* Services colour-flood switcher */
+.services{background:var(--svc);color:var(--svc-ink);padding-block:7.5rem;transition:background-color .6s ease,color .4s ease;position:relative;overflow:hidden}
+.services .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:4rem;align-items:center}
+.services h2{font-size:clamp(3.4rem,7vw,6.6rem);margin-bottom:.4rem}
+.services-sub{font-size:1.1rem;margin:1rem 0 2.2rem;opacity:.85;max-width:28rem}
+.svc-list{list-style:none;margin:0;padding:0;border-top:2px solid currentColor}
+.svc-list li{border-bottom:2px solid currentColor}
+.svc-btn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;width:100%;padding:1rem 0;font-weight:850;font-stretch:72%;font-variation-settings:"wdth" 72;font-size:clamp(1.7rem,2.8vw,2.5rem);line-height:1;opacity:.45;transition:opacity .3s,padding .3s}
+.svc-btn:hover{opacity:.8}
+.svc-btn:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.svc-btn i{font-style:normal;width:40px;height:40px;flex:none;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;transition:transform .35s,background-color .3s}
+.svc-btn i::before{content:"";width:12px;height:12px;background:currentColor;clip-path:polygon(40% 0,60% 0,60% 40%,100% 40%,100% 60%,60% 60%,60% 100%,40% 100%,40% 60%,0 60%,0 40%,40% 40%)}
+.svc-list li.on .svc-btn{opacity:1;padding-left:.2rem}
+.svc-list li.on .svc-btn i{transform:rotate(45deg)}
+.svc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.svc-list li.on .svc-body{grid-template-rows:1fr}
+.svc-body>div{overflow:hidden}
+.svc-body p{margin:0;padding:0 3rem 1.3rem 0;font-size:1.05rem;max-width:32rem}
+.stage{position:relative;aspect-ratio:1;border-radius:40px;overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s ease,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.stage img.on{opacity:1;transform:none}
+.stage-chip{position:absolute;left:1.4rem;bottom:1.4rem;z-index:2;background:#fff;color:#142625;padding:.7rem 1.1rem;border-radius:999px;font-weight:700;font-size:.95rem;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.stage-chip b{font-weight:900}
+.stage-count{position:absolute;right:1.4rem;top:1.2rem;z-index:2;font-weight:850;font-stretch:70%;font-variation-settings:"wdth" 70;font-size:1.3rem;background:rgba(255,255,255,.85);color:#142625;border-radius:999px;padding:.35rem .85rem}
+.svc-cta{margin-top:2rem}
+
+/* Promise */
+.promise{background:var(--lime);color:#142625;position:relative;overflow:hidden}
+.promise .wrap{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding-block:5rem}
+.promise p{margin:0;font-weight:900;font-stretch:68%;font-variation-settings:"wdth" 68;font-size:clamp(2.8rem,7vw,6.4rem);line-height:.88;letter-spacing:-.015em;max-width:15ch}
+.promise .hero-actions{flex-direction:column;align-items:stretch}
+
+/* Quote */
+.quote{padding-block:8rem}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border-radius:32px;overflow:hidden;background:var(--surface);box-shadow:0 40px 80px -40px rgba(20,38,37,.35)}
+.quote-side{background:var(--pine);color:#fff;padding:3.4rem 2.8rem;display:flex;flex-direction:column;gap:2.2rem;position:relative;overflow:hidden}
+.quote-side>*{position:relative;z-index:1}
+.quote-side h2{font-size:clamp(2.8rem,4.6vw,4.3rem);color:#fff}
+.big-phone{display:block;font-weight:900;font-stretch:70%;font-variation-settings:"wdth" 70;font-size:3rem;color:var(--lime);text-decoration:none;line-height:1}
+.big-phone:hover{text-decoration:underline}
+.mail{color:#fff;font-weight:600}
+.hours{margin:0;border-top:1px solid rgba(255,255,255,.2)}
+.hours div{display:flex;justify-content:space-between;padding:.65rem 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.hours dt{color:rgba(255,255,255,.75)} .hours dd{margin:0;font-weight:700}
+.hours-title{font-weight:800;margin:0 0 .4rem}
+.quote-side .ghost-glove{position:absolute;right:-40px;bottom:-60px;width:190px;opacity:.16;transform:rotate(-14deg);z-index:0}
+form{padding:3.4rem 2.8rem;display:grid;grid-template-columns:1fr 1fr;gap:1.15rem 1.2rem;align-content:start}
+.form-title{grid-column:1/-1;margin:0 0 .4rem;font-weight:850;font-stretch:72%;font-variation-settings:"wdth" 72;font-size:2rem;line-height:1}
+.field{display:flex;flex-direction:column;gap:.4rem}
+.field.full{grid-column:1/-1}
+label{font-weight:700;font-size:.92rem}
+label .req{color:var(--ink-soft);font-weight:600}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--field);border:1.5px solid var(--line);border-radius:12px;padding:.85rem .95rem;width:100%;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:120px;resize:vertical}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234A5E5C' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .95rem center;background-size:12px;padding-right:2.4rem}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pine);box-shadow:0 0 0 4px rgba(222,255,79,.75)}
+.phone-in{display:flex}
+.phone-in span{display:flex;align-items:center;gap:.4rem;padding:0 .75rem;border:1.5px solid var(--line);border-right:0;border-radius:12px 0 0 12px;background:var(--bg);font-weight:600;font-size:.95rem}
+.phone-in span img{width:22px;border-radius:2px}
+.phone-in input{border-radius:0 12px 12px 0}
+.form-foot{grid-column:1/-1;display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-top:.4rem}
+.form-note{font-size:.88rem;color:var(--ink-soft);margin:0}
+.form-status{grid-column:1/-1;margin:0;font-weight:700}
+.form-status:empty{display:none}
+
+/* Footer */
+.site-footer{background:var(--pine-deep);color:rgba(255,255,255,.78);padding-top:5.5rem;overflow:hidden}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem}
+.foot-grid h2{color:#fff;font-size:1rem;font-weight:800;margin:0 0 1rem}
+.foot-brand img{height:56px;width:auto;margin-bottom:1.3rem}
+.foot-brand p{margin:0;max-width:24rem;font-size:.98rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.site-footer a{color:#fff;text-decoration:none}
+.site-footer a:hover{color:var(--lime)}
+.social{display:flex;gap:.7rem;margin-top:1.2rem}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.08);transition:background-color .2s}
+.social a:hover{background:rgba(222,255,79,.2)}
+.social img{width:22px;height:22px;border-radius:4px}
+.giant{display:block;width:100%;opacity:.07;margin:0 auto -1.5%;pointer-events:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);position:relative;background:var(--pine-deep)}
+.foot-bottom .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1.4rem;font-size:.9rem}
+.foot-bottom a{color:var(--lime);font-weight:700}
+
+/* Responsive */
+@media (max-width:1060px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:3.5rem}
+  .hero-copy{padding-bottom:0}
+  .hero-art{min-height:560px;max-width:560px;width:100%;justify-self:center}
+  .why .wrap,.who .wrap,.services .wrap{grid-template-columns:1fr;gap:3rem}
+  .why-visual{max-width:520px}
+  .who-head{position:static}
+  .stage{max-width:560px;order:-1}
+  .quote .wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .promise .wrap{grid-template-columns:1fr}
+  .promise .hero-actions{flex-direction:row}
+}
+@media (max-width:860px){
+  .menu-btn{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--pine);flex-direction:column;align-items:stretch;gap:0;padding:0 1.25rem 1.4rem;display:none;box-shadow:0 20px 30px -10px rgba(0,0,0,.4)}
+  .nav.open{display:flex}
+  .nav ul{flex-direction:column;gap:0}
+  .nav ul a{display:block;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.1);background:none}
+  .nav .btn{margin-top:1rem;justify-content:center}
+}
+@media (max-width:620px){
+  .topbar .hide-sm{display:none}
+  .topbar .wrap{justify-content:center}
+  .brand img{height:42px}
+  .hero h1{font-size:clamp(3.2rem,15.5vw,5rem)}
+  .hero-art{min-height:470px}
+  .halo{width:420px;height:420px;margin-left:-190px;bottom:-110px}
+  .glove-wrap{margin-left:-60px}
+  .tag{width:140px;padding:2.1rem .9rem 1rem;top:26%}
+  .tag strong{font-size:3.7rem}
+  .seal{width:108px;height:108px;right:0;bottom:10%}
+  .seal b{font-size:1.8rem}
+  .why,.who,.services,.quote{padding-block:5rem}
+  .label{position:relative;width:auto;margin:-5rem 0 0 1rem;transform:rotate(1.5deg)}
+  .why-visual{padding-bottom:0}
+  .who-list li{grid-template-columns:1fr;padding:1.6rem}
+  .who-list li:hover{transform:none}
+  .stage{border-radius:28px}
+  .quote .wrap{border-radius:22px;width:calc(100% - 1.5rem)}
+  form{grid-template-columns:1fr;padding:2.2rem 1.4rem}
+  .quote-side{padding:2.6rem 1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .quote-side .ghost-glove{display:none}
+  .hero-meta{gap:1rem 1.6rem}
+  .label{margin-right:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  [data-reveal]{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="hide-sm">Locally owned in Edmonton. Evenings and weekends available.</span>
+    <span>Call us: <a href="tel:+17803995187">780-399-5187</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="https://www.freshwaycleaning.ca" aria-label="Freshway Cleaning home">
+      <img src="images/logo-reverse.svg" alt="Freshway Cleaning, the freshway to clean" width="486" height="145">
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="https://www.freshwaycleaning.ca" aria-current="page">Home</a></li>
+        <li><a href="https://www.freshwaycleaning.ca/about-us">About Us</a></li>
+        <li><a href="https://www.freshwaycleaning.ca/blog">Blog</a></li>
+        <li><a href="https://www.freshwaycleaning.ca/contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-lime" href="#quote">Get a free quote</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <span class="bubble" style="width:46px;height:46px;left:44%;top:18%;animation-duration:9s" aria-hidden="true"></span>
+    <span class="bubble" style="width:22px;height:22px;left:52%;top:62%;animation-duration:7s;animation-delay:-2s" aria-hidden="true"></span>
+    <span class="bubble" style="width:70px;height:70px;left:88%;top:58%;animation-duration:11s;animation-delay:-4s" aria-hidden="true"></span>
+    <span class="bubble" style="width:30px;height:30px;left:93%;top:28%;animation-duration:8s;animation-delay:-1s" aria-hidden="true"></span>
+    <span class="bubble" style="width:16px;height:16px;left:38%;top:88%;animation-duration:6s" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="hero-kicker"><img src="images/flag-canada.png" alt="" width="103" height="64">Locally owned in Edmonton, Alberta</p>
+        <h1 class="display" id="hero-title"><span class="ln"><span>Give your</span></span><span class="ln"><span>space some</span></span><span class="ln"><span>shine.</span></span></h1>
+        <p class="hero-lede">Freshway is a locally-owned Edmonton cleaning company built on one promise: show up, do it right, every time. Evenings and weekends available.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="#quote">Get a free quote</a>
+          <a class="btn btn-ghost" href="tel:+17803995187">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            780-399-5187
+          </a>
+        </div>
+        <ul class="hero-meta">
+          <li><strong>Residential</strong>Homes, condos, rentals</li>
+          <li><strong>Commercial</strong>Offices, studios, small spaces</li>
+          <li><strong>7 days a week</strong>Evenings &amp; weekends</li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="glove-wrap">
+          <img class="glove" src="images/hero-glove.webp" alt="Blue rubber glove holding a soapy yellow sponge" width="356" height="879">
+          <img class="sparkle" src="images/sparkle.png" alt="" aria-hidden="true" width="192" height="179">
+        </div>
+        <a class="tag" href="#quote" aria-label="Starting at only $27 per hour. Get a free quote">
+          <small>Starting at only</small><strong>$27</strong><span>per hour</span>
+        </a>
+        <div class="seal" aria-label="100% satisfaction guaranteed" role="img">
+          <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="98" fill="#162A29"/><text font-family="Archivo, Arial, sans-serif" font-size="16" font-weight="800" fill="#fff"><textPath href="#circ" textLength="486" lengthAdjust="spacing">SATISFACTION GUARANTEED ✦ EDMONTON ✦</textPath></text></svg>
+          <b>100%</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-label="Our services">
+    <div class="marquee-track">
+      <ul><li>Routine cleaning</li><li>Maid services</li><li>Deep cleaning</li><li>Commercial cleaning</li><li>Carpet cleaning</li><li>Move-in / move-out</li></ul>
+      <ul aria-hidden="true"><li>Routine cleaning</li><li>Maid services</li><li>Deep cleaning</li><li>Commercial cleaning</li><li>Carpet cleaning</li><li>Move-in / move-out</li></ul>
+    </div>
+  </div>
+
+  <section class="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="why-visual">
+        <div class="why-photo"><img src="images/service-maid.jpg" alt="Freshway cleaner holding freshly folded towels" width="1024" height="1024" loading="lazy"></div>
+        <div class="label" role="group" aria-label="Freshway facts">
+          <h3>Freshway Facts</h3>
+          <div class="serving"><span>Serving size: 1 home or business</span><span>Edmonton</span></div>
+          <div class="head"><span>Every visit includes</span><span>Amount</span></div>
+          <dl>
+            <div class="row"><dt>Professional cleaners</dt><dd>Local</dd></div>
+            <div class="row"><dt>Eco-friendly products</dt><dd>Available</dd></div>
+            <div class="row"><dt>Satisfaction</dt><dd>100%</dd></div>
+            <div class="row"><dt>Evenings &amp; weekends</dt><dd>Yes</dd></div>
+          </dl>
+          <p class="fine">Trained crews, clear communication and consistent results.</p>
+        </div>
+      </div>
+      <div class="why-copy">
+        <h2 class="display" id="why-title" data-reveal>Why choose us?</h2>
+        <p>Everything that goes into a Freshway clean, listed plainly. No surprises on the label.</p>
+        <ul class="checks">
+          <li>Edmonton based professional cleaners</li>
+          <li>Environment friendly products available</li>
+          <li>100% satisfaction guaranteed</li>
+          <li>Available evenings &amp; weekends</li>
+        </ul>
+        <a class="btn btn-pine" href="#quote">Get a free quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="who" aria-labelledby="who-title">
+    <div class="wrap">
+      <div class="who-head">
+        <h2 class="display" id="who-title" data-reveal>We clean for people who are too busy to.</h2>
+        <p>Whatever is filling your week, we'll take the cleaning off your list.</p>
+        <a class="btn btn-lime" href="#quote">Get a free quote</a>
+      </div>
+      <ul class="who-list">
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><div><h3>Busy professionals</h3><p>Long days at work shouldn't mean coming home to a mess. We handle the cleaning so your home is always ready for you.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><div><h3>Families</h3><p>Busy schedules and full lives are our specialty. We're here to handle the cleaning so you don't have to.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></svg></span><div><h3>Seniors</h3><p>Respectful, reliable cleaning support for seniors who want to stay comfortable in their own home.</p></div></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span><div><h3>Move-in &amp; move-out</h3><p>Leaving or arriving? We'll make sure the space is completely spotless and ready for the next chapter.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div>
+        <h2 class="display" id="services-title" data-reveal>Our services</h2>
+        <p class="services-sub">Pick a service to see what's included. Every service starts at $27 per hour.</p>
+        <ul class="svc-list">
+          <li class="on" data-color="#FFB1D0" data-ink="#142625"><button class="svc-btn" aria-expanded="true" aria-controls="s1">Routine cleaning<i></i></button><div class="svc-body" id="s1"><div><p>Regular weekly or bi-weekly visits to keep your home consistently fresh. Surfaces, floors, bathrooms, kitchen, covered every time.</p></div></div></li>
+          <li data-color="#0795F9" data-ink="#FFFFFF"><button class="svc-btn" aria-expanded="false" aria-controls="s2">Maid services<i></i></button><div class="svc-body" id="s2"><div><p>Ongoing, scheduled cleaning tailored to your home and routine. Consistent crew, consistent results.</p></div></div></li>
+          <li data-color="#82CEE8" data-ink="#142625"><button class="svc-btn" aria-expanded="false" aria-controls="s3">Deep cleaning<i></i></button><div class="svc-body" id="s3"><div><p>A top-to-bottom clean for homes that need a reset. Perfect for first visits, seasonal cleans, or after a busy stretch.</p></div></div></li>
+          <li data-color="#BFDB38" data-ink="#142625"><button class="svc-btn" aria-expanded="false" aria-controls="s4">Commercial cleaning<i></i></button><div class="svc-body" id="s4"><div><p>Professional cleaning for offices, studios, and small commercial spaces. We work around your schedule.</p></div></div></li>
+          <li data-color="#9A222E" data-ink="#FFFFFF"><button class="svc-btn" aria-expanded="false" aria-controls="s5">Carpet cleaning<i></i></button><div class="svc-body" id="s5"><div><p>Deep extraction cleaning that removes dirt, allergens, and odours from carpets and rugs.</p></div></div></li>
+          <li data-color="#25DFC8" data-ink="#142625"><button class="svc-btn" aria-expanded="false" aria-controls="s6">Move-in / move-out<i></i></button><div class="svc-body" id="s6"><div><p>Leaving your rental spotless or starting fresh in a new place. Every corner covered, move-out ready and inspection-proof.</p></div></div></li>
+        </ul>
+        <a class="btn btn-pine svc-cta" href="#quote">Get a quote for this service</a>
+      </div>
+      <div class="stage">
+        <span class="stage-count" aria-hidden="true">1 / 6</span>
+        <img class="on" src="images/service-routine.jpg" alt="Cleaner holding a pink basin full of cleaning supplies" width="1024" height="1024">
+        <img src="images/service-maid.jpg" alt="Housekeeper holding freshly folded towels" width="1024" height="1024" loading="lazy">
+        <img src="images/service-deep.jpg" alt="Gloved hand scrubbing a soapy surface with a blue sponge" width="1024" height="1024" loading="lazy">
+        <img src="images/service-commercial.jpg" alt="Gloved hand holding a green push broom" width="1024" height="1024" loading="lazy">
+        <img src="images/service-carpet.jpg" alt="Red carpet being cleaned with an extraction nozzle" width="1024" height="1024" loading="lazy">
+        <img src="images/service-move.jpg" alt="Gloved hand holding a green microfibre mop" width="1024" height="1024" loading="lazy">
+        <span class="stage-chip">From <b>$27</b> per hour</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise" aria-label="Our promise">
+    <div class="wrap">
+      <p data-reveal>Show up, do it right, every time.</p>
+      <div class="hero-actions">
+        <a class="btn btn-pine" href="#quote">Get a free quote</a>
+        <a class="btn btn-line" href="tel:+17803995187">Call 780-399-5187</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <div class="quote-side">
+        <h2 class="display" id="quote-title">Get a free quote. We'll be in touch shortly.</h2>
+        <div>
+          <a class="big-phone" href="tel:+17803995187">780-399-5187</a>
+          <p style="margin:.8rem 0 0"><a class="mail" href="mailto:info@freshwaycleaning.ca">info@freshwaycleaning.ca</a></p>
+        </div>
+        <div>
+          <p class="hours-title">Operating hours</p>
+          <dl class="hours">
+            <div><dt>Monday to Friday</dt><dd>8am – 8pm</dd></div>
+            <div><dt>Saturday</dt><dd>9am – 7pm</dd></div>
+            <div><dt>Sunday</dt><dd>9am – 8pm</dd></div>
+          </dl>
+        </div>
+        <img class="ghost-glove" src="images/hero-glove.webp" alt="" aria-hidden="true" width="356" height="879" loading="lazy">
+      </div>
+      <form id="quote-form" novalidate>
+        <p class="form-title">Tell us about your space</p>
+        <div class="field"><label for="fn">First name <span class="req">*</span></label><input id="fn" name="First name" autocomplete="given-name" required></div>
+        <div class="field"><label for="ln">Last name <span class="req">*</span></label><input id="ln" name="Last name" autocomplete="family-name" required></div>
+        <div class="field"><label for="ph">Phone <span class="req">*</span></label>
+          <div class="phone-in"><span><img src="images/flag-canada.png" alt="Canada" width="103" height="64">+1</span><input id="ph" name="Phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="field"><label for="em">Email</label><input id="em" name="Email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="st">Service type <span class="req">*</span></label>
+          <select id="st" name="Service type" required>
+            <option value="">Choose a service</option>
+            <option>Regular Cleaning</option><option>Deep Cleaning</option><option>Move-In-Out Cleaning</option>
+            <option>Commercial Cleaning</option><option>Maid Service</option><option>Carpet Cleaning</option>
+          </select>
+        </div>
+        <div class="field"><label for="pc">Postal code <span class="req">*</span></label><input id="pc" name="Postal code" autocomplete="postal-code" required></div>
+        <div class="field full"><label for="dt">Preferred date <span class="req">*</span></label><input id="dt" name="Preferred date" type="date" required></div>
+        <div class="field full"><label for="msg">Message <span class="req">*</span></label><textarea id="msg" name="Message" required placeholder="Size of the space, number of rooms, anything we should know."></textarea></div>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <div class="form-foot">
+          <button class="btn btn-pine" type="submit">Send my quote request</button>
+          <p class="form-note">Fields marked * are required.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="images/logo-reverse.svg" alt="Freshway Cleaning" width="486" height="145" loading="lazy">
+      <p>Our motto is to provide dependable cleaning services without the hassle. As we grow, our focus stays the same: trained crews, clear communication, and consistent results for Edmonton homeowners.</p>
+    </div>
+    <div>
+      <h2>Operating hours</h2>
+      <ul><li>Mon – Fri: 8am – 8pm</li><li>Saturday: 9am – 7pm</li><li>Sunday: 9am – 8pm</li></ul>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="tel:+17803995187">780-399-5187</a></li>
+        <li><a href="mailto:info@freshwaycleaning.ca">info@freshwaycleaning.ca</a></li>
+        <li>Edmonton, AB, Canada</li>
+      </ul>
+      <div class="social">
+        <a href="https://www.instagram.com/freshway_cleaning_canada/" aria-label="Freshway on Instagram" target="_blank" rel="noopener"><img src="images/icon-instagram.png" alt="" width="24" height="24"></a>
+        <a href="https://www.facebook.com/profile.php?id=100069871244651" aria-label="Freshway on Facebook" target="_blank" rel="noopener"><img src="images/icon-facebook.png" alt="" width="24" height="24"></a>
+      </div>
+    </div>
+    <div>
+      <h2>Policies</h2>
+      <ul>
+        <li><a href="https://www.freshwaycleaning.ca/privacy-policy">Privacy policy</a></li>
+        <li><a href="https://www.freshwaycleaning.ca/copy-of-privacy-policy">Terms &amp; conditions</a></li>
+        <li><a href="https://www.freshwaycleaning.ca/copy-of-terms-conditions">Cancellation &amp; refund policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><img class="giant" src="images/logo-reverse.svg" alt="" aria-hidden="true" width="486" height="145" loading="lazy"></div>
+  <div class="foot-bottom">
+    <div class="wrap">
+      <span>© 2026 Freshway Cleaning. All rights reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.body.classList.remove('no-js');
+  var header=document.querySelector('.site-header');
+  var onScroll=function(){header.classList.toggle('scrolled',window.scrollY>20);};
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var btn=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
+  var setNav=function(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);btn.textContent=open?'Close':'Menu';};
+  btn.addEventListener('click',function(){setNav(!nav.classList.contains('open'));});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setNav(false);});});
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.2});
+    document.querySelectorAll('[data-reveal]').forEach(function(el){io.observe(el);});
+  }else{document.querySelectorAll('[data-reveal]').forEach(function(el){el.classList.add('in');});}
+
+  var sec=document.getElementById('services'),items=[].slice.call(sec.querySelectorAll('.svc-list li')),imgs=[].slice.call(sec.querySelectorAll('.stage img')),count=sec.querySelector('.stage-count');
+  var serviceNames=['Regular Cleaning','Maid Service','Deep Cleaning','Commercial Cleaning','Carpet Cleaning','Move-In-Out Cleaning'];
+  var current=0;
+  function show(i){
+    current=i;
+    items.forEach(function(li,j){var on=j===i;li.classList.toggle('on',on);li.querySelector('.svc-btn').setAttribute('aria-expanded',on);imgs[j].classList.toggle('on',on);});
+    sec.style.setProperty('--svc',items[i].dataset.color);sec.style.setProperty('--svc-ink',items[i].dataset.ink);
+    count.textContent=(i+1)+' / '+items.length;
+  }
+  items.forEach(function(li,i){li.querySelector('.svc-btn').addEventListener('click',function(){show(i);});});
+  sec.querySelector('.svc-cta').addEventListener('click',function(){document.getElementById('st').value=serviceNames[current];});
+
+  var dt=document.getElementById('dt');try{dt.min=new Date().toISOString().slice(0,10);}catch(e){}
+  var form=document.getElementById('quote-form'),status=document.getElementById('form-status');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var missing=[].slice.call(form.querySelectorAll('[required]')).filter(function(el){return !el.value.trim();});
+    if(missing.length){status.textContent='Please fill in: '+missing.map(function(el){return el.name;}).join(', ')+'.';missing[0].focus();return;}
+    var body=[].slice.call(form.elements).filter(function(el){return el.name;}).map(function(el){return el.name+': '+el.value;}).join('\n');
+    window.location.href='mailto:info@freshwaycleaning.ca?subject='+encodeURIComponent('Quote request: '+form.elements['Service type'].value)+'&body='+encodeURIComponent(body);
+    status.textContent='Your email app is opening with your quote request filled in. Press send there to reach us.';
+  });
+})();
+</script>
+</body>
+</html>

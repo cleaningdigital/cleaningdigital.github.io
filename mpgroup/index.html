@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MP Group | Janitorial and Building Maintenance in Edmonton, AB</title>
+<meta name="description" content="MP Group provides professional office cleaning and building maintenance in Edmonton, St. Albert, Sherwood Park and Spruce Grove. Available 24/7. Call 780-951-0486.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --navy:#0F3154;
+  --deep:#081A2E;
+  --ink:#0B1F35;
+  --amber:#FFB300;
+  --amber-2:#FFC94D;
+  --mist:#F2F5F8;
+  --line:#DCE3EA;
+  --muted:#52657A;
+  --white:#fff;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Figtree","Helvetica Neue",Arial,sans-serif;
+  --wrap:1280px;
+  --r-lg:28px;
+  --r-md:18px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--white)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+h1,h2,h3,h4{font-family:var(--head);font-weight:700;margin:0;line-height:1.02;letter-spacing:-.025em}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:200;background:var(--amber);padding:8px 14px}
+
+.btn{display:inline-flex;align-items:center;gap:12px;font:600 16px/1 var(--body);text-decoration:none;padding:17px 28px;border-radius:999px;border:0;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn .ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin:-8px -14px -8px 0;transition:transform .25s}
+.btn .ic svg{width:14px;height:14px}
+.btn:hover .ic{transform:rotate(-45deg)}
+.btn-amber{background:var(--amber);color:var(--deep)}
+.btn-amber .ic{background:var(--deep);color:var(--amber)}
+.btn-amber:hover{background:var(--amber-2)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy .ic{background:var(--amber);color:var(--deep)}
+.btn-navy:hover{background:var(--deep)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:92px}
+.logo{position:relative;display:block;height:56px;width:184px}
+.logo img{position:absolute;inset:0;height:56px;width:auto;transition:opacity .3s}
+.logo .lc{opacity:0}
+.nav{display:flex;align-items:center;gap:4px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav>a,.dd>button{font:600 15px/1 var(--body);color:#fff;text-decoration:none;padding:12px 18px;border-radius:999px;background:none;border:0;cursor:pointer;transition:background .2s,color .2s}
+.nav>a:hover,.dd>button:hover{background:rgba(255,255,255,.16)}
+.nav>a[aria-current]{background:#fff;color:var(--deep)}
+.dd{position:relative}
+.dd>button::after{content:"";display:inline-block;margin-left:8px;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-3px) rotate(45deg)}
+.dd-menu{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);background:#fff;border-radius:var(--r-md);padding:10px;min-width:300px;box-shadow:0 24px 60px -20px rgba(8,26,46,.45);display:none}
+.dd-menu::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.dd:hover .dd-menu,.dd.open .dd-menu,.dd:focus-within .dd-menu{display:block}
+.dd-menu a{display:block;padding:12px 16px;border-radius:12px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.dd-menu a:hover{background:var(--mist);color:var(--navy)}
+.hdr-cta{display:flex;align-items:center;gap:18px}
+.hdr-tel{color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;text-align:right}
+.hdr-tel small{display:block;font-weight:500;opacity:.75;font-size:12.5px}
+.hdr .btn{padding:14px 22px}
+.burger{display:none;width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.1);cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:2px;background:#fff;margin:4px auto;transition:background .3s}
+.hdr.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.hdr.solid .logo .lw{opacity:0}.hdr.solid .logo .lc{opacity:1}
+.hdr.solid .nav{background:var(--mist);border-color:var(--line)}
+.hdr.solid .nav>a,.hdr.solid .dd>button{color:var(--ink)}
+.hdr.solid .nav>a:hover,.hdr.solid .dd>button:hover{background:#fff}
+.hdr.solid .nav>a[aria-current]{background:var(--navy);color:#fff}
+.hdr.solid .hdr-tel{color:var(--ink)}
+.hdr.solid .burger{border-color:var(--line);background:var(--mist)}
+.hdr.solid .burger span{background:var(--navy)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--deep)}
+.hero-bg{position:absolute;inset:0;background:url('images/night-floor-care.jpg') center 40%/cover no-repeat;transform:scale(1.06);animation:settle 2.2s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(8,26,46,.92) 0%,rgba(8,26,46,.72) 42%,rgba(8,26,46,.15) 75%),
+  linear-gradient(0deg,rgba(8,26,46,.9) 0%,rgba(8,26,46,0) 40%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:150px;padding-bottom:40px}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;padding:8px 16px 8px 8px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.pill b{background:var(--amber);color:var(--deep);border-radius:999px;padding:4px 10px;font-size:13px}
+.hero h1{font-size:clamp(46px,7.4vw,112px);max-width:10.5em;margin:28px 0 26px;font-weight:700}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.hero h1 .ln>span{display:block;animation:lineUp 1.15s cubic-bezier(.2,.8,.2,1) both .35s}
+.hero h1 .am{color:var(--amber)}
+.hero h1 .am>span{animation-delay:.5s}
+.hero .lead{font-size:19px;max-width:33em;color:#D3DEEA;margin:0 0 36px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.facts{margin-top:72px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.2)}
+.facts div{padding:24px 24px 6px 0}
+.facts div+div{padding-left:24px;border-left:1px solid rgba(255,255,255,.2)}
+.facts b{display:block;font-family:var(--head);font-size:30px;font-weight:700;letter-spacing:-.02em;color:#fff;line-height:1.1}
+.facts span{font-size:14.5px;color:#A9BBCE}
+
+/* sectors marquee strip */
+.sectors{background:var(--amber);overflow:hidden;white-space:nowrap}
+.track{display:inline-flex;gap:0;animation:slide 38s linear infinite}
+.sectors:hover .track{animation-play-state:paused}
+.track a{display:inline-flex;align-items:center;gap:26px;padding:22px 26px;font-family:var(--head);font-weight:700;font-size:26px;color:var(--deep);text-decoration:none;letter-spacing:-.01em}
+.track a::after{content:"";width:12px;height:12px;background:var(--deep);border-radius:3px;transform:rotate(45deg)}
+.track a:hover{color:var(--navy);text-decoration:underline;text-underline-offset:5px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* about */
+.about{padding:130px 0 110px}
+.about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+.about-img{position:relative}
+.about-img img{width:100%;height:auto;aspect-ratio:4/4.6;object-fit:cover;object-position:center 70%;border-radius:var(--r-lg)}
+.since{position:absolute;right:-28px;bottom:42px;background:var(--navy);color:#fff;border-radius:var(--r-md);padding:24px 28px;box-shadow:0 30px 60px -25px rgba(8,26,46,.6)}
+.since b{display:block;font-family:var(--head);font-size:56px;line-height:1;color:var(--amber);letter-spacing:-.03em}
+.since span{font-size:14px;color:#C6D3E1}
+.kicker{display:inline-block;font-weight:600;font-size:15px;color:var(--navy);background:var(--mist);border-radius:999px;padding:7px 16px;margin-bottom:22px}
+.about h2{font-size:clamp(36px,4vw,58px);color:var(--deep);margin-bottom:24px}
+.about p{color:var(--muted);margin:0 0 18px}
+.about p.big{font-size:20px;color:var(--ink)}
+.miles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px 0 36px}
+.miles div{background:var(--mist);border-radius:var(--r-md);padding:20px 18px}
+.miles b{display:block;font-family:var(--head);font-size:28px;color:var(--navy);line-height:1.1;letter-spacing:-.02em}
+.miles span{font-size:14px;color:var(--muted);line-height:1.4;display:block;margin-top:6px}
+
+/* services bento */
+.svc{padding:40px 0 130px}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px;flex-wrap:wrap}
+.svc-head h2{font-size:clamp(40px,5vw,72px);color:var(--deep)}
+.svc-head p{max-width:30em;color:var(--muted);margin:0}
+.bento{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:18px}
+.tile{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:330px;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,26,46,0) 30%,rgba(8,26,46,.88) 100%)}
+.tile:hover img{transform:scale(1.05)}
+.tile .in{padding:34px}
+.tile h3{font-size:34px;margin-bottom:10px}
+.tile p{margin:0;color:#D7E1EC;max-width:30em;font-size:16px}
+.tile .go{position:absolute;top:24px;right:24px;width:54px;height:54px;border-radius:50%;background:#fff;color:var(--deep);display:grid;place-items:center;transition:background .25s,transform .25s}
+.tile .go svg{width:18px;height:18px}
+.tile:hover .go{background:var(--amber);transform:rotate(-45deg)}
+.t-big{min-height:640px}
+.why{grid-column:1/-1;background:var(--navy);border-radius:var(--r-lg);padding:40px 44px;color:#fff;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:44px}
+.why h3{font-size:34px;color:#fff;white-space:nowrap}
+.why p{margin:0;color:#C6D3E1;max-width:44em}
+.bento-r{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+
+/* commitments */
+.commit{background:var(--deep);color:#fff;padding:130px 0;position:relative;overflow:hidden}
+.commit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.commit-l{position:sticky;top:130px}
+.commit h2{font-size:clamp(38px,4.4vw,64px);margin-bottom:30px}
+.commit-l img{border-radius:var(--r-lg);width:100%;height:auto;aspect-ratio:16/11;object-fit:cover;object-position:35% center}
+.promises{list-style:none;margin:0;padding:0}
+.promises li{padding:44px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.promises li:first-child{padding-top:8px}
+.promises .ico{width:62px;height:62px;border-radius:18px;background:rgba(255,179,0,.12);border:1px solid rgba(255,179,0,.35);display:grid;place-items:center;color:var(--amber);margin-bottom:24px}
+.promises .ico svg{width:28px;height:28px}
+.promises h3{font-size:32px;margin-bottom:14px}
+.promises p{color:#B8C7D7;margin:0}
+
+/* certs */
+.certs{padding:90px 0;background:var(--mist)}
+.certs .wrap{display:grid;grid-template-columns:.8fr 2fr;gap:60px;align-items:center}
+.certs h2{font-size:clamp(28px,2.8vw,40px);color:var(--deep)}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cgrid div{background:#fff;border-radius:var(--r-md);padding:22px 22px;border:1px solid var(--line)}
+.cgrid b{display:block;font-family:var(--head);font-size:26px;color:var(--navy);letter-spacing:-.02em}
+.cgrid span{font-size:14.5px;color:var(--muted)}
+
+/* quote */
+.quote{padding:110px 0 0}
+.qbox{position:relative;background:var(--amber);border-radius:36px;padding:70px 70px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;overflow:hidden;isolation:isolate}
+.qbox::after{content:"";position:absolute;right:-60px;top:-60px;width:360px;height:360px;border-radius:50%;border:56px solid rgba(15,49,84,.08);z-index:-1}
+.qbox h2{font-size:clamp(36px,4.4vw,62px);color:var(--deep)}
+.qbox p{margin:18px 0 0;font-size:19px;color:var(--deep);font-weight:500}
+.qside{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.qtel{font-family:var(--head);font-weight:800;font-size:clamp(34px,3.6vw,50px);color:var(--deep);text-decoration:none;letter-spacing:-.02em;line-height:1}
+.qtel small{display:block;font-family:var(--body);font-size:15px;font-weight:600;letter-spacing:0;margin-bottom:8px}
+
+/* contact */
+.contact{padding:120px 0}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.contact h2{font-size:clamp(38px,4.2vw,60px);color:var(--deep);margin-bottom:18px}
+.contact .intro{color:var(--muted);margin:0 0 36px;max-width:28em}
+.cards{display:grid;gap:12px}
+.cards a,.cards div{display:flex;align-items:center;gap:18px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r-md);text-decoration:none;transition:border-color .2s,background .2s}
+.cards a:hover{border-color:var(--navy);background:var(--mist)}
+.cards .ci{flex:none;width:48px;height:48px;border-radius:14px;background:var(--navy);color:var(--amber);display:grid;place-items:center}
+.cards .ci svg{width:20px;height:20px}
+.cards small{display:block;color:var(--muted);font-size:13.5px}
+.cards strong{font-size:17px}
+form{background:var(--mist);border-radius:var(--r-lg);padding:44px}
+form h3{font-size:28px;color:var(--deep);margin-bottom:26px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{margin-bottom:16px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+input,textarea{width:100%;font:16px/1.4 var(--body);padding:15px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(15,49,84,.1)}
+textarea{min-height:150px;resize:vertical}
+
+/* footer */
+.foot{background:var(--deep);color:#A9BBCE;font-size:15px;padding-bottom:env(safe-area-inset-bottom,0px);margin-top:0}
+.foot .top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:48px;padding:84px 0 60px}
+.foot img{height:62px;width:auto;margin-bottom:20px}
+.foot h4{font-family:var(--body);font-size:15px;color:#fff;font-weight:700;margin:0 0 18px;letter-spacing:0}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.foot a{text-decoration:none;color:#D4DEE9}
+.foot a:hover{color:var(--amber)}
+.foot .bot{border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 0 28px;font-size:14px}
+.foot .bot a{color:var(--amber)}
+
+.mbar{display:none}
+
+@media (max-width:1180px){
+  .hdr-tel{display:none}
+  .bento{grid-template-columns:1fr}
+  .t-big{min-height:460px}
+  .why{grid-template-columns:1fr;gap:20px}
+  .about .wrap,.commit .wrap,.contact .wrap,.certs .wrap,.qbox{grid-template-columns:1fr;gap:50px}
+  .commit-l{position:static}
+  .since{right:20px}
+  .foot .top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:960px){
+  .nav,.hdr .btn{display:none}
+  .burger{display:block}
+  .hdr.open{background:#fff}
+  .hdr.open .logo .lw{opacity:0}.hdr.open .logo .lc{opacity:1}
+  .hdr.open .burger span{background:var(--navy)}
+  .hdr.open .nav{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:calc(92px + env(safe-area-inset-top,0px));left:16px;right:16px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:10px;box-shadow:0 30px 60px -20px rgba(8,26,46,.4);max-height:calc(100vh - 120px);overflow:auto}
+  .hdr.open .nav>a,.hdr.open .dd>button{color:var(--ink);text-align:left;width:100%;padding:16px}
+  .hdr.open .nav>a[aria-current]{background:var(--navy);color:#fff}
+  .hdr.open .dd-menu{position:static;transform:none;display:block;box-shadow:none;background:var(--mist);min-width:0}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){padding-left:0;border-left:0}
+  .facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.2)}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--deep);border-radius:999px;padding:6px;box-shadow:0 18px 40px -12px rgba(8,26,46,.6)}
+  .mbar a{text-align:center;padding:14px;font-weight:700;text-decoration:none;color:#fff;border-radius:999px;font-size:15px}
+  .mbar a+a{background:var(--amber);color:var(--deep)}
+  body{padding-bottom:84px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hdr .wrap{height:78px}
+  .hdr.open .nav{top:calc(78px + env(safe-area-inset-top,0px))}
+  .logo,.logo img{height:46px}.logo{width:152px}
+  .hero .wrap{padding-top:120px}
+  .facts b{font-size:24px}
+  .facts div{padding-right:12px}
+  .facts div+div{padding-left:12px}
+  .facts div:nth-child(3){padding-left:0}
+  .track a{font-size:20px;padding:18px 18px;gap:18px}
+  .about{padding:90px 0 80px}
+  .since{right:12px;bottom:12px;padding:16px 20px}.since b{font-size:40px}
+  .miles{grid-template-columns:1fr}
+  .tile .in{padding:24px}.tile h3{font-size:28px}
+  .why{padding:32px 26px}.why h3{white-space:normal}
+  .cgrid{grid-template-columns:1fr 1fr}
+  .qbox{padding:44px 26px;border-radius:28px}
+  .f2{grid-template-columns:1fr}
+  form{padding:28px 20px}
+  .foot .top{grid-template-columns:1fr}
+  .commit,.contact{padding:90px 0}
+  .hero{min-height:0}
+  .hero-bg{background-image:url('images/hero-mobile.jpg');background-position:center 62%;bottom:auto;height:66vh;height:66svh}
+  .hero::after{background:linear-gradient(180deg,rgba(8,26,46,.5) 0,rgba(8,26,46,.05) 16vh,rgba(8,26,46,.25) 40vh,rgba(8,26,46,.92) 58vh,#081A2E 66vh)}
+  .hero .wrap{padding-top:46vh;padding-top:46svh}
+}
+/* ===== motion ===== */
+#prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);z-index:90;pointer-events:none}
+@keyframes lineUp{from{transform:translateY(110%)}to{transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.intro{animation:fadeUp 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.hdr{animation:fadeDown .9s cubic-bezier(.2,.8,.2,1) backwards .1s;transition:background .3s,box-shadow .3s,transform .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-30px)}to{opacity:1;transform:none}}
+.hdr.hide{transform:translateY(-110%)}
+.hero-bg{will-change:transform,translate}
+.pill b{animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,179,0,.7)}70%{box-shadow:0 0 0 12px rgba(255,179,0,0)}100%{box-shadow:0 0 0 0 rgba(255,179,0,0)}}
+.hdr-tel small::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#3DDC84;margin-right:6px;vertical-align:1px;animation:pulseG 2s ease-out infinite}
+@keyframes pulseG{0%{box-shadow:0 0 0 0 rgba(61,220,132,.7)}70%{box-shadow:0 0 0 8px rgba(61,220,132,0)}100%{box-shadow:none}}
+.scroll-cue{position:absolute;right:32px;bottom:44px;z-index:3;width:28px;height:46px;border:2px solid rgba(255,255,255,.5);border-radius:20px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:9px;margin-left:-2px;border-radius:4px;background:var(--amber);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}80%{opacity:0;transform:translateY(16px)}100%{opacity:0}}
+
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{transform:translateY(-2px)}
+
+/* scroll reveals */
+.js .rv{opacity:0;translate:0 46px;transition:opacity 1s cubic-bezier(.2,.8,.2,1),translate 1s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;translate:0 0}
+.js .rv-l{opacity:0;translate:-60px 0;transition:opacity 1s cubic-bezier(.2,.8,.2,1),translate 1s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv-l.in{opacity:1;translate:0 0}
+.num{font-style:normal}
+.js .rv-img img{clip-path:inset(100% 0 0 0);scale:1.25;transition:clip-path 1.4s cubic-bezier(.7,0,.2,1),scale 1.8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv-img.in img{clip-path:inset(0 0 0 0);scale:1}
+.js .rv-pop{opacity:0;scale:.92;transition:opacity .9s cubic-bezier(.2,.8,.2,1),scale 1.1s cubic-bezier(.2,.8,.2,1)}
+.js .rv-pop.in{opacity:1;scale:1}
+
+.since{animation:floaty 4.5s ease-in-out infinite alternate}
+@keyframes floaty{to{transform:translateY(-14px)}}
+.about-img .ph{border-radius:var(--r-lg);overflow:hidden}
+
+.tile{transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tile .in{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tile:hover .in{transform:translateY(-6px)}
+.tile img{will-change:transform,translate;scale:1.14}
+
+.promises{position:relative;padding-left:42px}
+.promises::before,.promises::after{content:"";position:absolute;left:30px;top:10px;bottom:0;width:2px;background:rgba(255,255,255,.12)}
+.promises::after{background:var(--amber);bottom:auto;height:calc(var(--p,0) * (100% - 10px))}
+.promises li{border-bottom-color:transparent;position:relative}
+.promises li::before{content:"";position:absolute;left:-17px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--deep);border:2px solid rgba(255,255,255,.3);transition:background .4s,border-color .4s,box-shadow .4s}
+.promises li:first-child::before{top:-2px}
+.promises li.in::before{background:var(--amber);border-color:var(--amber);box-shadow:0 0 0 6px rgba(255,179,0,.18)}
+.promises .ico{transition:background .5s,color .5s,transform .6s cubic-bezier(.3,1.6,.5,1)}
+.promises li.in .ico{background:var(--amber);color:var(--deep);transform:rotate(-8deg) scale(1.06)}
+
+.cgrid div{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.cgrid div:hover{transform:translateY(-6px);border-color:var(--amber);box-shadow:0 20px 40px -24px rgba(8,26,46,.35)}
+
+.qbox::before{content:"";position:absolute;right:20px;top:20px;width:260px;height:260px;border-radius:50%;border:2px dashed rgba(15,49,84,.3);animation:spin 40s linear infinite;z-index:-1}
+.qbox::after{animation:breathe 6s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{to{transform:scale(1.12)}}
+.qtel{background:linear-gradient(90deg,var(--deep) 0 40%,var(--navy) 50%,var(--deep) 60% 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+.qtel small{color:var(--deep);-webkit-text-fill-color:var(--deep)}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+
+.cards a{transition:border-color .2s,background .2s,transform .3s cubic-bezier(.2,.8,.2,1)}
+.cards a:hover{transform:translateX(6px)}
+.cards a:hover .ci{transform:rotate(-10deg)}
+.cards .ci{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+
+@media (max-width:960px){.scroll-cue{display:none}.promises{padding-left:34px}.promises::before,.promises::after{left:22px}}
+@media (prefers-reduced-motion:reduce){
+  .js .rv,.js .rv-l,.js .rv-pop{opacity:1;translate:none;scale:none}
+  .js .rv-img img{clip-path:none;scale:1}
+  .hero h1 .ln>span,.intro,.hdr{animation:none}
+  .qtel{color:var(--deep);background:none;-webkit-background-clip:border-box;background-clip:border-box}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .hero-bg{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="MP Group home">
+      <img class="lw" src="images/mp-group-logo-white.png" alt="MP Group" width="400" height="122">
+      <img class="lc" src="images/mp-group-logo.png" alt="" width="400" height="122">
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="http://www.mpgroup.ca/about-us.php">About Us</a>
+      <div class="dd" id="dd">
+        <button type="button" id="ddbtn" aria-expanded="false" aria-controls="dd-menu">Services</button>
+        <div class="dd-menu" id="dd-menu">
+          <a href="http://www.mpgroup.ca/arts.php">Arts, Sports and Entertainment</a>
+          <a href="http://www.mpgroup.ca/commercial.php">Commercial</a>
+          <a href="http://www.mpgroup.ca/public-sector.php">Municipal Buildings</a>
+          <a href="http://www.mpgroup.ca/special-services.php">Special Services</a>
+        </div>
+      </div>
+      <a href="http://www.mpgroup.ca/career.php">Careers</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="hdr-tel" href="tel:+17809510486"><small>24/7 emergency line</small>780-951-0486</a>
+      <a class="btn btn-amber" href="http://www.mpgroup.ca/request-a-quote.php">Request a quote</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <span class="scroll-cue" aria-hidden="true"></span>
+  <div class="hero-bg" role="img" aria-label="MP Group caretaker operating a floor scrubber in an office corridor at night"></div>
+  <div class="wrap">
+    <span class="pill intro" style="--d:.15s"><b>24/7</b>Edmonton janitorial and building maintenance</span>
+    <h1><span class="ln"><span>Committed to excellence.</span></span><span class="ln am"><span>Committed to you.</span></span></h1>
+    <p class="lead intro" style="--d:.75s">Our services are available every day of the year, including weekends and statutory holidays. With our 24/7 emergency line, you're covered anytime, day or night.</p>
+    <div class="ctas intro" style="--d:.9s">
+      <a class="btn btn-amber" href="http://www.mpgroup.ca/request-a-quote.php">Request a quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <a class="btn btn-ghost" href="tel:+17809510486">Call 1-780-951-0486</a>
+    </div>
+    <div class="facts intro" style="--d:1.1s">
+      <div><b>Since <i class="num" data-count="1994" data-from="1950">1994</i></b><span>Founded as a family business</span></div>
+      <div><b>24/7</b><span>Including statutory holidays</span></div>
+      <div><b><i class="num" data-count="20">20</i>+ years</b><span>Of experience you can trust</span></div>
+      <div><b>EcoLogo</b><span>Certified, non-toxic products</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="sectors" aria-label="Sectors we serve">
+  <div class="track">
+    <a href="http://www.mpgroup.ca/arts.php">Arts, Sports and Entertainment</a>
+    <a href="http://www.mpgroup.ca/commercial.php">Commercial</a>
+    <a href="http://www.mpgroup.ca/public-sector.php">Municipal Buildings</a>
+    <a href="http://www.mpgroup.ca/special-services.php">Special Services</a>
+    <a href="http://www.mpgroup.ca/green-promise.php">Our Green Promise</a>
+    <a href="http://www.mpgroup.ca/arts.php" aria-hidden="true" tabindex="-1">Arts, Sports and Entertainment</a>
+    <a href="http://www.mpgroup.ca/commercial.php" aria-hidden="true" tabindex="-1">Commercial</a>
+    <a href="http://www.mpgroup.ca/public-sector.php" aria-hidden="true" tabindex="-1">Municipal Buildings</a>
+    <a href="http://www.mpgroup.ca/special-services.php" aria-hidden="true" tabindex="-1">Special Services</a>
+    <a href="http://www.mpgroup.ca/green-promise.php" aria-hidden="true" tabindex="-1">Our Green Promise</a>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-img">
+      <div class="ph"><img src="images/about-team.jpg" alt="MP Group caretaking team in navy uniforms standing in an office lobby" width="850" height="1024"></div>
+      <div class="since"><b>1994</b><span>Family owned and Alberta incorporated</span></div>
+    </div>
+    <div>
+      <span class="kicker">Who we are</span>
+      <h2>A family business that grew by doing the job right.</h2>
+      <p class="big">MP Group was founded as a family business in 1994 and incorporated in Alberta in 2003. Our rapid growth comes from excellent caretaking services, a good reputation and quick response to emergencies.</p>
+      <p>Our success would not be possible without qualified, well trained personnel. Our commitment to health and safety through ACSA membership contributes to high employee retention, and ISSA membership helps us equip our team with leading edge technologies, techniques and processes.</p>
+      <div class="miles">
+        <div><b><i class="num" data-count="2003" data-from="1980">2003</i></b><span>Incorporated in Alberta</span></div>
+        <div><b><i class="num" data-count="15">15</i>+ yrs</b><span>Some employees have been with us this long</span></div>
+        <div><b>WHMIS</b><span>Safe work practices at all times</span></div>
+      </div>
+      <a class="btn btn-navy" href="http://www.mpgroup.ca/about-us.php">Learn more about us <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2>Services</h2>
+      <p>MP Group has the tools, skills and experience to meet your needs, from recreational facilities and municipal buildings to the public sector and commercial buildings.</p>
+    </div>
+    <div class="bento">
+      <a class="tile t-big" href="http://www.mpgroup.ca/arts.php">
+        <img src="images/arena-janitorial.jpg" alt="MP Group caretaker dust mopping a recreation centre concourse beside an ice rink" loading="lazy" width="1200" height="752">
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        <div class="in"><h3>General Janitorial</h3><p>Our services include, but are not limited to, recreational facilities, municipal buildings, the public sector and commercial buildings.</p></div>
+      </a>
+      <div class="bento-r">
+        <a class="tile" href="http://www.mpgroup.ca/special-services.php">
+          <img src="images/atrium-high-dusting.jpg" alt="Caretaker high dusting tall atrium windows with an extension pole" loading="lazy" width="1200" height="752">
+          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <div class="in"><h3>Special Services</h3><p>From high dusting and window cleaning to snow removal, we are constantly adding services to best fit all your facility needs.</p></div>
+        </a>
+        <a class="tile" href="http://www.mpgroup.ca/green-promise.php">
+          <img src="images/green-janitorial-cart.jpg" alt="Janitorial cart stocked with green cleaning products and microfibre cloths" loading="lazy" width="1200" height="752">
+          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+          <div class="in"><h3>Our Green Promise</h3><p>We use only non-toxic EcoLogo certified products, hand selected for sustainability and performance.</p></div>
+        </a>
+      </div>
+      <div class="why">
+        <h3>Why choose us</h3>
+        <p>We are committed to excellence and backed by over 20 years of experience. Our friendly, well trained staff are thorough, and with our 24/7 availability you are in good hands.</p>
+        <a class="btn btn-amber" href="http://www.mpgroup.ca/request-a-quote.php">Get a free quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="commit" aria-labelledby="commit-h">
+  <div class="wrap">
+    <div class="commit-l">
+      <h2 id="commit-h">What every client can count on.</h2>
+      <img src="images/green-products.jpg" alt="Eco-friendly cleaning spray bottles and microfibre cloths beside a plant" loading="lazy" width="1376" height="640">
+    </div>
+    <ul class="promises">
+      <li>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9L12 3z"/></svg></div>
+        <h3>Committed to excellence</h3>
+        <p>We are committed to delivering the highest standard of service in all our work. From our Green Promise, to our CIMS and CIMS-GB certified management standards, and our COR certified safety standard, we meet or exceed industry standards in all areas.</p>
+      </li>
+      <li>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Committed to you</h3>
+        <p>Our services are available every day of the year, including weekends and statutory holidays. We are always looking for ways to increase our value to you, and our 24/7 emergency line has you covered anytime, day or night.</p>
+      </li>
+      <li>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg></div>
+        <h3>Our Green Promise</h3>
+        <p>We are proud to use only non-toxic EcoLogo certified products that meet or exceed industry standards. All of our products are hand selected based on sustainability and performance.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="certs" aria-labelledby="certs-h">
+  <div class="wrap">
+    <h2 id="certs-h">Certified standards we meet or exceed.</h2>
+    <div class="cgrid">
+      <div><b>CIMS</b><span>Certified management standard</span></div>
+      <div><b>CIMS-GB</b><span>Green building certified</span></div>
+      <div><b>COR</b><span>Certified safety standard</span></div>
+      <div><b>ACSA</b><span>Health and safety member</span></div>
+      <div><b>ISSA</b><span>World cleaning industry association</span></div>
+      <div><b>EcoLogo</b><span>Certified cleaning products</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <div class="qbox">
+      <div>
+        <h2>We provide scheduled cleaning services.</h2>
+        <p>Tell us about your facility and get a free quote.</p>
+      </div>
+      <div class="qside">
+        <a class="qtel" href="tel:+17809510486"><small>Get a free quote</small>1-780-951-0486</a>
+        <a class="btn btn-navy" href="http://www.mpgroup.ca/request-a-quote.php">Request a quote <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Keep in touch</span>
+      <h2>Let's talk about your building.</h2>
+      <p class="intro">Your questions and feedback are important to us. We are committed to getting back to you within 24 hours.</p>
+      <div class="cards">
+        <a href="tel:+17809510486"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span><span><small>Call us</small><strong>780-951-0486</strong></span></a>
+        <a href="tel:+17804450935"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span><span><small>Office line</small><strong>780-445-0935</strong></span></a>
+        <a href="mailto:office@mpgroup.ca"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Email</small><strong>office@mpgroup.ca</strong></span></a>
+        <div><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Office hours</small><strong>Mon to Fri, 09:00 to 17:00</strong></span></div>
+      </div>
+    </div>
+    <form action="#contact" method="post">
+      <h3>Send us a message</h3>
+      <div class="f2">
+        <div class="fld"><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="fld"><label for="m">Message</label><textarea id="m" name="message" required></textarea></div>
+      <button class="btn btn-navy" type="submit">Send message <span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <img src="images/mp-group-logo-white.png" alt="MP Group" width="400" height="122">
+        <p>Professional office cleaning and building maintenance in Edmonton, St. Albert, Sherwood Park and Spruce Grove.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="http://www.mpgroup.ca/about-us.php">About Us</a></li><li><a href="http://www.mpgroup.ca/career.php">Careers</a></li><li><a href="#contact">Contact Us</a></li><li><a href="http://www.mpgroup.ca/request-a-quote.php">Request a Quote</a></li></ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul><li><a href="http://www.mpgroup.ca/arts.php">Arts, Sports and Entertainment</a></li><li><a href="http://www.mpgroup.ca/commercial.php">Commercial</a></li><li><a href="http://www.mpgroup.ca/public-sector.php">Municipal Buildings</a></li><li><a href="http://www.mpgroup.ca/special-services.php">Special Services</a></li><li><a href="http://www.mpgroup.ca/green-promise.php">Our Green Promise</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+17809510486">780-951-0486</a></li><li><a href="tel:+17804450935">780-445-0935</a></li><li><a href="mailto:office@mpgroup.ca">office@mpgroup.ca</a></li><li>Mon to Fri, 09:00 to 17:00</li><li>24/7 emergency line</li></ul>
+      </div>
+    </div>
+    <div class="bot">
+      <span>© 2026 MP Group. All rights reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital</a></span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="tel:+17809510486">Call now</a>
+  <a href="http://www.mpgroup.ca/request-a-quote.php">Request a quote</a>
+</nav>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr'),bg=document.getElementById('burger');
+  function onScroll(){hdr.classList.toggle('solid',window.scrollY>40);}
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  bg.addEventListener('click',function(){var o=hdr.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  var dd=document.getElementById('dd'),db=document.getElementById('ddbtn');
+  db.addEventListener('click',function(){var o=dd.classList.toggle('open');db.setAttribute('aria-expanded',o);});
+  document.addEventListener('click',function(e){if(!dd.contains(e.target)){dd.classList.remove('open');db.setAttribute('aria-expanded','false');}});
+  document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){hdr.classList.remove('open');bg.setAttribute('aria-expanded','false');});});
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr=document.getElementById('hdr'),prog=document.getElementById('prog'),heroBg=document.querySelector('.hero-bg');
+  var promises=document.querySelector('.promises'),lastY=0,ticking=false;
+  function frame(){
+    var y=window.scrollY,dh=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(dh>0?y/dh:0)+')';
+    if(!hdr.classList.contains('open')){
+      if(y>lastY&&y>400)hdr.classList.add('hide');else hdr.classList.remove('hide');
+    }
+    lastY=y;
+    if(!reduce){
+      if(y<innerHeight*1.2&&heroBg)heroBg.style.translate='0 '+(y*.35)+'px';
+      document.querySelectorAll('.tile img').forEach(function(im){
+        var r=im.parentNode.getBoundingClientRect();
+        if(r.bottom>0&&r.top<innerHeight){var c=(r.top+r.height/2-innerHeight/2)/innerHeight;im.style.translate='0 '+(c*-40)+'px';}
+      });
+    }
+    if(promises){var r=promises.getBoundingClientRect(),p=(innerHeight*.6-r.top)/r.height;promises.style.setProperty('--p',Math.max(0,Math.min(1,p)));}
+    ticking=false;
+  }
+  addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(frame);ticking=true;}},{passive:true});
+  frame();
+
+  /* reveal setup */
+  var map=[
+    ['.sectors','rv-pop'],
+    ['.about .kicker, .about h2, .about p, .about .btn','rv',.08],
+    ['.about-img .ph','rv-img'],['.since','rv-pop'],
+    ['.miles div','rv',.1],
+    ['.svc-head h2','rv-l'],['.svc-head p','rv'],
+    ['.bento .tile','rv',.12],['.why','rv'],
+    ['.commit h2','rv-l'],['.commit-l .cimg','rv-img'],['.promises li','rv',.05],
+    ['.certs h2','rv-l'],['.cgrid div','rv',.07],
+    ['.qbox','rv-pop'],
+    ['.contact .kicker, .contact h2, .contact .intro','rv',.08],['.cards > *','rv-l',.08],['.contact form','rv'],
+    ['.foot .top > div','rv',.08]
+  ];
+  var ci=document.querySelector('.commit-l img');
+  if(ci){var w=document.createElement('div');w.className='cimg';w.style.borderRadius='var(--r-lg)';w.style.overflow='hidden';ci.parentNode.insertBefore(w,ci);w.appendChild(ci);}
+  if(reduce||!('IntersectionObserver' in window)){document.querySelectorAll('.promises li').forEach(function(l){l.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+  map.forEach(function(m){
+    document.querySelectorAll(m[0]).forEach(function(el,i){
+      el.classList.add(m[1]);
+      if(m[2])el.style.setProperty('--d',(i*m[2])+'s');
+      io.observe(el);
+    });
+  });
+  var pio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in');});},{rootMargin:'0px 0px -45% 0px'});
+  document.querySelectorAll('.promises li').forEach(function(l){pio.observe(l)});
+
+  /* count up */
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;cio.unobserve(e.target);
+    var el=e.target,to=+el.dataset.count,from=+(el.dataset.from||0),t0=null,dur=1800;
+    function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),ease=1-Math.pow(1-k,4);el.textContent=Math.round(from+(to-from)*ease);if(k<1)requestAnimationFrame(step);}
+    setTimeout(function(){requestAnimationFrame(step)},el.closest('.hero')?1100:0);
+  });},{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(function(el){el.textContent=el.dataset.from||0;cio.observe(el);});
+
+  /* tilt on tiles (desktop) */
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+    document.querySelectorAll('.tile').forEach(function(t){
+      t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform='perspective(1000px) rotateY('+(x*6)+'deg) rotateX('+(-y*6)+'deg)';});
+      t.addEventListener('mouseleave',function(){t.style.transform='';});
+    });
+    document.querySelectorAll('.btn').forEach(function(b){
+      b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.15)+'px '+((e.clientY-r.top-r.height/2)*.25)+'px';});
+      b.addEventListener('mouseleave',function(){b.style.translate='';});
+    });
+  }
+})();
+</script>
+</body>
+</html>
