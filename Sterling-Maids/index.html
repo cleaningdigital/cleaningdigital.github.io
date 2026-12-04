@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sterling Maids | Home Cleaning Service in Calgary, Airdrie &amp; Chestermere</title>
+<meta name="description" content="Sterling Maids is a home cleaning service in Calgary, Airdrie and Chestermere. Weekly, bi-weekly and monthly recurring cleaning, deep cleaning, move-in/out cleaning and custom cleaning plans.">
+<link rel="icon" href="images/sterling-maids-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12151c;
+  --ink-2:#1b202a;
+  --ink-3:#262c38;
+  --paper:#f3f1ec;
+  --paper-2:#e7e4dd;
+  --silver:#b9bdc4;
+  --silver-hi:#e9ebee;
+  --silver-lo:#8a8f98;
+  --gold:#c6a64b;
+  --gold-deep:#a8872f;
+  --text:#22262e;
+  --muted:#5d636d;
+  --line:rgba(18,21,28,.14);
+  --line-d:rgba(233,235,238,.16);
+  --serif:"DM Serif Display",Georgia,serif;
+  --sans:"Manrope",system-ui,sans-serif;
+  --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.silver-text{background:linear-gradient(100deg,#8d929b 0%,#f4f5f7 28%,#a9aeb6 48%,#eef0f2 70%,#9a9fa8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding:15px 26px;border-radius:2px;transition:.25s;cursor:pointer;border:0;font-family:var(--sans)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#d8b85c}
+.btn-line{border:1px solid var(--line-d);color:var(--silver-hi)}
+.btn-line:hover{border-color:var(--silver);background:rgba(255,255,255,.05)}
+.btn svg{width:16px;height:16px}
+
+/* ===== top bar + header ===== */
+.topbar{background:#0c0e13;color:var(--silver);font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:40px;gap:16px}
+.topbar a:hover{color:#fff}
+.topbar .tb-left{display:flex;gap:26px}
+.topbar span b{color:var(--silver-hi);font-weight:500}
+header.site{position:sticky;top:0;z-index:50;background:rgba(18,21,28,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-d)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.logo img{height:58px;width:auto}
+nav.main{display:flex;gap:34px;align-items:center}
+nav.main a{color:var(--silver);font-size:15px;font-weight:500;position:relative}
+nav.main a:hover{color:#fff}
+nav.main .has-dd{position:relative}
+nav.main .dd{position:absolute;top:100%;left:-18px;padding-top:22px;opacity:0;visibility:hidden;transition:.2s}
+nav.main .has-dd:hover .dd{opacity:1;visibility:visible}
+nav.main .dd div{background:var(--ink-2);border:1px solid var(--line-d);min-width:250px;padding:10px 0}
+nav.main .dd a{display:block;padding:9px 20px;font-size:14px}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer}
+.mobile-nav{display:none}
+
+/* ===== hero ===== */
+.hero{background:var(--ink);color:var(--silver-hi);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),
+  radial-gradient(900px 500px at 85% 20%,rgba(185,189,196,.10),transparent 60%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center;padding-top:80px;padding-bottom:96px;position:relative}
+.hero .eyebrow{color:var(--gold);display:flex;align-items:center;gap:14px}
+.hero .eyebrow::before{content:"";width:38px;height:1px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,82px);line-height:1.02;letter-spacing:-.01em;margin:26px 0 28px}
+.hero h1 em{font-style:italic}
+.hero p.lead{font-size:19px;color:var(--silver);max-width:500px}
+.hero .ctas{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.hero .facts{display:flex;gap:0;margin-top:56px;border-top:1px solid var(--line-d)}
+.hero .facts div{padding:20px 28px 0 0;margin-right:28px;border-right:1px solid var(--line-d);font-size:14px;color:var(--silver)}
+.hero .facts div:last-child{border:0}
+.hero .facts b{display:block;font-family:var(--serif);font-size:24px;font-weight:400;color:#fff;line-height:1.2}
+.hero-visual{position:relative;justify-self:end;width:100%;max-width:470px}
+.hero-visual .frame{position:relative;aspect-ratio:3/4;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.03)}
+.hero-visual::after{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid rgba(185,189,196,.35);z-index:-1;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
+.stamp{position:absolute;left:-74px;bottom:56px;width:150px;height:150px;border-radius:50%;background:var(--ink);display:grid;place-items:center;border:1px solid rgba(198,166,75,.5)}
+.stamp svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
+.stamp .core{font-family:var(--serif);font-style:italic;font-size:15px;line-height:1.1;text-align:center;color:var(--gold)}
+.stamp .core b{display:block;font-size:36px;font-style:normal;font-weight:400;color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+.voucher-tag{position:absolute;right:-14px;top:36px;background:var(--gold);color:var(--ink);padding:12px 18px;font-weight:700;font-size:14px;line-height:1.25;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.voucher-tag small{display:block;font-weight:500;font-size:12px}
+
+/* ===== rhythm (recurring) ===== */
+.rhythm{padding:120px 0 110px}
+.rhythm .head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+.rhythm .eyebrow{color:var(--gold-deep)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.4vw,60px);line-height:1.04;letter-spacing:-.015em;color:var(--ink)}
+.h2 em{font-style:italic}
+.rhythm .head p{color:var(--muted);max-width:470px}
+.rhythm-board{display:grid;grid-template-columns:330px 1fr;border:1px solid var(--line);background:#fbfaf7}
+.freq-tabs{border-right:1px solid var(--line)}
+.freq-tabs button{display:flex;width:100%;text-align:left;justify-content:space-between;align-items:center;padding:30px 32px;border:0;border-bottom:1px solid var(--line);background:none;font-family:var(--serif);font-size:30px;color:var(--muted);cursor:pointer;transition:.25s}
+.freq-tabs button:last-child{border-bottom:0}
+.freq-tabs button span{font-family:var(--sans);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.freq-tabs button.on{background:var(--ink);color:#fff}
+.freq-tabs button.on span{color:var(--gold)}
+.freq-view{padding:40px 48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.cal .dow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-lo);text-align:center;padding-bottom:4px}
+.cal i{aspect-ratio:1;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:12px;color:var(--silver-lo);transition:.35s}
+.cal i.visit{background:var(--ink);border-color:var(--ink);color:var(--gold);font-weight:700}
+.freq-copy .big{font-family:var(--serif);font-size:84px;line-height:1;color:var(--ink)}
+.freq-copy .big small{font-size:20px;font-style:italic;color:var(--muted);margin-left:8px}
+.freq-copy h3{font-size:20px;margin:14px 0 10px;color:var(--ink)}
+.freq-copy p{color:var(--muted);font-size:16px}
+.freq-copy a{display:inline-block;margin-top:22px;font-weight:600;color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:3px}
+
+/* ===== services: expanding panels ===== */
+.services{background:var(--ink);color:var(--silver-hi);padding:120px 0}
+.services .top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px}
+.services .h2{color:#fff}
+.services .eyebrow{color:var(--gold)}
+.services .top p{max-width:380px;color:var(--silver)}
+.panels{display:flex;gap:10px;height:580px}
+.panel{position:relative;flex:1;min-width:0;overflow:hidden;cursor:pointer;transition:flex .7s cubic-bezier(.2,.7,.2,1);background:var(--ink-2)}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.55);transition:filter .7s, transform 1.4s}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,14,19,.15) 30%,rgba(12,14,19,.88));pointer-events:none}
+.panel .num{position:absolute;top:24px;left:22px;z-index:2;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--gold)}
+.panel .vlabel{position:absolute;z-index:2;left:50%;bottom:30px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font-family:var(--serif);font-size:26px;color:#fff;white-space:nowrap;transition:opacity .3s}
+.panel .body{position:absolute;z-index:2;left:36px;right:36px;bottom:36px;opacity:0;transform:translateY(24px);transition:opacity .4s, transform .5s;pointer-events:none}
+.panel .body h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3vw,42px);line-height:1.08;color:#fff}
+.panel .body p{color:var(--silver-hi);font-size:16px;max-width:430px;margin:12px 0 18px}
+.panel .body a{font-weight:600;font-size:14px;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:3px;pointer-events:auto}
+.panel.on{flex:4.4}
+.panel.on img{filter:none;transform:scale(1.03)}
+.panel.on .vlabel{opacity:0}
+.panel.on .body{opacity:1;transform:none;transition-delay:.25s}
+
+/* ===== local ===== */
+.local{background:var(--paper);padding-bottom:120px}
+.local-band{position:relative;height:540px;overflow:hidden}
+.local-band img{width:100%;height:100%;object-fit:cover}
+.local-band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,21,28,.05),rgba(18,21,28,.45))}
+.local-band .yyc{position:absolute;right:28px;top:26px;z-index:1;color:#fff;font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.local-card{position:relative;z-index:2;margin-top:-240px;display:grid;grid-template-columns:1.3fr .7fr;box-shadow:0 30px 70px rgba(18,21,28,.22)}
+.local-copy{background:var(--ink);color:var(--silver);padding:64px 60px}
+.local-copy .eyebrow{color:var(--gold)}
+.local-copy blockquote{font-family:var(--serif);font-size:clamp(36px,4.2vw,62px);line-height:1.04;color:#fff;margin:20px 0 24px}
+.local-copy blockquote em{color:var(--gold)}
+.local-copy p{max-width:520px}
+.local-team{position:relative;min-height:360px}
+.local-team img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.local-team span{position:absolute;left:0;bottom:0;background:var(--gold);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:10px 16px}
+.area-row{display:grid;grid-template-columns:repeat(3,1fr);margin-top:70px;border-top:1px solid var(--line)}
+.area{padding:34px 30px 10px 0;border-right:1px solid var(--line);margin-right:30px}
+.area:last-child{border-right:0;margin-right:0}
+.area .n{font-family:var(--serif);font-style:italic;color:var(--gold-deep);font-size:18px}
+.area h3{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4vw,56px);line-height:1.1;color:var(--ink);margin:6px 0 8px}
+.area p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.area a{font-weight:600;font-size:14px;color:var(--ink);border-bottom:2px solid var(--gold);padding-bottom:2px}
+
+/* ===== reviews ===== */
+.reviews{background:var(--gold);color:var(--ink);padding:100px 0;position:relative;overflow:hidden}
+.reviews::before{content:"";position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70' viewBox='0 0 24 24'%3E%3Cpath fill='%2312151c' transform='translate(6 6) scale(.5)' d='m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z'/%3E%3C/svg%3E")}
+.rev-grid{position:relative;display:grid;grid-template-columns:auto 1.4fr auto;gap:64px;align-items:center}
+.rev-score{text-align:center}
+.rev-score b{display:block;font-family:var(--serif);font-weight:400;font-size:200px;line-height:.85;color:var(--ink)}
+.rev-score .stars{justify-content:center;margin:14px 0 8px}
+.stars{display:flex;gap:4px}
+.stars svg{width:22px;height:22px;fill:var(--ink)}
+.rev-score small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.rev-copy .eyebrow{color:var(--ink);opacity:.75}
+.rev-copy h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.8vw,54px);line-height:1.05;margin:14px 0 16px}
+.rev-copy p{max-width:460px;color:#2d2a20}
+.rev-copy .acts{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:#000}
+.btn-oink{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-oink:hover{background:rgba(18,21,28,.08)}
+.rev-badge{position:relative;width:230px;height:230px;display:grid;place-items:center}
+.rev-badge img{width:156px;height:156px;border-radius:50%;object-fit:contain;padding:18px;background:#000;border:3px solid var(--ink)}
+.rev-badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 30s linear infinite}
+
+/* ===== book ===== */
+.book{padding:120px 0;background:var(--paper)}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;box-shadow:0 30px 80px rgba(18,21,28,.12)}
+.book-side{background:var(--ink-2);color:var(--silver-hi);padding:56px 48px;position:relative;overflow:hidden}
+.book-side::before{content:"";position:absolute;inset:0;background:url(images/calgary-peace-bridge.webp) center/cover;opacity:.14}
+.book-side>*{position:relative}
+.book-side .eyebrow{color:var(--gold)}
+.book-side h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1.04;color:#fff;margin:18px 0 18px}
+.book-side h2 .v{color:var(--gold);font-style:italic}
+.book-side p{color:var(--silver)}
+.contact-rows{margin-top:40px;border-top:1px solid var(--line-d)}
+.contact-rows a,.contact-rows div{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line-d);font-size:15px;color:var(--silver-hi)}
+.contact-rows svg{width:20px;height:20px;color:var(--gold);margin-top:2px}
+.contact-rows small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-lo)}
+.contact-rows a:hover{color:#fff}
+form.bk{background:#fff;padding:56px 52px}
+form.bk h3{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--ink);margin-bottom:6px}
+form.bk .sub{color:var(--muted);font-size:15px;margin-bottom:30px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fld{margin-bottom:18px}
+.fld label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink);margin-bottom:8px}
+.fld input,.fld select{width:100%;border:0;border-bottom:1px solid #c9ccd2;padding:10px 0 12px;font:inherit;font-size:16px;background:transparent;color:var(--text);border-radius:0;outline:none;transition:border-color .2s}
+.fld input:focus,.fld select:focus{border-color:var(--gold-deep)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills label{margin:0}
+.pills input{display:none}
+.pills span{display:inline-block;padding:9px 16px;border:1px solid #d4d6db;font-size:14px;cursor:pointer;transition:.2s;text-transform:none;letter-spacing:0;font-weight:500}
+.pills input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:12.5px;color:var(--muted);line-height:1.5;margin:10px 0}
+.consent input{margin-top:3px;accent-color:var(--ink)}
+.consent a{text-decoration:underline}
+form.bk .btn{width:100%;justify-content:center;margin-top:18px;padding:18px}
+
+/* ===== footer ===== */
+footer{background:#0c0e13;color:var(--silver);padding:90px 0 0;font-size:15px}
+.ft-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:64px;border-bottom:1px solid var(--line-d)}
+.ft-top img{height:74px;margin-bottom:20px}
+.ft-top p{color:var(--silver-lo);max-width:290px}
+.ft-top h4{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;font-weight:600}
+.ft-top li{list-style:none;margin-bottom:11px}
+.ft-top a:hover{color:#fff}
+.ft-big{font-family:var(--serif);font-style:italic;font-size:clamp(46px,9vw,140px);line-height:1;padding:40px 0 10px;white-space:nowrap;text-align:center;letter-spacing:-.02em}
+.ft-bottom{display:flex;justify-content:space-between;gap:20px;padding:24px 0 30px;font-size:13px;color:var(--silver-lo);border-top:1px solid var(--line-d);flex-wrap:wrap}
+.ft-bottom a{color:var(--silver-hi)}
+.ft-bottom a:hover{color:var(--gold)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease, transform .9s ease}
+.rv.in{opacity:1;transform:none}
+
+/* ===== responsive ===== */
+@media (max-width:1080px){
+  nav.main{display:none}
+  .menu-btn{display:block}
+  .header-cta{display:none}
+  .mobile-nav.open{display:block;background:var(--ink-2);border-top:1px solid var(--line-d);padding:10px 28px 24px}
+  .mobile-nav a{display:block;color:var(--silver-hi);padding:12px 0;border-bottom:1px solid var(--line-d)}
+  .hero .wrap{grid-template-columns:1fr;gap:70px}
+  .hero-visual{justify-self:center}
+  .rhythm .head{grid-template-columns:1fr;gap:20px}
+  .rhythm-board{grid-template-columns:1fr}
+  .freq-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-right:0;border-bottom:1px solid var(--line)}
+  .freq-tabs button{font-size:19px;flex-direction:column;align-items:flex-start;gap:6px;padding:22px 20px;border-bottom:0;border-right:1px solid var(--line)}
+  .freq-tabs button:last-child{border-right:0}
+  .services .top{flex-direction:column;align-items:flex-start}
+  .panels{flex-direction:column;height:auto}
+  .panel{flex:none;height:88px;transition:height .6s cubic-bezier(.2,.7,.2,1)}
+  .panel.on{flex:none;height:420px}
+  .panel .vlabel{writing-mode:horizontal-tb;transform:none;left:64px;bottom:auto;top:26px;font-size:22px}
+  .panel .num{top:30px}
+  .local-band{height:380px}
+  .local-card{grid-template-columns:1fr;margin-top:-140px}
+  .area-row{grid-template-columns:1fr}
+  .area{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding-right:0}
+  .rev-grid{grid-template-columns:1fr;gap:36px;text-align:left}
+  .rev-score{text-align:left}
+  .rev-score .stars{justify-content:flex-start}
+  .book-grid{grid-template-columns:1fr}
+  .ft-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .topbar .tb-left span:nth-child(2){display:none}
+  .topbar .tb-right{display:none}
+  .logo img{height:46px}
+  header.site .wrap{height:70px}
+  .hero .wrap{padding-top:54px;padding-bottom:70px}
+  .hero .facts{flex-wrap:wrap}
+  .hero .facts div{border:0;padding-right:0;margin-right:26px}
+  .stamp{left:-8px;bottom:-40px;width:116px;height:116px}
+  .stamp .core b{font-size:28px}
+  .voucher-tag{right:-6px}
+  .hero-visual::after{inset:14px -12px -14px 12px}
+  .rhythm,.services,.reviews,.book{padding:84px 0}
+  .local{padding-bottom:84px}
+  .freq-view{grid-template-columns:1fr;padding:28px 20px;gap:30px}
+  .freq-copy .big{font-size:64px}
+  .book-side,form.bk{padding:40px 24px}
+  .f2{grid-template-columns:1fr;gap:0}
+  .ft-top{grid-template-columns:1fr}
+  .local-copy{padding:44px 24px}
+  .rev-score b{font-size:150px}
+  .panel .body{left:22px;right:22px;bottom:24px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <span>Open <b>Mon to Sun, 8:00am to 9:00pm</b></span>
+      <span>Calgary · Airdrie · Chestermere</span>
+    </div>
+    <div class="tb-right"><a href="tel:+15873553590">(587) 355-3590</a></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#" class="logo" aria-label="Sterling Maids home"><img src="images/sterling-maids-logo.png" alt="Sterling Maids"></a>
+    <nav class="main">
+      <a href="#">Home</a>
+      <div class="has-dd"><a href="#services">Services ▾</a>
+        <div class="dd"><div>
+          <a href="#services">Recurring Cleaning</a>
+          <a href="#services">Deep Cleaning</a>
+          <a href="#services">Moving-Related Cleaning</a>
+          <a href="#services">General Housekeeping</a>
+          <a href="#services">Office &amp; Workplace Cleaning</a>
+        </div></div>
+      </div>
+      <div class="has-dd"><a href="#areas">Service Areas ▾</a>
+        <div class="dd"><div>
+          <a href="#areas">Calgary</a>
+          <a href="#areas">Airdrie</a>
+          <a href="#areas">Chestermere</a>
+        </div></div>
+      </div>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+    </nav>
+    <a href="#book" class="btn btn-gold header-cta">Book Online</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-nav">
+    <a href="#">Home</a><a href="#services">Services</a><a href="#areas">Service Areas</a><a href="#">About Us</a><a href="#">Careers</a><a href="#book">Book Online</a><a href="tel:+15873553590">Call (587) 355-3590</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Home Cleaning Service in Calgary</div>
+      <h1>A professionally <em class="silver-text">cleaned home,</em> on your schedule.</h1>
+      <p class="lead">Weekly, bi-weekly and monthly residential cleaning, plus deep cleans, move-in/out cleans and custom cleaning plans across Calgary, Airdrie and Chestermere.</p>
+      <div class="ctas">
+        <a href="#book" class="btn btn-gold">Book Online
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="tel:+15873553590" class="btn btn-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          (587) 355-3590</a>
+      </div>
+      <div class="facts">
+        <div><b>7 days</b>a week, 8am to 9pm</div>
+        <div><b>3 cities</b>Calgary, Airdrie, Chestermere</div>
+        <div><b>5 Star</b>experience</div>
+      </div>
+    </div>
+    <div class="hero-visual rv">
+      <div class="frame"><img src="images/living-room-bright.webp" alt="A bright, freshly cleaned living room"></div>
+      <div class="voucher-tag">$50 voucher<small>when you book online</small></div>
+      <div class="stamp" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 150 150"><defs><path id="c" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+          <text font-family="Manrope" font-size="10.5" letter-spacing="3.2" fill="#b9bdc4"><textPath href="#c">STERLING MAIDS · BIG CITY SERVICE · SMALL TOWN FEEL ·</textPath></text></svg>
+        <div class="core"><b>YYC</b>home cleaning</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RHYTHM / RECURRING -->
+<section class="rhythm" id="recurring">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <div class="eyebrow">Recurring Cleaning</div>
+        <h2 class="h2" style="margin-top:16px">Consistency <em>is key.</em></h2>
+      </div>
+      <p>Pick the rhythm that fits your home. Weekly, bi-weekly or monthly, your Sterling Maids team keeps the same standard every visit so the house stays the way you like it.</p>
+    </div>
+    <div class="rhythm-board rv">
+      <div class="freq-tabs" role="tablist">
+        <button class="on" data-f="weekly">Weekly <span>4 visits / mo</span></button>
+        <button data-f="biweekly">Bi-weekly <span>2 visits / mo</span></button>
+        <button data-f="monthly">Monthly <span>1 visit / mo</span></button>
+      </div>
+      <div class="freq-view">
+        <div class="cal" id="cal"></div>
+        <div class="freq-copy">
+          <div class="big" id="fBig">4<small>visits a month</small></div>
+          <h3 id="fTitle">Weekly cleaning</h3>
+          <p id="fText">For busy households, kids and pets. A clean home every single week without lifting a finger.</p>
+          <a href="#book" id="fLink">Book weekly cleaning</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="top rv">
+      <div>
+        <div class="eyebrow">Our Services</div>
+        <h2 class="h2" style="margin-top:16px">Every kind of clean,<br><em class="silver-text">one trusted team.</em></h2>
+      </div>
+      <p>From regular upkeep to the heavy-duty jobs, choose the service that fits and we'll take it from there.</p>
+    </div>
+    <div class="panels rv">
+        <article class="panel on">
+          <img src="images/living-room-bright.webp" alt="Recurring Cleaning by Sterling Maids" loading="lazy">
+          <span class="num">01</span>
+          <span class="vlabel">Recurring Cleaning</span>
+          <div class="body"><h3>Recurring Cleaning</h3><p>Standard cleaning on a weekly, bi-weekly or monthly schedule. Consistency is key.</p><a href="#book">Book this service &rarr;</a></div>
+        </article>
+        <article class="panel">
+          <img src="images/bathroom-clean.webp" alt="Deep Cleaning by Sterling Maids" loading="lazy">
+          <span class="num">02</span>
+          <span class="vlabel">Deep Cleaning</span>
+          <div class="body"><h3>Deep Cleaning</h3><p>Made for homes with kids, pets and busy schedules. Pre-event cleaning and the heavy-duty tasks.</p><a href="#book">Book this service &rarr;</a></div>
+        </article>
+        <article class="panel">
+          <img src="images/move-out-empty-room.webp" alt="Move-In / Move-Out by Sterling Maids" loading="lazy">
+          <span class="num">03</span>
+          <span class="vlabel">Move-In / Move-Out</span>
+          <div class="body"><h3>Move-In / Move-Out</h3><p>Professional cleaning to help you settle into your new place, or hand back the old one spotless.</p><a href="#book">Book this service &rarr;</a></div>
+        </article>
+        <article class="panel">
+          <img src="images/living-room.webp" alt="Custom Cleaning Plans by Sterling Maids" loading="lazy">
+          <span class="num">04</span>
+          <span class="vlabel">Custom Cleaning Plans</span>
+          <div class="body"><h3>Custom Cleaning Plans</h3><p>Tailored cleaning built around your specific needs, with the same 5 Star experience.</p><a href="#book">Book this service &rarr;</a></div>
+        </article>
+        <article class="panel">
+          <img src="images/housekeeping.webp" alt="General Housekeeping by Sterling Maids" loading="lazy">
+          <span class="num">05</span>
+          <span class="vlabel">General Housekeeping</span>
+          <div class="body"><h3>General Housekeeping</h3><p>Everyday housekeeping help to keep your home tidy and organized.</p><a href="#book">Book this service &rarr;</a></div>
+        </article>
+        <article class="panel">
+          <img src="images/calgary-peace-bridge.webp" alt="Office &amp; Workplace by Sterling Maids" loading="lazy">
+          <span class="num">06</span>
+          <span class="vlabel">Office &amp; Workplace</span>
+          <div class="body"><h3>Office &amp; Workplace</h3><p>Cleaning for offices and workplaces across Calgary, Airdrie and Chestermere.</p><a href="#book">Book this service &rarr;</a></div>
+        </article>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section class="local" id="areas">
+  <div class="local-band">
+    <img src="images/calgary-skyline.webp" alt="Calgary skyline in autumn">
+    <span class="yyc">Calgary, Alberta</span>
+  </div>
+  <div class="wrap">
+    <div class="local-card rv">
+      <div class="local-copy">
+        <div class="eyebrow">Dedication to Local</div>
+        <blockquote>Big city service, with a <em>small town</em> feel.</blockquote>
+        <p>We're a Calgary team based in the northeast, cleaning homes for our neighbours across Calgary, Airdrie and Chestermere. Real people who treat your home the way they'd treat their own.</p>
+        <a href="#book" class="btn btn-gold" style="margin-top:30px">Book your first clean</a>
+      </div>
+      <div class="local-team">
+        <img src="images/team-training.webp" alt="Sterling Maids cleaners going over a checklist">
+        <span>Our team, checklist in hand</span>
+      </div>
+    </div>
+    <div class="area-row rv">
+      <div class="area"><span class="n">01</span><h3>Calgary</h3><p>Home base. 4216 12 St NE #201, Calgary, AB T2E 6K9</p><a href="#book">Book in Calgary &rarr;</a></div>
+      <div class="area"><span class="n">02</span><h3>Airdrie</h3><p>Weekly, bi-weekly and monthly cleaning just north of Calgary.</p><a href="#book">Book in Airdrie &rarr;</a></div>
+      <div class="area"><span class="n">03</span><h3>Chestermere</h3><p>Weekly, bi-weekly and monthly cleaning just east of Calgary.</p><a href="#book">Book in Chestermere &rarr;</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="rev-grid rv">
+      <div class="rev-score">
+        <b>5</b>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+        <small>Star experience</small>
+      </div>
+      <div class="rev-copy">
+        <div class="eyebrow">Customer Reviews</div>
+        <h2>Hear what your neighbors are saying about us.</h2>
+        <p>Calgary, Airdrie and Chestermere homeowners share their Sterling Maids experience on Google.</p>
+        <div class="acts">
+          <a class="btn btn-ink" href="https://www.google.com/search?q=Sterling+Maids+Calgary+reviews" target="_blank" rel="noopener">Read our Google reviews</a>
+          <a class="btn btn-oink" href="#book">Book your clean</a>
+        </div>
+      </div>
+      <div class="rev-badge" aria-hidden="true">
+        <svg viewBox="0 0 230 230"><defs><path id="rb" d="M115,115 m-98,0 a98,98 0 1,1 196,0 a98,98 0 1,1 -196,0"/></defs>
+          <text font-family="Manrope" font-size="13" font-weight="700" letter-spacing="5" fill="#12151c"><textPath href="#rb">FIVE STAR · HOME CLEANING · STERLING MAIDS ·</textPath></text></svg>
+        <img src="images/five-star-badge.webp" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="book-grid rv">
+      <div class="book-side">
+        <div class="eyebrow">Book Online</div>
+        <h2>Book online and get a <span class="v">$50 voucher.</span></h2>
+        <p>Tell us a little about your home and the service you need. We'll get back to you to confirm the details.</p>
+        <div class="contact-rows">
+          <a href="tel:+15873553590"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span><small>Call or text</small>(587) 355-3590</span></a>
+          <a href="https://maps.google.com/?q=4216+12+St+NE+%23201,+Calgary,+AB+T2E+6K9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Office</small>4216 12 St NE #201, Calgary, AB T2E 6K9</span></a>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Hours</small>Mon to Sun, 8:00am to 9:00pm</span></div>
+        </div>
+      </div>
+      <form class="bk" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you! We will be in touch.';">
+        <h3>Request your booking</h3>
+        <p class="sub">Takes under a minute. Your $50 voucher is applied when you book online.</p>
+        <div class="fld">
+          <label>Service</label>
+          <div class="pills">
+            <label><input type="radio" name="svc" checked><span>Recurring</span></label>
+            <label><input type="radio" name="svc"><span>Deep Clean</span></label>
+            <label><input type="radio" name="svc"><span>Move-In / Out</span></label>
+            <label><input type="radio" name="svc"><span>Custom Plan</span></label>
+            <label><input type="radio" name="svc"><span>Office</span></label>
+          </div>
+        </div>
+        <div class="fld">
+          <label for="freq">How often?</label>
+          <select id="freq"><option>Weekly</option><option>Bi-weekly</option><option>Monthly</option><option>One-time</option></select>
+        </div>
+        <div class="f2">
+          <div class="fld"><label for="fn">First name</label><input id="fn" required></div>
+          <div class="fld"><label for="ln">Last name</label><input id="ln" required></div>
+        </div>
+        <div class="f2">
+          <div class="fld"><label for="em">Email</label><input id="em" type="email" required></div>
+          <div class="fld"><label for="ph">Phone</label><input id="ph" type="tel" required></div>
+        </div>
+        <label class="consent"><input type="checkbox"> I consent to receive marketing text messages from Sterling Maids at the phone number provided. Message frequency may vary. Message &amp; data rates may apply. Reply STOP to opt out.</label>
+        <label class="consent"><input type="checkbox"> I consent to receive non-marketing text messages from Sterling Maids about my booking. Message &amp; data rates may apply. Reply STOP to opt out.</label>
+        <p class="consent" style="margin-top:0"><span>By submitting you agree to our <a href="#">Terms &amp; Conditions</a> and <a href="#">Privacy Policy</a>.</span></p>
+        <button class="btn btn-gold" type="submit">Book Online &amp; Claim $50 Voucher</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <img src="images/sterling-maids-logo.png" alt="Sterling Maids">
+        <p>Home cleaning service in Calgary, Airdrie and Chestermere. Big city service, with a small town feel.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Recurring Cleaning</a></li>
+          <li><a href="#services">Deep Cleaning</a></li>
+          <li><a href="#services">Moving-Related Cleaning</a></li>
+          <li><a href="#services">General Housekeeping</a></li>
+          <li><a href="#services">Office &amp; Workplace Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#book">Book Online</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+15873553590">(587) 355-3590</a></li>
+          <li>4216 12 St NE #201<br>Calgary, AB T2E 6K9</li>
+          <li>Mon to Sun, 8:00am to 9:00pm</li>
+          <li>Calgary · Airdrie · Chestermere</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-big silver-text">Sterling Maids</div>
+  </div>
+  <div class="wrap ft-bottom">
+    <span>© <span id="yr">2026</span> Sterling Maids. All rights reserved.</span>
+    <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital.</a></span>
+  </div>
+</footer>
+
+<script>
+/* frequency calendar */
+const F={
+  weekly:{n:4,days:[1,8,15,22],t:"Weekly cleaning",p:"For busy households, kids and pets. A clean home every single week without lifting a finger.",l:"Book weekly cleaning"},
+  biweekly:{n:2,days:[1,15],t:"Bi-weekly cleaning",p:"Every other week, the sweet spot for keeping on top of things between your own tidy-ups.",l:"Book bi-weekly cleaning"},
+  monthly:{n:1,days:[1],t:"Monthly cleaning",p:"A thorough reset once a month to keep your home feeling fresh and cared for.",l:"Book monthly cleaning"}
+};
+const cal=document.getElementById('cal');
+function draw(k){
+  const f=F[k];
+  cal.innerHTML=['M','T','W','T','F','S','S'].map(d=>`<span class="dow">${d}</span>`).join('')+
+    Array.from({length:28},(_,i)=>`<i class="${f.days.includes(i+1)?'visit':''}">${i+1}</i>`).join('');
+  document.getElementById('fBig').innerHTML=f.n+'<small>visit'+(f.n>1?'s':'')+' a month</small>';
+  document.getElementById('fTitle').textContent=f.t;
+  document.getElementById('fText').textContent=f.p;
+  document.getElementById('fLink').textContent=f.l;
+}
+document.querySelectorAll('.freq-tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.freq-tabs button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');draw(b.dataset.f);
+});
+draw('weekly');
+
+/* service panels */
+const panels=document.querySelectorAll('.panel');
+function openP(p){panels.forEach(x=>x.classList.toggle('on',x===p))}
+panels.forEach(p=>{p.addEventListener('mouseenter',()=>{if(innerWidth>1080)openP(p)});p.addEventListener('click',()=>openP(p))});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
