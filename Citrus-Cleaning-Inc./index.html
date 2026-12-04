@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citrus Cleaning</title>
+<meta name="description" content="Quality commercial and residential cleaning services in Calgary and the area. Family owned, SECOR certified, $5,000,000 insurance coverage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#F05A2C; --tang:#F79733; --leaf:#8CC63F; --leaf-d:#5E8F22;
+  --ink:#231F20; --ink2:#404042; --cream:#FFF7EE; --peel:#FDEBD8; --line:rgba(35,31,32,.14);
+  --head:"Bricolage Grotesque",system-ui,sans-serif; --body:"Figtree",system-ui,sans-serif; --ser:"Instrument Serif",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.ser{font-family:var(--ser);font-style:italic;font-weight:400;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:15px 24px;border-radius:999px;transition:.25s;cursor:pointer;border:0;font-family:var(--body)}
+.btn-o{background:var(--orange);color:#fff}
+.btn-o:hover{background:var(--ink);transform:translateY(-2px)}
+.btn-l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn-l:hover{background:var(--ink);color:#fff}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+.eyebrow:before{content:"";width:22px;height:2px;background:currentColor}
+
+/* top ribbon */
+.ribbon{background:var(--ink);color:#e9e4dc;font-size:13.5px}
+.ribbon .wrap{display:flex;justify-content:space-between;align-items:center;padding:9px 0;gap:16px}
+.ribbon a:hover{color:var(--tang)}
+.ribbon .r{display:flex;gap:22px;align-items:center}
+.soc{display:flex;gap:12px}
+.soc svg{width:16px;height:16px;fill:currentColor}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,247,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+.nav .logo img{height:50px;width:auto}
+.nav ul{display:flex;list-style:none;gap:34px;font-weight:600;font-size:15.5px}
+.nav ul a{position:relative;padding:4px 0}
+.nav ul a:after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--orange);transition:.25s}
+.nav ul a:hover:after{width:100%}
+.nav .act{display:flex;gap:12px;align-items:center}
+.nav .tel{font-weight:700;display:flex;gap:8px;align-items:center}
+.nav .tel i{width:34px;height:34px;border-radius:50%;background:var(--peel);display:grid;place-items:center;color:var(--orange)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:7px 8px;transition:.3s}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:60px 0 80px;background:
+ radial-gradient(900px 600px at 85% 40%,rgba(247,151,51,.18),transparent 60%),
+ radial-gradient(500px 400px at 5% 90%,rgba(140,198,63,.16),transparent 70%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.12fr 1fr;gap:40px;align-items:center}
+.hero-copy{position:relative;z-index:3}
+.hero-kick{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:8px 16px 8px 8px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:26px;box-shadow:0 6px 20px rgba(35,31,32,.05)}
+.hero-kick i{background:var(--leaf);color:var(--ink);font-style:normal;padding:4px 10px;border-radius:999px;font-size:12px;letter-spacing:.08em}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(46px,5.9vw,90px);line-height:.96;letter-spacing:-.045em;text-transform:none}
+.hero h1 .cut{display:block;position:relative;color:transparent;font-size:1.16em;line-height:1;margin-bottom:.06em;width:max-content;max-width:100%}
+.hero h1 .cut:before,.hero h1 .cut:after{content:attr(data-t);position:absolute;left:0;top:0;white-space:nowrap}
+.hero h1 .cut:before{color:var(--orange);clip-path:inset(0 0 54% 0);animation:cutTop 1.1s .2s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .cut:after{color:var(--tang);clip-path:inset(46% 0 0 0);transform:translate(.08em,.04em);animation:cutBot 1.1s .2s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 .cut i{position:absolute;left:-2%;right:-6%;top:50%;height:3px;background:var(--leaf);transform-origin:left;animation:knife .7s .05s ease both;border-radius:3px}
+@keyframes cutTop{from{transform:translateX(-.35em);opacity:0}to{transform:none;opacity:1}}
+@keyframes cutBot{from{transform:translateX(.45em);opacity:0}to{transform:translate(.08em,.04em);opacity:1}}
+@keyframes knife{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero h1 .ln{display:block;opacity:0;animation:fade .8s both}
+.hero h1 .ln:nth-of-type(2){animation-delay:.55s}.hero h1 .ln:nth-of-type(3){animation-delay:.7s}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero h1 .pill{display:inline-block;width:1.7em;height:.78em;border-radius:.39em;overflow:hidden;vertical-align:.04em;margin:0 .06em;box-shadow:inset 0 0 0 3px var(--leaf)}
+.hero h1 .pill img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero h1:hover .pill img{transform:scale(1.15)}
+.hero h1 .outl{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.hero-sub{font-family:var(--head);font-weight:700;font-size:clamp(17px,1.5vw,21px);letter-spacing:.06em;text-transform:uppercase;line-height:1.35;margin:28px 0 34px;color:var(--ink2)}
+.hero-sub b{color:var(--leaf-d)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.play{width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center}
+.btn-l:hover .play{background:#fff;color:var(--ink)}
+.hero-trust{display:flex;gap:28px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-trust div{font-size:13.5px;color:var(--ink2);font-weight:600;line-height:1.3}
+.hero-trust b{display:block;font-family:var(--head);font-size:26px;color:var(--ink);letter-spacing:-.02em}
+.hero-trust div:first-child b{color:var(--orange)}
+
+.orb-wrap{position:relative;aspect-ratio:1/1;width:min(600px,100%);justify-self:end}
+.orb-ring{position:absolute;inset:-4%;animation:spin 40s linear infinite}
+.orb-ring text{font-family:var(--body);font-weight:700;font-size:11px;letter-spacing:.2em;fill:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orb{position:absolute;inset:4%;border-radius:50%;background:var(--tang);padding:2.6%;box-shadow:0 40px 80px rgba(240,90,44,.28)}
+.orb-pith{width:100%;height:100%;border-radius:50%;background:#FFF1DF;padding:2.2%}
+.orb-flesh{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden}
+.orb-flesh img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.15);animation:breathe 14s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:scale(1.25)}}
+.orb-flesh:after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 55%,rgba(240,90,44,.25) 100%)}
+.segs{position:absolute;inset:0;width:100%;height:100%;animation:spin 90s linear infinite reverse}
+.leaf{position:absolute;top:-1%;left:52%;width:16%;transform:rotate(18deg);transform-origin:bottom left;animation:sway 5s ease-in-out infinite alternate;z-index:2}
+@keyframes sway{to{transform:rotate(30deg)}}
+.fcard{position:absolute;z-index:4;background:#fff;border-radius:18px;box-shadow:0 18px 40px rgba(35,31,32,.14);display:flex;align-items:center;gap:12px;padding:10px 16px 10px 10px;font-weight:700;font-size:14.5px;animation:float 6s ease-in-out infinite;transition:transform .3s}
+.fcard:hover{animation-play-state:paused;transform:translateY(-4px) scale(1.03)}
+.fcard img{width:54px;height:54px;border-radius:12px;object-fit:cover}
+.fcard small{display:block;font-size:12px;color:var(--orange);letter-spacing:.08em;text-transform:uppercase}
+.fc1{left:-6%;top:16%}
+.fc2{right:-2%;bottom:14%;animation-delay:-3s}
+.fc3{left:-6%;bottom:-3%;max-width:270px;flex-direction:column;align-items:flex-start;padding:16px 18px;font-weight:500;font-size:14px;animation-delay:-1.5s;background:var(--ink);color:#fff}
+.fc3 .st{color:var(--tang);letter-spacing:2px}
+.fc3 b{font-size:13px;color:#bdb6ad;font-weight:600}
+@keyframes float{50%{translate:0 -12px}}
+.drop{position:absolute;border-radius:50%;background:var(--leaf);z-index:1;animation:float 7s ease-in-out infinite}
+
+/* two worlds */
+.worlds{padding:140px 0 40px}
+.worlds-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px}
+.worlds-head h2,.sec-h{font-family:var(--head);font-weight:800;font-size:clamp(36px,5vw,68px);line-height:1;letter-spacing:-.035em}
+.worlds-head p{max-width:330px;color:var(--ink2)}
+.panes{display:flex;gap:16px;height:600px}
+.pane{flex:1;position:relative;border-radius:24px;overflow:hidden;transition:flex .7s cubic-bezier(.2,.8,.2,1);color:#fff;display:flex;align-items:flex-end;min-width:0}
+.pane:hover{flex:1.55}
+.pane img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.pane:hover img{transform:scale(1.05)}
+.pane:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,31,32,0) 25%,rgba(35,31,32,.86) 100%)}
+.pane .in{position:relative;z-index:2;padding:40px;max-width:520px}
+.pane .num{position:absolute;top:28px;left:34px;z-index:2;font-family:var(--head);font-weight:800;font-size:15px;letter-spacing:.12em;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px}
+.pane h3{font-family:var(--head);font-weight:800;font-size:clamp(32px,3.6vw,50px);line-height:1;letter-spacing:-.03em;margin-bottom:14px}
+.pane h3 .ser{color:var(--tang)}
+.pane p{opacity:.92;margin-bottom:22px}
+.pane .go{display:inline-flex;gap:10px;align-items:center;font-weight:700;background:#fff;color:var(--ink);padding:13px 20px;border-radius:999px;transition:.25s}
+.pane .go:hover{background:var(--orange);color:#fff}
+.pane.com:after{background:linear-gradient(180deg,rgba(35,31,32,.1) 10%,rgba(35,31,32,.9) 100%)}
+
+/* commercial index */
+.cindex{padding:70px 0 120px}
+.cindex-grid{display:grid;grid-template-columns:300px 1fr;gap:60px}
+.cindex-grid h3{font-family:var(--head);font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.02em;margin:14px 0 14px}
+.cindex-grid aside p{color:var(--ink2);font-size:16px}
+.clist{list-style:none;border-top:1px solid var(--line)}
+.clist li{border-bottom:1px solid var(--line)}
+.clist a{display:grid;grid-template-columns:44px 132px 1fr auto;align-items:center;gap:16px;padding:26px 6px;font-family:var(--head);font-weight:700;font-size:clamp(22px,2.8vw,38px);letter-spacing:-.025em;transition:.35s}
+.clist small{font-family:var(--body);font-size:14px;color:var(--orange);font-weight:700}
+.clist .arr{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;transition:.35s}
+.clist a:hover{padding-left:22px;color:var(--orange)}
+.clist a:hover .arr{background:var(--orange);border-color:var(--orange);color:#fff;transform:rotate(-45deg)}
+.clist .thumb{display:block;order:-1;grid-column:2;grid-row:1;height:78px;border-radius:12px;background-size:cover;background-position:center;transition:.35s}
+.clist small{grid-column:1;grid-row:1}
+.clist a:hover .thumb{transform:scale(1.06) rotate(-2deg)}
+.peek{position:fixed;width:280px;height:200px;border-radius:18px;pointer-events:none;z-index:60;background-size:cover;background-position:center;opacity:0;transform:translate(-50%,-50%) scale(.7) rotate(-4deg);transition:opacity .25s,transform .35s;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-4deg)}
+
+/* why */
+.why{background:var(--ink);color:#fff;padding:120px 0;position:relative;overflow:hidden}
+.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.why .sticky{position:sticky;top:120px;align-self:start}
+.why .sec-h{color:#fff}
+.why .sec-h .ser{color:var(--tang)}
+.why .sticky p{color:#bdb6ad;margin:22px 0 30px;max-width:380px}
+.big5{font-family:var(--head);font-weight:800;font-size:clamp(54px,7vw,104px);line-height:.9;letter-spacing:-.05em;color:var(--leaf);margin-top:40px}
+.big5 small{display:block;font-family:var(--body);font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#bdb6ad;font-weight:600;margin-top:10px}
+.ledger{list-style:none;counter-reset:w}
+.ledger li{counter-increment:w;display:grid;grid-template-columns:80px 1fr 56px;align-items:center;gap:16px;padding:30px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.ledger li:first-child{border-top:1px solid rgba(255,255,255,.14)}
+.ledger li:before{content:"0" counter(w);font-family:var(--head);font-weight:700;font-size:15px;color:var(--tang);letter-spacing:.1em}
+.ledger h4{font-family:var(--head);font-weight:700;font-size:clamp(22px,2.4vw,32px);letter-spacing:-.02em;line-height:1.15}
+.ledger .ic{width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.07);display:grid;place-items:center;color:var(--leaf);transition:.35s}
+.ledger li:hover .ic{background:var(--orange);color:#fff;transform:rotate(8deg)}
+.ledger svg{width:26px;height:26px}
+
+/* freedom */
+.freedom{background:var(--orange);color:#fff;padding:110px 0 0;position:relative;overflow:hidden}
+.marq{white-space:nowrap;font-family:var(--head);font-weight:800;font-size:clamp(90px,15vw,230px);line-height:.85;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.55);display:flex;gap:60px;animation:mq 26s linear infinite;width:max-content}
+.marq span:nth-child(even){color:rgba(255,255,255,.95);-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+.free-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:70px 0 110px}
+.free-grid h2{font-family:var(--head);font-weight:800;font-size:clamp(38px,4.8vw,64px);line-height:1;letter-spacing:-.035em}
+.free-grid h2 .ser{color:var(--ink)}
+.free-copy p{font-size:19px;margin-bottom:18px}
+.free-copy p strong{font-weight:800;background:var(--ink);padding:0 8px;border-radius:6px}
+.free-copy .btn-o{background:var(--ink);margin-top:10px}
+.free-copy .btn-o:hover{background:#fff;color:var(--orange)}
+.free-img{position:relative;height:440px;border-radius:24px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(120,30,0,.3);border:8px solid #fff}
+.free-img img{width:100%;height:100%;object-fit:cover}
+.free-img .lbl{position:absolute;right:16px;bottom:16px;background:var(--leaf);color:var(--ink);font-weight:800;font-family:var(--head);padding:12px 18px;border-radius:14px;font-size:17px;transform:rotate(2deg)}
+
+/* reviews */
+.reviews{padding:120px 0}
+.rev-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}
+.rev-head .sec-h .ser{color:var(--orange)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:58px;height:58px;border-radius:50%;border:1.5px solid var(--ink);background:none;cursor:pointer;display:grid;place-items:center;transition:.25s;color:var(--ink)}
+.arrows button:hover{background:var(--ink);color:#fff}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 30px max(20px,calc((100vw - 1240px)/2));scrollbar-width:none;align-items:flex-start;scroll-padding-left:max(20px,calc((100vw - 1240px)/2))}
+.track::-webkit-scrollbar{display:none}
+.rev{flex:0 0 380px;scroll-snap-align:start;background:#fff;border-radius:22px;padding:30px;border:1px solid var(--line);position:relative}
+.rev:nth-child(3n+2){background:var(--peel);margin-top:40px}
+.rev:nth-child(3n){margin-top:16px}
+.rev .stars{color:var(--tang);letter-spacing:3px;font-size:17px;margin-bottom:14px}
+.rev p{font-size:15.5px;color:var(--ink2);margin-bottom:22px}
+.rev .who{display:flex;align-items:center;gap:12px;border-top:1px dashed var(--line);padding-top:16px}
+.rev .av{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:15px}
+.rev:nth-child(3n+2) .av{background:var(--orange)}
+.rev:nth-child(3n) .av{background:var(--leaf-d)}
+.rev .who b{display:block;font-size:15px}
+.rev .who span{font-size:13px;color:#857e76}
+.rev-cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.rev-cta span{font-weight:700}
+.rev-cta a{font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--orange)}
+
+/* quote */
+.quote{padding:0 0 120px}
+.qbox{background:#fff;border-radius:32px;display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden;border:1px solid var(--line)}
+.qside{background:var(--peel);padding:56px;position:relative;overflow:hidden}
+.qside h2{font-family:var(--head);font-weight:800;font-size:clamp(34px,4vw,54px);line-height:1;letter-spacing:-.035em;margin:16px 0 20px}
+.qside h2 .ser{color:var(--orange)}
+.qside ul{list-style:none;margin-top:30px;display:grid;gap:16px}
+.qside li a{display:flex;gap:14px;align-items:center;font-weight:700;font-size:18px}
+.qside li i{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--orange)}
+.qside .slice2{position:absolute;right:-60px;bottom:-60px;width:220px;opacity:.9}
+form{padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:8px;color:var(--ink2)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:15px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);color:var(--ink);transition:.2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--orange);background:#fff}
+textarea{min-height:120px;resize:vertical}
+.seg{display:flex;gap:10px}
+.seg label{flex:1;margin:0;text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink)}
+.seg input{display:none}
+.seg span{display:block;text-align:center;padding:14px;border-radius:14px;border:1.5px solid var(--line);cursor:pointer;font-weight:700;transition:.2s}
+.seg input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+form .btn-o{justify-content:center;font-size:16px;padding:18px}
+
+/* comfort */
+.comfort{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0}
+.comfort .wrap{display:flex;align-items:center;gap:26px;justify-content:center;flex-wrap:wrap;text-align:center}
+.comfort .bells{display:flex;gap:8px}
+.comfort .bells span{font-family:var(--head);font-weight:800;background:var(--leaf);color:var(--ink);padding:8px 14px;border-radius:12px;font-size:15px}
+.comfort .bells span+span{background:var(--tang)}
+.comfort p{font-size:18px;font-weight:500}
+.comfort p b{color:var(--orange)}
+
+/* footer */
+footer{background:var(--ink);color:#d9d3cb;padding:80px 0 30px;position:relative}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer .flogo{height:56px;width:auto;margin-bottom:20px}
+footer h5{font-family:var(--head);font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a:hover{color:var(--tang)}
+footer .soc{margin-top:22px;gap:10px}
+footer .soc a{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center}
+footer .soc a:hover{background:var(--orange);color:#fff}
+.fbot{display:flex;justify-content:space-between;gap:20px;padding-top:26px;font-size:14px;flex-wrap:wrap}
+.fbot a{color:var(--tang);font-weight:600}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(20,16,15,.85);z-index:100;display:none;place-items:center;padding:20px}
+.modal.on{display:grid}
+.modal .box{width:min(960px,100%);aspect-ratio:16/9;background:#000;border-radius:18px;overflow:hidden;position:relative}
+.modal iframe{width:100%;height:100%;border:0}
+.modal .x{position:absolute;top:-52px;right:0;width:42px;height:42px;border-radius:50%;background:#fff;border:0;font-size:22px;cursor:pointer}
+
+.rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;min-height:0;gap:70px}
+  .orb-wrap{margin:0 auto;width:min(560px,88%)}
+  .nav ul,.nav .tel{display:none}
+  .burger{display:block}
+  .nav.open ul{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--cream);padding:20px;gap:18px;border-bottom:1px solid var(--line)}
+  .hero-row,.why-grid,.free-grid,.qbox,.cindex-grid{grid-template-columns:1fr}
+  .hero-cta{justify-content:flex-start}
+  .panes{flex-direction:column;height:auto}
+  .pane{min-height:460px}
+  .pane:hover{flex:1}
+  .why .sticky{position:static}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .cindex-grid{gap:30px}
+}
+@media (max-width:640px){
+  .hero{padding:36px 0 70px}
+  .hero-kick{font-size:12.5px}
+  .hero-trust{gap:18px}.hero-trust b{font-size:21px}
+  .orb-wrap{width:84%}
+  .fcard{font-size:12.5px;padding:7px 12px 7px 7px}.fcard img{width:40px;height:40px}
+  .fc1{left:-10%;top:8%}.fc2{right:-10%;bottom:20%}
+  .fc3{display:none}
+  .orb-ring text{font-size:14px}
+  body{font-size:16px}
+  .ribbon .hide-m{display:none}
+  .nav .act .btn{padding:12px 16px;font-size:14px}
+  .nav .logo img{height:40px}
+  .hero{padding-top:40px}
+  .hero h1 .l2{padding-left:0}
+  .slice{width:110px;height:110px;bottom:-50px}
+  .hero-img{clip-path:none}
+  .tags{left:14px;bottom:14px;right:14px}
+  .tags span{font-size:12.5px;padding:8px 12px}
+  .worlds,.reviews,.why{padding:80px 0}
+  .worlds-head,.rev-head{flex-direction:column;align-items:flex-start}
+  .pane .in{padding:28px}
+  .clist a{grid-template-columns:40px 1fr 44px;padding:20px 0}
+  .clist a:hover{padding-left:0}
+  .clist .arr{width:44px;height:44px}
+  .clist .thumb{grid-column:1/-1;grid-row:2;height:170px;border-radius:14px;margin-top:4px}
+  .clist a{grid-template-columns:40px 1fr 44px}
+  .ledger li{grid-template-columns:44px 1fr 48px}
+  .ledger .ic{width:48px;height:48px}
+  .free-img{height:300px}
+  .rev{flex-basis:300px;padding:24px}
+  .qside,form{padding:30px 22px}
+  form{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span class="hide-m">Quality cleaning services in Calgary and the area</span>
+    <div class="r">
+      <a href="mailto:info@citruscleaning.ca">info@citruscleaning.ca</a>
+      <div class="soc">
+        <a href="https://www.facebook.com/CitrusCleaningCalgary/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+        <a href="https://m.me/CitrusCleaningCalgary" aria-label="Facebook Messenger" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2C6.4 2 2 6.1 2 11.7c0 2.9 1.2 5.5 3.2 7.2V22l3-1.7c.9.3 1.8.4 2.8.4 5.6 0 10-4.1 10-9.7S17.6 2 12 2zm1 13-2.5-2.7L5.6 15l5.4-5.7 2.6 2.7L18.4 9 13 15z"/></svg></a>
+        <a href="https://www.instagram.com/citruscleaning.ca/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.2C19.1 1.6 17.7 1.3 16.1 1.2 14.4 1.1 9.6 1.1 7.9 1.2 6.3 1.3 4.9 1.6 3.7 2.8 2.5 4 2.2 5.4 2.1 7 2 8.7 2 13.4 2.1 15.1c.1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.7.1 6.5.1 8.2 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.7.1-6.4 0-8.1zM19.8 17c-.3.9-1 1.6-1.9 1.9-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4c-.9-.3-1.6-1-1.9-1.9-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9c.3-.9 1-1.6 1.9-1.9C7.4 2.8 10.5 2.9 12 2.9s4.6-.1 5.9.4c.9.3 1.6 1 1.9 1.9.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav" id="nav">
+    <a href="https://citruscleaning.ca/" class="logo"><img src="images/logo.svg" alt="Citrus Cleaning - Commercial &amp; Residential" width="197" height="55"></a>
+    <ul>
+      <li><a href="https://citruscleaning.ca/residential.html">Residential</a></li>
+      <li><a href="https://citruscleaning.ca/commercial.html">Commercial</a></li>
+      <li><a href="https://citruscleaning.ca/contact-us.html">Contact</a></li>
+      <li><a href="https://citruscleaning.ca/blog.html">Blog</a></li>
+    </ul>
+    <div class="act">
+      <a class="tel" href="tel:14039224515"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></i>403-922-4515</a>
+      <a class="btn btn-o" href="#quote">Get a Quote</a>
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="hero-kick"><i>CALGARY</i> Commercial &amp; Residential Cleaning</span>
+      <h1 aria-label="Refreshing Excellence of Your Property"><span class="cut" data-t="Refreshing" aria-hidden="true">Refreshing</span><span class="ln" aria-hidden="true">Excellence <span class="pill"><img src="images/residential-cleaning.jpg" alt=""></span></span><span class="ln" aria-hidden="true">of Your <span class="outl">Property</span></span></h1>
+      <p class="hero-sub">Quality cleaning services<br>in <b>Calgary</b> and the area</p>
+      <div class="hero-cta">
+        <a class="btn btn-o" href="#quote">Get a Free Quote! <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="btn btn-l" data-video><span class="play"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l15 8-15 8z"/></svg></span> Our Team in Action</button>
+      </div>
+      <div class="hero-trust">
+        <div><b>$5M</b>Insurance<br>coverage</div>
+        <div><b>SECOR</b>Certified</div>
+        <div><b>100%</b>Satisfaction<br>guarantee</div>
+      </div>
+    </div>
+
+    <div class="orb-wrap">
+      <svg class="orb-ring" viewBox="0 0 500 500" aria-hidden="true"><defs><path id="ring" d="M250,250 m-238,0 a238,238 0 1,1 476,0 a238,238 0 1,1 -476,0"/></defs><text><textPath href="#ring" textLength="1490" lengthAdjust="spacing">FAMILY OWNED AND MANAGED ✦ HIGHLY-TRAINED STAFF ✦ PROFESSIONAL HEALTH AND SAFETY PROGRAM ✦</textPath></text></svg>
+      <svg class="leaf" viewBox="0 0 100 60" aria-hidden="true"><path d="M2 58 C10 20 50 0 98 6 C80 40 45 60 2 58Z" fill="#8CC63F"/><path d="M4 56 C35 40 60 25 92 9" stroke="#5E8F22" stroke-width="2.5" fill="none"/></svg>
+      <div class="orb"><div class="orb-pith"><div class="orb-flesh">
+        <img src="images/residential-bg.jpg" alt="Father and daughter high-fiving in a freshly cleaned kitchen">
+        <svg class="segs" viewBox="0 0 200 200" aria-hidden="true"><g stroke="rgba(255,241,223,.75)" stroke-width="1.6"><line x1="100" y1="0" x2="100" y2="200"/><line x1="0" y1="100" x2="200" y2="100"/><line x1="29" y1="29" x2="171" y2="171"/><line x1="171" y1="29" x2="29" y2="171"/></g><circle cx="100" cy="100" r="7" fill="#FFF1DF"/></svg>
+      </div></div></div>
+      <a class="fcard fc1" href="#rest"><img src="images/promo-bg.jpg" alt=""><span><small>Residential</small>Where You Rest</span></a>
+      <a class="fcard fc2" href="#strive"><img src="images/office-cleaning.jpg" alt=""><span><small>Commercial</small>Where You Strive</span></a>
+      <div class="fcard fc3"><span class="st">★★★★★</span>“It almost feels like I’m coming home to a hotel.”<b>Chelsea Wagner</b></div>
+      <span class="drop" style="width:22px;height:22px;right:6%;top:6%"></span>
+      <span class="drop" style="width:12px;height:12px;left:10%;top:4%;background:var(--orange);animation-delay:-2s"></span>
+    </div>
+  </div>
+</section>
+
+<section class="worlds">
+  <div class="wrap">
+    <div class="worlds-head rv">
+      <h2>Two places we<br>keep <span class="ser" style="color:var(--orange)">fresh.</span></h2>
+      <p>Residential and commercial cleaning services in Calgary and the area.</p>
+    </div>
+    <div class="panes rv">
+      <article class="pane res" id="rest">
+        <span class="num">01 · RESIDENTIAL</span>
+        <img src="images/residential-bg.jpg" alt="Father and daughter high-fiving in a clean, bright kitchen">
+        <div class="in">
+          <h3>Where You <span class="ser">Rest</span></h3>
+          <p>Don’t spend your evenings and weekends on something as mundane as cleaning your home! Take a look at what we can do for you, while you spend time on things that matter.</p>
+          <a class="go" href="https://citruscleaning.ca/residential.html">Residential Services <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
+      <article class="pane com" id="strive">
+        <span class="num">02 · COMMERCIAL</span>
+        <img src="images/commercial-bg.jpg" alt="Clean modern boardroom table and chairs">
+        <div class="in">
+          <h3>Where You <span class="ser">Strive</span></h3>
+          <p>At least half of your awake time is spent in the office. Take a look at what we can do to make this time more enjoyable for you!</p>
+          <a class="go" href="https://citruscleaning.ca/commercial.html">Commercial Services <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cindex">
+  <div class="wrap cindex-grid">
+    <aside class="rv">
+      <span class="eyebrow">Commercial</span>
+      <h3>Cleaning for every kind of workspace</h3>
+      <p>Commercial office, janitorial, post-construction, window and pressure-washing cleaning across Calgary and the area.</p>
+    </aside>
+    <ul class="clist rv">
+      <li><a href="https://citruscleaning.ca/commercial.html" data-img="images/office-cleaning.jpg"><small>01</small>Commercial Office Cleaning<span class="arr">→</span><span class="thumb"></span></a></li>
+      <li><a href="https://citruscleaning.ca/commercial.html" data-img="images/janitorial.jpg"><small>02</small>Janitorial Services<span class="arr">→</span><span class="thumb"></span></a></li>
+      <li><a href="https://citruscleaning.ca/commercial.html" data-img="images/post-construction.jpg"><small>03</small>Post-Construction Cleaning<span class="arr">→</span><span class="thumb"></span></a></li>
+      <li><a href="https://citruscleaning.ca/commercial.html" data-img="images/window-cleaning.jpg"><small>04</small>Window Cleaning<span class="arr">→</span><span class="thumb"></span></a></li>
+      <li><a href="https://citruscleaning.ca/commercial.html" data-img="images/pressure-washing.jpg"><small>05</small>Pressure Washing<span class="arr">→</span><span class="thumb"></span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap why-grid">
+    <div class="sticky rv">
+      <span class="eyebrow" style="color:var(--tang)">Why Citrus Cleaning</span>
+      <h2 class="sec-h" style="margin-top:16px">Six reasons<br>to <span class="ser">squeeze</span><br>us in.</h2>
+      <div class="big5">$5,000,000<small>Insurance coverage</small></div>
+    </div>
+    <ul class="ledger">
+      <li class="rv"><h4>Family Owned and Managed</h4><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span></li>
+      <li class="rv"><h4>Professional Health and Safety Program</h4><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="M12 9v6M9 12h6"/></svg></span></li>
+      <li class="rv"><h4>SECOR Certified</h4><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="m9 14-2 7 5-3 5 3-2-7"/><path d="m9.5 9 1.8 1.8L14.8 7"/></svg></span></li>
+      <li class="rv"><h4>$5,000,000 Insurance Coverage</h4><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><path d="M7 15h4"/></svg></span></li>
+      <li class="rv"><h4>Highly-trained Staff</h4><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="m16 11 2 2 4-4"/></svg></span></li>
+      <li class="rv"><h4>100% Satisfaction Guarantee</h4><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.5 2.3 2 4 2s3-.5 4-2"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="3" stroke-linecap="round"/></svg></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="freedom">
+  <div class="marq" aria-hidden="true"><span>FREEDOM</span><span>QUALITY</span><span>FREEDOM</span><span>QUALITY</span><span>FREEDOM</span><span>QUALITY</span><span>FREEDOM</span><span>QUALITY</span></div>
+  <div class="wrap free-grid">
+    <div class="free-copy rv">
+      <h2>Quality Service <span class="ser">Saves More Time!</span></h2>
+      <p style="margin-top:26px">We are here to give you <strong>FREEDOM</strong> to do things that really matter to you!</p>
+      <p><strong>QUALITY</strong> is our priority! Our professionally trained and well equipped team will make every effort to deliver the highest level of cleanliness.</p>
+      <a class="btn btn-o" href="#quote">Get a Free Quote! <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="free-img rv">
+      <img src="images/residential-cleaning.jpg" alt="Cleaners wiping down a bright kitchen counter and cabinets">
+      <button class="lbl" data-video style="border:0;cursor:pointer">▶ Our Team in Action</button>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap rev-head rv">
+    <div>
+      <span class="eyebrow">Reviews</span>
+      <h2 class="sec-h" style="margin-top:16px">A Word from <span class="ser">Our Clients</span></h2>
+    </div>
+    <div class="arrows"><button aria-label="Previous" data-dir="-1">←</button><button aria-label="Next" data-dir="1">→</button></div>
+  </div>
+  <div class="track" id="track">
+    <div class="rev"><div class="stars">★★★★★</div><p>Back in February I reached my breaking point in trying to keep my house in order. I was pregnant and my mom was in and out of the hospital. I decided to try my luck with a cleaning company and I am so grateful I did. Citrus always ensures that my home is clean, fresh and tidy. The gals who clean my house have excellent attention to detail and it almost feels like I’m coming home to a hotel. I cannot thank Citrus Clean enough for giving me my time and sanity back. Cannot recommend them enough.</p><div class="who"><span class="av">CW</span><div><b>Chelsea Wagner</b><span>19.10.2020</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>We have been having Citrus Cleaning come to our house regularly over the past few months and I am so incredibly impressed with these cleaners. They are on time, fast, and extremely good at what they do. I would highly highly recomend them!!!</p><div class="who"><span class="av">AC</span><div><b>Andrea Cheng</b><span>01.05.2021</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>We’ve used citrus cleaning for years (maybe 5 at this point). I love coming home after they’ve been here. You can tell the moment that you walk in the door that the house is clean. They’re consistent and reliable; never leave me scrambling last minute. Would highly recommend!</p><div class="who"><span class="av">NS</span><div><b>Navi Sandhu</b><span>11.08.2018</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>I am very satisfied with the service Citrus Cleaning Inc. provides! Olga (owner) and her staff are not only efficient but very nice to deal with. Following my recent hospitalization, they were most accommodating to meet my needs in the home — really appreciated that. I would most definitely recommend this company to anyone requiring cleaning services.</p><div class="who"><span class="av">HM</span><div><b>Heather McLeod</b><span>09.03.2022</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>Citrus is fantastic! Their cleaners are timely and incredibly thorough, and the admin support is responsive and accommodating. My home was absolutely immaculate after the initial clean. I have high standards for cleanliness in my home and they did not disappoint. I look forward to continue using their services regularly long term.</p><div class="who"><span class="av">KP</span><div><b>Kassi Prisnie</b><span>21.06.2020</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>I’ve used Citrus Cleaning for the past 9 months, and I find the service to be consistently excellent, and much better than other larger services I have used in the past. Olga has been very accommodating to my schedule needs and special requests, and the team is always on time and very thorough. I’m very happy to have chosen Citrus for my cleaning needs.</p><div class="who"><span class="av">CC</span><div><b>Chris Connolly</b><span>17.12.2021</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>Citrus Cleaning company was the third cleaning company that I tried in a two month window as I am a bit of a clean freak and have very high expectations when it comes to cleanliness of my house. I have been using Citrus Cleaning for almost 2 years now and have been very happy with their services. They are professional, accommodating and reasonably priced. If there is an issue or I need something extra cleaned Olga responds and coordinates accordingly. I highly recommend Olga and her team!</p><div class="who"><span class="av">NC</span><div><b>Nicole C</b><span>19.10.2020</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>My place has been cleaned by them every two weeks for quite a few months and I am extremely pleased with Citrus Cleaning. My house is always left spotless, and the prices are very reasonable! They are very responsive and keene to ensure all customers are satisfied. I would recommend them to anyone!</p><div class="who"><span class="av">KW</span><div><b>Katrina Weber</b><span>03.09.2021</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>Citrus Cleaning is the best!!! They clean my elderly mothers home and they are fabulous. Always respectful of her time and her personal items. I can always count on them to be there on time and do a thorough job. I’d recommend them to anyone looking for a cleaning service.</p><div class="who"><span class="av">KD</span><div><b>Kim Debakker</b><span>24.05.2019</span></div></div></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>The Citrus Cleaning team cleans our house monthly, and do an amazing job every time. We have been using them now for close 2 years. The team is always on time, very efficient, great quality and their attention to detail is second to none. Olga is always a pleasure to communicate with and very flexible on scheduling. Natalia always follows after the cleaning to ensure everything went well and expectations were met. If you’re looking for a cleaning service, I highly recommend you consider Citrus Cleaning.</p><div class="who"><span class="av">BD</span><div><b>Brendan Doetzel</b><span>13.07.2022</span></div></div></div>
+  </div>
+  <div class="wrap rev-cta">
+    <span>Don’t forget to add your review!</span>
+    <a href="https://www.facebook.com/pg/CitrusCleaningCalgary/reviews/" target="_blank" rel="noopener">Facebook.com/CitrusCleaningCalgary</a>
+    <a href="https://www.google.ca/search?q=Citrus+Cleaning+Inc." target="_blank" rel="noopener">Citrus Cleaning Inc. on Google</a>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap">
+    <div class="qbox rv">
+      <div class="qside">
+        <span class="eyebrow">Get a Free Quote!</span>
+        <h2>Refresh your <span class="ser">property.</span></h2>
+        <p>Quality cleaning services in Calgary and the area, for your home or your business.</p>
+        <ul>
+          <li><a href="tel:14039224515"><i>☎</i>403-922-4515</a></li>
+          <li><a href="mailto:info@citruscleaning.ca"><i>✉</i>info@citruscleaning.ca</a></li>
+        </ul>
+        <svg class="slice2" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#F79733"/><circle cx="100" cy="100" r="88" fill="#F05A2C"/><g stroke="#FDEBD8" stroke-width="5"><line x1="100" y1="12" x2="100" y2="188"/><line x1="12" y1="100" x2="188" y2="100"/><line x1="38" y1="38" x2="162" y2="162"/><line x1="162" y1="38" x2="38" y2="162"/></g><circle cx="100" cy="100" r="12" fill="#FDEBD8"/></svg>
+      </div>
+      <form id="qform">
+        <div class="full">
+          <label>Service</label>
+          <div class="seg">
+            <label><input type="radio" name="service" value="Residential" checked><span>Residential</span></label>
+            <label><input type="radio" name="service" value="Commercial"><span>Commercial</span></label>
+          </div>
+        </div>
+        <div><label for="n">Name</label><input id="n" name="name" required></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" required></div>
+        <div class="full"><label for="e">Email</label><input id="e" name="email" type="email" required></div>
+        <div class="full"><label for="m">Tell us about your property</label><textarea id="m" name="message"></textarea></div>
+        <button class="btn btn-o full" type="submit">Get a Free Quote!</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="comfort">
+  <div class="wrap">
+    <div class="bells"><span>48h</span><span>24h</span></div>
+    <p>Enjoy <b>COMFORT</b> on every level! We will send you 48 and 24 hour reminders about upcoming cleaning.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="flogo" src="images/logo-white.svg" alt="Citrus Cleaning">
+        <p>Quality cleaning services in Calgary and the area.</p>
+        <div class="soc">
+          <a href="https://www.facebook.com/CitrusCleaningCalgary/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg></a>
+          <a href="https://m.me/CitrusCleaningCalgary" aria-label="Facebook Messenger" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2C6.4 2 2 6.1 2 11.7c0 2.9 1.2 5.5 3.2 7.2V22l3-1.7c.9.3 1.8.4 2.8.4 5.6 0 10-4.1 10-9.7S17.6 2 12 2zm1 13-2.5-2.7L5.6 15l5.4-5.7 2.6 2.7L18.4 9 13 15z"/></svg></a>
+          <a href="https://www.instagram.com/citruscleaning.ca/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.2C19.1 1.6 17.7 1.3 16.1 1.2 14.4 1.1 9.6 1.1 7.9 1.2 6.3 1.3 4.9 1.6 3.7 2.8 2.5 4 2.2 5.4 2.1 7 2 8.7 2 13.4 2.1 15.1c.1 1.6.4 3 1.6 4.2 1.2 1.2 2.6 1.5 4.2 1.6 1.7.1 6.5.1 8.2 0 1.6-.1 3-.4 4.2-1.6 1.2-1.2 1.5-2.6 1.6-4.2.1-1.7.1-6.4 0-8.1zM19.8 17c-.3.9-1 1.6-1.9 1.9-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4c-.9-.3-1.6-1-1.9-1.9-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9c.3-.9 1-1.6 1.9-1.9C7.4 2.8 10.5 2.9 12 2.9s4.6-.1 5.9.4c.9.3 1.6 1 1.9 1.9.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="https://citruscleaning.ca/residential.html">Residential</a></li>
+          <li><a href="https://citruscleaning.ca/commercial.html">Commercial</a></li>
+          <li><a href="https://citruscleaning.ca/get-a-quote.html">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="https://citruscleaning.ca/contact-us.html">Contact</a></li>
+          <li><a href="https://citruscleaning.ca/blog.html">Blog</a></li>
+          <li><a href="https://www.facebook.com/pg/CitrusCleaningCalgary/reviews/" target="_blank" rel="noopener">Leave a Review</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:14039224515">403-922-4515</a></li>
+          <li><a href="mailto:info@citruscleaning.ca">info@citruscleaning.ca</a></li>
+          <li>Calgary and the area</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© <span id="yr">2026</span> Citrus Cleaning Inc. All rights reserved.</span>
+      <span><a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Design by Cleaning Digital.</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="peek" id="peek"></div>
+<div class="modal" id="modal"><div class="box"><button class="x" aria-label="Close">×</button><div id="vid"></div></div></div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// commercial hover peek (falls back to commercial photo until new images are added)
+const peek=document.getElementById('peek');
+document.querySelectorAll('.clist a').forEach(a=>{
+  const bg=`url(${a.dataset.img}), url(images/commercial-bg.jpg)`;
+  a.querySelector('.thumb').style.backgroundImage=bg;
+  a.addEventListener('mouseenter',()=>{peek.style.backgroundImage=bg;peek.classList.add('on')});
+  a.addEventListener('mouseleave',()=>peek.classList.remove('on'));
+  a.addEventListener('mousemove',e=>{peek.style.left=e.clientX+'px';peek.style.top=e.clientY+'px'});
+});
+// reviews arrows
+const tr=document.getElementById('track');
+document.querySelectorAll('.arrows button').forEach(b=>b.onclick=()=>tr.scrollBy({left:400*b.dataset.dir,behavior:'smooth'}));
+// video modal
+const modal=document.getElementById('modal'),vid=document.getElementById('vid');
+document.querySelectorAll('[data-video]').forEach(b=>b.onclick=()=>{vid.innerHTML='<iframe src="https://www.youtube.com/embed/fXuCLgquYng?autoplay=1" allow="autoplay; encrypted-media" allowfullscreen title="Our Team in Action"></iframe>';modal.classList.add('on')});
+modal.onclick=e=>{if(e.target===modal||e.target.classList.contains('x')){modal.classList.remove('on');vid.innerHTML=''}};
+// quote form -> email
+document.getElementById('qform').onsubmit=e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const body=`Service: ${f.get('service')}\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nEmail: ${f.get('email')}\n\n${f.get('message')}`;
+  location.href='mailto:info@citruscleaning.ca?subject='+encodeURIComponent('Free Quote Request - '+f.get('service'))+'&body='+encodeURIComponent(body);
+};
+</script>
+</body>
+</html>

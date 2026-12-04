@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classic Cleaning Services LTD | Quality Counts | Calgary Cleaning</title>
+<meta name="description" content="Classic Cleaning Services LTD: post construction, commercial, industrial, residential, move in / move out and carpet and upholstery cleaning in Calgary and surrounding areas.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2C3291;--night:#141846;--deep:#0E1136;--amber:#F2B228;--amber-2:#FFC94D;
+  --wax:#EEF0F7;--paper:#FFFFFF;--steel:#4B5070;--line:#D8DCEA;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,sans-serif;color:var(--night);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1260px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-stretch:115%;font-weight:850;line-height:1.02;letter-spacing:-.015em}
+h2{font-size:clamp(36px,4.8vw,66px)}
+.lede{font-size:19px;color:var(--steel);max-width:46ch}
+
+/* signature corner brackets */
+.corners{position:relative}
+.corners::before,.corners::after{content:"";position:absolute;width:52px;height:52px;border:6px solid var(--amber);pointer-events:none;z-index:3}
+.corners::before{top:-16px;left:-16px;border-right:0;border-bottom:0}
+.corners::after{bottom:-16px;right:-16px;border-left:0;border-top:0}
+
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;padding:16px 26px;border-radius:999px;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-amber{background:var(--amber);color:var(--deep)}
+.btn-amber:hover{background:var(--amber-2)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--night)}
+
+/* top line + header */
+.topline{background:var(--deep);color:#C9CDEB;font-size:14px}
+.topline .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.topline a{text-decoration:none;color:#fff;font-weight:600}
+.topline em{font-style:normal;color:var(--amber)}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:64px;height:auto}
+.brand strong{display:block;font-stretch:118%;font-weight:850;font-size:19px;line-height:1.08;color:var(--ink)}
+.brand span{font-size:13.5px;color:var(--steel)}
+nav.main{display:flex;align-items:center;gap:30px}
+nav.main a{text-decoration:none;font-weight:600;font-size:16px;color:var(--night);position:relative}
+nav.main a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+nav.main a:not(.btn):hover::after{transform:scaleX(1)}
+nav.main .btn{padding:12px 20px;font-size:15px}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.menu-btn span{display:block;width:26px;height:3px;background:var(--ink);margin:5px 0;border-radius:2px}
+
+/* HERO */
+.hero{position:relative;color:#fff;background:var(--deep);overflow:hidden;min-height:min(92vh,860px);display:flex;flex-direction:column}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 60%;transform:scale(1.04)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(14,17,54,.96) 0%,rgba(20,24,70,.86) 40%,rgba(44,50,145,.3) 75%,rgba(14,17,54,.15) 100%)}
+.hero > .wrap{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:90px 0 60px}
+.hero-frame{position:absolute;inset:30px 30px 110px;z-index:1;pointer-events:none}
+.hero-frame::before,.hero-frame::after{width:90px;height:90px;border-width:7px}
+.hero-frame::before{top:0;left:0}
+.hero-frame::after{bottom:0;right:0}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:8px 16px 8px 8px;border-radius:999px;font-size:15px;font-weight:600;color:#E6E8FA;backdrop-filter:blur(6px)}
+.kicker b{background:var(--amber);color:var(--deep);border-radius:999px;padding:3px 10px;font-size:13.5px}
+.hero h1{margin-top:26px;font-size:clamp(44px,6.4vw,104px);font-stretch:118%;font-weight:900;line-height:.95;letter-spacing:-.025em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--amber)}
+.hero p.lead{margin-top:28px;font-size:clamp(18px,1.6vw,21px);color:#DADDF3;max-width:38ch}
+.hero .actions{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap}
+.badge{justify-self:center;position:relative;width:min(300px,70vw);aspect-ratio:1}
+.badge svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
+.badge svg.ring text{font-family:"Archivo",sans-serif;font-stretch:118%;font-weight:800;font-size:15.2px;letter-spacing:3px;fill:#fff}
+.badge .core{position:absolute;inset:22%;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 0 10px rgba(242,178,40,.9)}
+.badge .core img{width:80%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.badge svg.ring,.marquee .track{animation:none}}
+.hero-bar{position:relative;z-index:2;background:rgba(14,17,54,.72);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.14)}
+.hero-bar .wrap{display:grid;grid-template-columns:repeat(3,1fr) auto;align-items:center}
+.hb{display:flex;align-items:center;gap:14px;padding:22px 20px;font-weight:700;font-size:17px;border-left:1px solid rgba(255,255,255,.14)}
+.hb:first-child{border-left:0;padding-left:0}
+.hb svg{width:30px;height:30px;color:var(--amber);flex:none}
+.hb-call{padding:18px 0 18px 24px;text-decoration:none;text-align:right;border-left:1px solid rgba(255,255,255,.14)}
+.hb-call small{display:block;font-size:13px;color:#B9BEE3;font-weight:500}
+.hb-call strong{font-stretch:115%;font-size:22px;color:var(--amber)}
+
+/* marquee */
+.marquee{background:var(--amber);overflow:hidden;border-block:3px solid var(--deep)}
+.marquee .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee span{display:flex;align-items:center;gap:34px;padding:18px 34px 18px 0;font-stretch:122%;font-weight:900;font-size:clamp(22px,2.6vw,34px);color:var(--deep);white-space:nowrap}
+.marquee i{display:inline-block;width:22px;height:22px;border-top:5px solid var(--deep);border-left:5px solid var(--deep)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* services accordion */
+.services{padding:clamp(90px,10vw,140px) 0 clamp(80px,9vw,120px)}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:54px}
+.panels{display:flex;gap:14px;height:600px}
+.panel{position:relative;flex:1;min-width:0;overflow:hidden;border-radius:6px;cursor:pointer;transition:flex .6s cubic-bezier(.2,.7,.2,1);background:var(--night);border:0;text-align:left;color:#fff;font:inherit;padding:0}
+.panel.on{flex:3.2;cursor:default}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.panel:hover img{transform:scale(1.04)}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,17,54,.1) 30%,rgba(14,17,54,.92) 100%);transition:background .4s}
+.panel:not(.on)::after{background:linear-gradient(180deg,rgba(14,17,54,.45),rgba(14,17,54,.88))}
+.panel .vtitle{position:absolute;z-index:2;left:50%;bottom:34px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-stretch:118%;font-weight:850;font-size:26px;white-space:nowrap;transition:opacity .3s}
+.panel.on .vtitle{opacity:0}
+.panel .body{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:36px 38px;opacity:0;transform:translateY(20px);transition:opacity .4s .15s,transform .5s .15s}
+.panel.on .body{opacity:1;transform:none}
+.panel h3{font-size:clamp(28px,3vw,44px)}
+.panel p{margin-top:10px;font-size:18px;color:#DCDFF5;max-width:40ch}
+.panel .go{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:var(--deep);font-weight:700;padding:12px 20px;border-radius:999px;text-decoration:none;font-size:15px}
+.panel .go svg{width:18px;height:18px}
+.panel .tagc{position:absolute;z-index:2;top:22px;left:22px;width:40px;height:40px;border-top:5px solid var(--amber);border-left:5px solid var(--amber)}
+
+/* gallery */
+.gallery{background:var(--deep);color:#fff;padding:clamp(90px,10vw,140px) 0;position:relative;overflow:hidden}
+.gallery .ghost{position:absolute;right:-2vw;top:40px;font-stretch:125%;font-weight:900;font-size:clamp(90px,15vw,240px);line-height:.85;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.08);pointer-events:none;text-align:right}
+.gl-head{position:relative;display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.gl-head p{color:#B9BEE3;max-width:42ch;font-size:18px}
+.bento{position:relative;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:240px 240px 220px;gap:16px}
+.bento figure{position:relative;overflow:hidden;border-radius:6px;background:#22265a}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.bento figure:hover img{transform:scale(1.05)}
+.bento figcaption{position:absolute;left:16px;bottom:16px;background:rgba(14,17,54,.78);backdrop-filter:blur(6px);color:#fff;font-weight:600;font-size:14.5px;padding:8px 14px;border-radius:999px;display:flex;gap:8px;align-items:center}
+.bento figcaption b{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.b1{grid-column:1/8;grid-row:1/3}
+.b2{grid-column:8/13;grid-row:1/2}
+.b3{grid-column:8/13;grid-row:2/4}
+.b4{grid-column:1/4;grid-row:3/4}
+.b5{grid-column:4/8;grid-row:3/4}
+
+/* packages */
+.packages{padding:clamp(90px,10vw,140px) 0;background:var(--wax);position:relative;overflow:hidden}
+.pk-head{text-align:center;max-width:740px;margin:0 auto 70px}
+.pk-head .lede{margin:16px auto 0}
+.pk-grid{display:grid;grid-template-columns:1fr 1.08fr 1fr;gap:26px;align-items:stretch}
+.pk{background:#fff;border-radius:8px;padding:40px 34px 34px;display:flex;flex-direction:column;position:relative;box-shadow:0 1px 0 var(--line),0 24px 50px -30px rgba(20,24,70,.35)}
+.pk .ic{width:58px;height:58px;border-radius:14px;display:grid;place-items:center;background:var(--wax);color:var(--ink);margin-bottom:22px}
+.pk .ic svg{width:30px;height:30px}
+.pk h3{font-size:32px;color:var(--ink)}
+.pk .for{margin-top:8px;color:var(--steel);font-size:16.5px;min-height:3.2em}
+.pk ul{list-style:none;margin:24px 0 30px;flex:1}
+.pk li{display:flex;gap:12px;padding:10px 0;font-size:16.5px;border-bottom:1px dashed var(--line)}
+.pk li:last-child{border-bottom:0}
+.pk li svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--ink)}
+.pk .btn{justify-content:center}
+.pk.mid{background:linear-gradient(165deg,var(--ink),var(--night));color:#fff;transform:translateY(-22px);box-shadow:0 40px 80px -30px rgba(20,24,70,.7)}
+.pk.mid .ic{background:var(--amber);color:var(--deep)}
+.pk.mid h3{color:#fff}
+.pk.mid .for{color:#C9CDEB}
+.pk.mid li{border-color:rgba(255,255,255,.18)}
+.pk.mid li svg{color:var(--amber)}
+.pk.top .ic{background:var(--deep);color:var(--amber)}
+.pk .ribbon{position:absolute;top:22px;right:22px;background:var(--amber);color:var(--deep);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+.pk .sub{font-weight:700;color:var(--night);border-bottom:0!important;padding-bottom:4px}
+
+/* testimonials */
+.voices{background:var(--amber);padding:clamp(90px,10vw,130px) 0;position:relative;overflow:hidden}
+.voices .qbig{position:absolute;left:-30px;top:-80px;font-stretch:125%;font-weight:900;font-size:440px;line-height:1;color:rgba(14,17,54,.08);pointer-events:none}
+.vc-head{position:relative;display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.vc-head h2{color:var(--deep)}
+.vc-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quote{background:var(--deep);color:#fff;padding:38px 32px 30px;border-radius:8px;display:flex;flex-direction:column;justify-content:space-between;min-height:290px}
+.quote:nth-child(2){transform:translateY(34px);background:#fff;color:var(--deep)}
+.quote .qm{font-stretch:125%;font-weight:900;font-size:76px;line-height:.6;color:var(--amber);height:40px}
+.quote:nth-child(2) .qm{color:var(--ink)}
+.quote blockquote{font-size:22px;font-weight:600;line-height:1.35;font-stretch:105%;margin-top:14px}
+.quote cite{display:flex;align-items:center;gap:12px;margin-top:26px;font-style:normal;font-weight:600;font-size:15.5px;opacity:.9}
+.quote cite i{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--amber)}
+.quote:nth-child(2) cite i{background:var(--wax);color:var(--ink)}
+
+/* about */
+.about{padding:clamp(110px,12vw,170px) 0 clamp(90px,10vw,140px)}
+.ab-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(40px,7vw,100px);align-items:center}
+.ab-media{position:relative;padding:0 0 70px 0}
+.ab-media .main{aspect-ratio:4/5;overflow:hidden;border-radius:6px}
+.ab-media .main img{width:100%;height:100%;object-fit:cover}
+.ab-media .inset{position:absolute;right:-30px;bottom:0;width:52%;aspect-ratio:1;border-radius:6px;overflow:hidden;border:10px solid #fff;box-shadow:0 30px 60px -20px rgba(20,24,70,.45)}
+.ab-media .inset img{width:100%;height:100%;object-fit:cover}
+.ab-media .seal{position:absolute;left:-26px;top:40px;width:128px;height:128px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 20px 40px -10px rgba(20,24,70,.4)}
+.ab-media .seal img{width:84%}
+.ab-copy > p{margin-top:24px;font-size:20px;color:var(--steel)}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}
+.mv div{background:var(--wax);border-radius:8px;padding:26px 24px;border-top:5px solid var(--ink)}
+.mv div:last-child{border-top-color:var(--amber)}
+.mv h3{font-size:21px;margin-bottom:8px;color:var(--ink)}
+.mv p{color:var(--steel);font-size:16.5px}
+.why{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;list-style:none}
+.why li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.why span{width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;flex:none}
+.why svg{width:15px;height:15px}
+
+/* contact */
+.contact{position:relative;color:#fff;background:var(--deep);padding:clamp(90px,10vw,140px) 0;overflow:hidden}
+.contact .bg{position:absolute;inset:0;background-size:cover;background-position:center 45%}
+.contact .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,17,54,.97) 10%,rgba(14,17,54,.85) 55%,rgba(14,17,54,.55))}
+.ct-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.bigphone{display:block;margin-top:22px;white-space:nowrap;font-stretch:122%;font-weight:900;font-size:clamp(32px,4.6vw,66px);color:var(--amber);text-decoration:none;line-height:1}
+.bigphone:hover{color:var(--amber-2)}
+.ct-sub{margin-top:14px;color:#C9CDEB;font-size:18px}
+.ct-actions{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.ct-cards{display:grid;gap:14px}
+.ct-card{display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);border-radius:10px;padding:20px 22px;text-decoration:none;transition:background .2s,border-color .2s}
+a.ct-card:hover{background:rgba(255,255,255,.12);border-color:var(--amber)}
+.ct-card .i{width:48px;height:48px;border-radius:12px;background:var(--amber);color:var(--deep);display:grid;place-items:center;flex:none}
+.ct-card .i svg{width:24px;height:24px}
+.ct-card small{display:block;color:#B9BEE3;font-size:14px}
+.ct-card strong{font-size:17.5px;font-weight:700}
+
+/* footer */
+footer{background:#0A0C2A;color:#C9CDEB}
+.ft-top{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:56px 0 40px;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.1)}
+.ft-brand{display:flex;align-items:center;gap:18px}
+.ft-brand .lg{width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.ft-brand .lg img{width:84%}
+.ft-brand strong{display:block;color:#fff;font-stretch:118%;font-weight:850;font-size:22px}
+.ft-brand em{font-style:normal;color:var(--amber);font-weight:600}
+.ft-nav{display:flex;gap:28px;flex-wrap:wrap}
+.ft-nav a{text-decoration:none;color:#fff;font-weight:600}
+.ft-nav a:hover{color:var(--amber)}
+.ft-bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 26px;font-size:14.5px}
+.ft-bot a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.ft-bot a:hover{color:var(--amber)}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+
+/* responsive */
+@media (max-width:1080px){
+  .hero > .wrap{grid-template-columns:1fr;padding:70px 0 50px}
+  .badge{width:220px;justify-self:start}
+  .hero-bar .wrap{grid-template-columns:1fr 1fr}
+  .hb:nth-child(3){border-left:0;padding-left:0}
+  .hb-call{text-align:left}
+  .panels{flex-direction:column;height:auto}
+  .panel,.panel.on{flex:none;height:340px;cursor:default}
+  .panel::after,.panel:not(.on)::after{background:linear-gradient(180deg,rgba(14,17,54,.15) 0%,rgba(14,17,54,.55) 40%,rgba(14,17,54,.95) 100%)}
+  .panel .body{transition:none}
+  .panel .vtitle{display:none}
+  .panel .body{opacity:1;transform:none;padding:26px}
+  .pk-grid{grid-template-columns:1fr;max-width:540px;margin-inline:auto}
+  .pk.mid{transform:none}
+  .vc-grid{grid-template-columns:1fr}
+  .quote:nth-child(2){transform:none}
+  .ab-grid,.ct-grid{grid-template-columns:1fr}
+  .ab-media{max-width:560px}
+  .ab-media .inset{right:0}
+}
+@media (max-width:860px){
+  nav.main{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line);display:none}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 0;border-bottom:1px solid var(--line)}
+  nav.main a:not(.btn)::after{display:none}
+  nav.main .btn{margin-top:14px;justify-content:center;border-bottom:0}
+  .menu-btn{display:block}
+  .hero-frame{inset:16px 16px 16px}
+  .hero-frame::before,.hero-frame::after{width:50px;height:50px;border-width:5px}
+  .hero-bar .wrap{grid-template-columns:1fr}
+  .hb,.hb-call{border-left:0;padding:16px 0;border-top:1px solid rgba(255,255,255,.12)}
+  .hb:first-child{border-top:0}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:170px}
+  .b1{grid-column:1/3;grid-row:span 2}
+  .b2,.b3,.b4,.b5{grid-column:auto;grid-row:span 1}
+  .mv,.why{grid-template-columns:1fr}
+  .topline .tl-tag{display:none}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .brand img{width:52px}
+  .brand strong{font-size:16px}
+  .brand span{display:none}
+  .kicker{font-size:13.5px}
+  .badge{display:none}
+  .panel,.panel.on{height:300px}
+  .ab-media .seal{width:96px;height:96px;left:-6px}
+  .corners::before,.corners::after{width:34px;height:34px;border-width:4px}
+}
+</style>
+</head>
+<body>
+
+<div class="topline">
+  <div class="wrap">
+    <span class="tl-tag">We don't cut corners, we clean them. <em>Quality Counts.</em></span>
+    <span>Call or WhatsApp <a href="tel:+14039932378">+1 (403) 993-2378</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Classic Cleaning Services LTD home">
+      <img src="images/logo.png" alt="Classic Cleaning Services logo">
+      <div><strong>Classic Cleaning<br>Services LTD</strong><span>Calgary, Alberta</span></div>
+    </a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="main" id="nav">
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-amber" href="https://wa.me/14039932378" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Chat on WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('images/polished-hall-floor.jpg')"></div>
+  <div class="hero-frame corners" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker"><b>Calgary</b>Homes, offices, warehouses and job sites</span>
+      <h1><span>A cleaner space,</span><span class="l2">a brighter life.</span></h1>
+      <p class="lead">Professional cleaning, reliable teams and eco friendly chemicals. We don't cut corners, we clean them.</p>
+      <div class="actions">
+        <a class="btn btn-amber" href="https://wa.me/14039932378" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Chat on WhatsApp</a>
+        <a class="btn btn-ghost" href="#gallery">View gallery</a>
+      </div>
+    </div>
+    <div class="badge" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 300 300"><defs><path id="circ" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs><text><textPath href="#circ">QUALITY COUNTS &#8226; WE DON'T CUT CORNERS &#8226; WE CLEAN THEM &#8226;</textPath></text></svg>
+      <div class="core"><img src="images/logo.png" alt=""></div>
+    </div>
+  </div>
+  <div class="hero-bar">
+    <div class="wrap">
+      <div class="hb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.3 7.2 16.9l.9-5.4L4.2 7.7l5.4-.8z"/></svg>Professional cleaning</div>
+      <div class="hb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 010 6.8M18 14.8c1.9.6 3.1 2.4 3.5 5.2"/></svg>Reliable teams</div>
+      <div class="hb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l7-7"/></svg>Eco friendly chemicals</div>
+      <a class="hb-call" href="tel:+14039932378"><small>Call or WhatsApp</small><strong>+1 (403) 993-2378</strong></a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Post Construction<i></i>Commercial<i></i>Industrial<i></i>Residential<i></i>Move In / Move Out<i></i>Carpet &amp; Upholstery<i></i></span>
+  <span>Post Construction<i></i>Commercial<i></i>Industrial<i></i>Residential<i></i>Move In / Move Out<i></i>Carpet &amp; Upholstery<i></i></span>
+</div></div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sv-head">
+      <h2>Our services</h2>
+      <p class="lede">We deliver tailored cleaning services for homes and businesses: reliable, efficient and eco friendly.</p>
+    </div>
+    <div class="panels">
+      <div class="panel on" tabindex="0" role="button" aria-expanded="true">
+        <img src="images/post-construction.jpg" alt="Post construction clean in a new commercial space, wiping window sills and sweeping">
+        <span class="tagc"></span><span class="vtitle">Post Construction</span>
+        <div class="body"><h3>Post Construction</h3><p>Detailed cleaning, restoration, dust and flood.</p><a class="go" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20Post%20Construction%20cleaning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Ask on WhatsApp</a></div>
+      </div>
+      <div class="panel" tabindex="0" role="button" aria-expanded="false">
+        <img src="images/commercial-office.jpg" alt="Clean open-plan Calgary office in the evening">
+        <span class="tagc"></span><span class="vtitle">Commercial / Industrial</span>
+        <div class="body"><h3>Commercial / Industrial</h3><p>Offices, warehouses and restaurants.</p><a class="go" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20Commercial%20%2F%20Industrial%20cleaning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Ask on WhatsApp</a></div>
+      </div>
+      <div class="panel" tabindex="0" role="button" aria-expanded="false">
+        <img src="images/residential-kitchen.jpg" alt="Spotless condo kitchen after a residential clean">
+        <span class="tagc"></span><span class="vtitle">Residential</span>
+        <div class="body"><h3>Residential</h3><p>Homes, apartments, condos, move in / move out.</p><a class="go" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20Residential%20cleaning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Ask on WhatsApp</a></div>
+      </div>
+      <div class="panel" tabindex="0" role="button" aria-expanded="false">
+        <img src="images/carpet-steam-cleaning.jpg" alt="Carpet being steam cleaned with a wand">
+        <span class="tagc"></span><span class="vtitle">Carpet &amp; Upholstery</span>
+        <div class="body"><h3>Carpet &amp; Upholstery</h3><p>Steam cleaning.</p><a class="go" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20Carpet%20%26%20Upholstery%20cleaning" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Ask on WhatsApp</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="ghost" aria-hidden="true">Quality<br>counts</div>
+  <div class="wrap">
+    <div class="gl-head">
+      <h2>Gallery</h2>
+      <p>Real floors from real jobs. Scrubbed, stripped, waxed and finished to a shine you can see the lights in.</p>
+    </div>
+    <div class="bento">
+      <figure class="b1"><img src="images/polished-hall-floor.jpg" alt="Polished hall floor reflecting the windows" loading="lazy"><figcaption><b></b>Floor stripping and waxing</figcaption></figure>
+      <figure class="b2"><img src="images/floor-after.jpg" alt="High gloss floor finish close up" loading="lazy"><figcaption><b></b>After</figcaption></figure>
+      <figure class="b3"><img src="images/floor-before.jpg" alt="Commercial room with cleaning equipment on site" loading="lazy"><figcaption><b></b>Before</figcaption></figure>
+      <figure class="b4"><img src="images/floor-scrubbing.jpg" alt="Full floor scrub in progress" loading="lazy"><figcaption><b></b>Full floor scrubbing</figcaption></figure>
+      <figure class="b5"><img src="images/calgary-night.jpg" alt="Calgary skyline at night in winter" loading="lazy"><figcaption><b></b>Calgary</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="packages" id="packages">
+  <div class="wrap">
+    <div class="pk-head">
+      <h2>Affordable cleaning packages</h2>
+      <p class="lede">Pick a starting point and message us on WhatsApp. We'll confirm the details for your space.</p>
+    </div>
+    <div class="pk-grid">
+      <article class="pk">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h6l1 3v9a1 1 0 01-1 1H8a1 1 0 01-1-1v-9z"/><path d="M9 8V5h4l3-2M16 6h3M16 9l2 1M16 3l2-1"/></svg></div>
+        <h3>Basic</h3>
+        <p class="for">Ideal for small businesses and homes.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>General cleaning</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Floor sweeping and mopping</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Dusting</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Surface cleaning</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Washroom cleaning</li>
+        </ul>
+        <a class="btn btn-ink" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20the%20Basic%20Cleaning%20Package" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Chat on WhatsApp</a>
+      </article>
+      <article class="pk mid">
+        <span class="ribbon">Medium-sized spaces</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-2 12H6z"/><path d="M6 8a6 6 0 0112 0"/><path d="M9 13h6"/></svg></div>
+        <h3>Standard</h3>
+        <p class="for">Perfect for medium-sized spaces.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>General cleaning</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Kitchen deep cleaning</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Wiping down walls</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Full floor scrubbing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Floor stripping and waxing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Internal window cleaning</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Full washroom scrub</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Washroom deodorizing</li>
+        </ul>
+        <a class="btn btn-amber" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20the%20Standard%20Cleaning%20Package" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Chat on WhatsApp</a>
+      </article>
+      <article class="pk top">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-3v19M12 8h8v13"/><path d="M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2M2 21h20"/></svg></div>
+        <h3>Premium</h3>
+        <p class="for">Complete home or office deep clean.</p>
+        <ul>
+          <li class="sub">The total package, covering:</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Offices</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Homes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Commercial and industrial areas</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Health facilities</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Interior and exterior window cleaning (excluding high-rise buildings)</li>
+        </ul>
+        <a class="btn btn-ink" href="https://wa.me/14039932378?text=Hello%20I%20am%20interested%20in%20the%20Premium%20Cleaning%20Package" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Chat on WhatsApp</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="voices" id="reviews">
+  <div class="wrap">
+    <div class="vc-head"><h2>What clients say</h2></div>
+    <div class="vc-grid">
+      <figure class="quote"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Fast, professional and excellent results. Highly recommended!</blockquote><cite><i>H</i>Happy client</cite></figure>
+      <figure class="quote"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>The team left our office spotless. Superb service and great communication.</blockquote><cite><i>B</i>Business owner</cite></figure>
+      <figure class="quote"><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Transformed my living room carpet. It looked brand new!</blockquote><cite><i>H</i>Homeowner</cite></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap ab-grid">
+    <div class="ab-media">
+      <div class="main"><img src="images/polished-hall-portrait.jpg" alt="Freshly finished floor in a bright hall" loading="lazy"></div>
+      <div class="inset"><img src="images/floor-scrubbing-square.jpg" alt="Floor scrubbing in progress" loading="lazy"></div>
+      <div class="seal"><img src="images/logo.png" alt=""></div>
+    </div>
+    <div class="ab-copy">
+      <h2>About us</h2>
+      <p>Classic Cleaning Services LTD is dedicated to transforming homes and businesses through professional, reliable and detail-oriented cleaning solutions.</p>
+      <div class="mv">
+        <div><h3>Our mission</h3><p>To deliver spotless, reliable and transformative cleaning solutions that elevate comfort, health and productivity.</p></div>
+        <div><h3>Our vision</h3><p>To become Canada's most trusted cleaning brand, known for exceptional quality and a commitment to redefining what clean truly means.</p></div>
+      </div>
+      <ul class="why">
+        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Certified technicians</li>
+        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Eco friendly methods and products</li>
+        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Transparent pricing and flexible scheduling</li>
+        <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Calgary and surrounding area coverage</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="bg" style="background-image:url('images/calgary-day.jpg')"></div>
+  <div class="wrap ct-grid">
+    <div>
+      <h2>Contact us</h2>
+      <a class="bigphone" href="tel:+14039932378">+1 (403) 993-2378</a>
+      <p class="ct-sub">Call, text or WhatsApp. Same number.</p>
+      <div class="ct-actions">
+        <a class="btn btn-amber" href="https://wa.me/14039932378" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Chat on WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:classicleanz@gmail.com">Email us</a>
+      </div>
+    </div>
+    <div class="ct-cards">
+      <a class="ct-card" href="mailto:classicleanz@gmail.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Email</small><strong>classicleanz@gmail.com</strong></div></a>
+      <div class="ct-card"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Location</small><strong>259 Nolanhurst Crescent NW, Calgary, Alberta T3R 0Z5</strong></div></div>
+      <a class="ct-card" href="https://www.instagram.com/classicleanz/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><div><small>Instagram</small><strong>@classicleanz</strong></div></a>
+      <div class="ct-card"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 008 7.5V10H5v4h3v7h4v-7h3l1-4h-4V7.5a1 1 0 011-1h3z"/></svg></span><div><small>Facebook</small><strong>Classic Cleaning</strong></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand"><span class="lg"><img src="images/logo.png" alt="Classic Cleaning Services logo"></span><div><strong>Classic Cleaning Services LTD</strong><em>Quality Counts</em></div></div>
+      <nav class="ft-nav" aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="ft-bot">
+      <span>Quality Counts &copy; 2025 Classic Cleaning Services LTD</span>
+      <span><a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Design by Cleaning Digital.</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/14039932378" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg></a>
+
+<script>
+(function(){
+  var ps=document.querySelectorAll('.panel');
+  function act(p){ps.forEach(function(x){var on=x===p;x.classList.toggle('on',on);x.setAttribute('aria-expanded',on)})}
+  ps.forEach(function(p){
+    p.addEventListener('mouseenter',function(){if(window.innerWidth>1080)act(p)});
+    p.addEventListener('focus',function(){act(p)});
+    p.addEventListener('click',function(){act(p)});
+    p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act(p)}});
+  });
+  var mb=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')})});
+})();
+</script>
+</body>
+</html>
