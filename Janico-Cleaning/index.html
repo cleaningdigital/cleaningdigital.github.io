@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janico Cleaning | Janitorial, Carpet, Floor Care and Hood Cleaning in Calgary</title>
+<meta name="description" content="Locally owned Calgary janitorial company since 1999. Residential and commercial cleaning, carpet cleaning, floor care, pressure washing and certified kitchen hood cleaning.">
+<link rel="icon" href="images/janico-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#343a8f; --navy-deep:#1b1f55; --ink:#11143a;
+  --red:#e0303c; --red-dark:#b81f2a;
+  --paper:#f2efe8; --paper-2:#e8e4da; --white:#fff;
+  --line:rgba(17,20,58,.14); --muted:#565a7a;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --sans:'Archivo',system-ui,sans-serif;
+  --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.wide{font-stretch:125%}
+.cond{font-stretch:70%}
+
+/* ---------- utility strip ---------- */
+.strip{background:var(--ink);color:#cfd1ec}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:40px;font-size:13px}
+.strip b{color:#fff;font-weight:600}
+.strip .dot{display:inline-block;width:6px;height:6px;background:var(--red);border-radius:50%;margin:0 10px 1px}
+.strip-r{display:flex;gap:22px}
+.strip-r a:hover{color:#fff}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(242,239,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:62px;height:auto}
+.brand span{font-stretch:125%;font-weight:800;font-size:15px;letter-spacing:.06em;line-height:1.1;color:var(--navy)}
+.brand small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--muted);font-weight:400}
+nav ul{display:flex;list-style:none;gap:30px}
+nav a{font-size:15px;font-weight:500;position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--red);transition:width .25s}
+nav a:hover::after,nav a.on::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:15px 22px;border-radius:3px;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff;box-shadow:4px 4px 0 var(--navy-deep)}
+.btn-red:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--navy-deep)}
+.btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.burger{display:none;background:none;border:0;width:44px;height:44px}
+.burger i{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:.25s}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:64px 0 0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;background-position:-1px -1px}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(242,239,232,0) 60%,var(--paper));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:8px 14px 8px 8px;border-radius:40px;font-size:13.5px;font-weight:500}
+.kicker em{font-style:normal;background:var(--navy);color:#fff;font-family:var(--mono);font-size:11px;padding:4px 9px;border-radius:30px;letter-spacing:.06em}
+.hero h1{font-stretch:68%;font-weight:900;font-size:clamp(64px,10.2vw,150px);line-height:.86;letter-spacing:-.01em;text-transform:uppercase;margin:26px 0 26px;color:var(--navy-deep)}
+.hero h1 .strike{position:relative;color:var(--muted);display:inline-block}
+.hero h1 .strike::after{content:"";position:absolute;left:-2%;top:52%;height:.11em;width:0;background:var(--red);transform:rotate(-3deg);animation:strike 1s .7s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes strike{to{width:104%}}
+.hero h1 .r{color:var(--red)}
+.hero-lead{max-width:540px;font-size:19px;color:#2a2e57}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 0}
+.hero-cta .phone{display:flex;flex-direction:column;justify-content:center;padding:0 6px}
+.hero-cta .phone small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.hero-cta .phone b{font-size:22px;font-stretch:90%;font-weight:800;color:var(--navy)}
+.hero-left{padding-bottom:80px}
+.hero-visual{position:relative;align-self:stretch;min-height:640px}
+.shield{position:absolute;inset:0 0 -40px 0;clip-path:url(#crest)}
+.shield img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.shield-outline{position:absolute;inset:-14px -14px -54px 14px;pointer-events:none}
+.shield-outline svg{width:100%;height:100%;overflow:visible}
+.ticket{position:absolute;left:-58px;bottom:120px;z-index:3;background:#fff;width:250px;padding:18px 20px 18px 24px;box-shadow:0 18px 40px -12px rgba(17,20,58,.35);transform:rotate(-4deg);
+  -webkit-mask:radial-gradient(circle 7px at 0 50%,#0000 98%,#000) left/100% 100%;mask:radial-gradient(circle 7px at 0 50%,#0000 98%,#000)}
+.ticket::before{content:"";position:absolute;left:12px;top:12px;bottom:12px;border-left:2px dashed var(--paper-2)}
+.ticket .mono{color:var(--red);font-weight:600}
+.ticket strong{display:block;font-stretch:80%;font-size:26px;line-height:1.05;margin:6px 0 6px;text-transform:uppercase;color:var(--navy-deep)}
+.ticket p{font-size:13.5px;color:var(--muted);line-height:1.45}
+
+/* ---------- fact rail ---------- */
+.rail{position:relative;z-index:3;background:var(--navy);color:#fff}
+.rail .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:34px 26px 30px;border-left:1px solid rgba(255,255,255,.14)}
+.fact:last-child{border-right:1px solid rgba(255,255,255,.14)}
+.fact .big{font-stretch:70%;font-weight:900;font-size:60px;line-height:.9;letter-spacing:-.01em}
+.fact .big sup{font-size:.4em;color:#ff8b92;vertical-align:top;margin-left:2px}
+.fact p{margin-top:10px;font-size:14.5px;color:#cfd1ec;line-height:1.45;max-width:220px}
+
+/* ---------- section heads ---------- */
+section{position:relative}
+.sec{padding:120px 0}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--red);font-weight:600}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--red)}
+.h2{font-stretch:72%;font-weight:900;text-transform:uppercase;font-size:clamp(44px,6vw,84px);line-height:.9;color:var(--navy-deep);margin-top:18px;letter-spacing:-.005em}
+
+/* ---------- services ledger ---------- */
+.ledger-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.ledger-side{position:sticky;top:120px;align-self:start}
+.ledger-side p{margin-top:24px;color:#2a2e57;max-width:380px}
+.ledger-side .also{margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.ledger-side .also ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ledger-side .also li{font-size:14px;border:1px solid var(--line);background:#fff;padding:6px 12px;border-radius:30px}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:70px 1fr 44px;gap:18px;align-items:start;padding:28px 0 26px;border-bottom:1px solid var(--line);position:relative;cursor:default;transition:padding .3s}
+.row .no{font-family:var(--mono);font-size:13px;color:var(--red);padding-top:10px}
+.row h3{font-stretch:78%;font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1;text-transform:uppercase;color:var(--navy-deep);transition:color .25s}
+.row .tags{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14.5px;color:var(--muted)}
+.row .tags span::before{content:"+ ";color:var(--red);font-weight:700}
+.row .arw{width:44px;height:44px;border:1.5px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:.3s;margin-top:2px}
+.row:hover h3{color:var(--red)}
+.row:hover .arw{background:var(--red);border-color:var(--red);color:#fff;transform:rotate(-45deg)}
+.row .thumb{display:none}
+.peek{position:fixed;left:0;top:0;width:300px;height:220px;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);transition:opacity .25s,transform .25s;clip-path:polygon(0 0,86% 0,100% 18%,100% 100%,0 100%);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.peek.show{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
+.peek img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- philosophy band ---------- */
+.philo{background:var(--navy-deep);color:#fff;overflow:hidden}
+.philo .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center;padding-top:110px;padding-bottom:110px}
+.philo blockquote{font-stretch:72%;font-weight:900;text-transform:uppercase;font-size:clamp(46px,6.4vw,96px);line-height:.92}
+.philo blockquote .r{color:var(--red)}
+.philo blockquote .ghost{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.55)}
+.philo-copy p{color:#cfd1ec;margin-top:16px}
+.philo-copy .mono{color:#ff8b92}
+.philo-strip{display:grid;grid-template-columns:1fr 1fr 1fr;height:320px}
+.philo-strip img{width:100%;height:100%;object-fit:cover;filter:grayscale(.15)}
+.philo-strip figure{position:relative;overflow:hidden}
+.philo-strip figcaption{position:absolute;left:16px;bottom:14px;color:#fff;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;background:rgba(17,20,58,.75);padding:6px 10px}
+
+/* ---------- industries ---------- */
+.ind-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.ind-head p{max-width:420px;color:#2a2e57}
+.wall{margin-top:56px;border-top:2px solid var(--ink)}
+.wall ul{list-style:none;display:flex;flex-wrap:wrap}
+.wall li{flex:1 1 auto;display:flex;align-items:baseline;gap:12px;padding:22px 26px 22px 0;border-bottom:1px solid var(--line);font-stretch:80%;font-weight:700;font-size:clamp(24px,2.5vw,34px);text-transform:uppercase;color:var(--navy-deep);transition:color .2s}
+.wall li .mono{color:var(--red);font-size:11px}
+.wall li:hover{color:var(--red)}
+.wall li.home{color:var(--red)}
+
+/* ---------- standard / audit ---------- */
+.std{background:var(--white)}
+.std .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.collage{position:relative;height:620px}
+.collage .a{position:absolute;left:0;top:0;width:78%;height:72%;clip-path:polygon(0 0,100% 0,100% 100%,14% 100%,0 86%)}
+.collage .b{position:absolute;right:0;bottom:0;width:50%;height:48%;border:10px solid #fff;box-shadow:0 20px 50px -15px rgba(17,20,58,.4)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .badge{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;padding:18px 20px;max-width:44%}
+.collage .badge strong{display:block;font-stretch:68%;font-size:30px;line-height:.95;text-transform:uppercase}
+.collage .badge span{font-size:13.5px;line-height:1.4;display:block;margin-top:6px;color:#ffe3e5}
+.audit{margin-top:34px;border:1.5px solid var(--ink);background:var(--paper)}
+.audit-top{display:flex;justify-content:space-between;padding:12px 18px;border-bottom:1.5px solid var(--ink);background:var(--ink);color:#fff}
+.audit ol{list-style:none;counter-reset:a}
+.audit li{display:grid;grid-template-columns:28px 1fr auto;gap:14px;align-items:center;padding:15px 18px;border-bottom:1px solid var(--line);font-size:16px;font-weight:500}
+.audit li:last-child{border-bottom:0}
+.audit .box{width:22px;height:22px;border:1.5px solid var(--ink);display:grid;place-items:center;background:#fff}
+.audit .box svg{width:14px;height:14px;stroke:var(--red);stroke-width:3;fill:none;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .5s}
+.audit li.ok .box svg{stroke-dashoffset:0}
+.audit li .mono{color:var(--muted);font-size:10.5px}
+
+/* ---------- specialty ---------- */
+.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
+.spec{position:relative;min-height:470px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:34px;overflow:hidden;background:var(--navy-deep)}
+.spec img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.spec::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,20,58,.08) 10%,rgba(17,20,58,.6) 50%,rgba(17,20,58,.96));z-index:1}
+.spec:hover img{transform:scale(1.05)}
+.spec > *:not(img){position:relative;z-index:2}
+.spec .mono{color:#ff8b92}
+.spec h3{font-stretch:72%;font-weight:900;font-size:clamp(34px,3.6vw,50px);line-height:.95;text-transform:uppercase;margin:10px 0 12px}
+.spec p{color:#dfe0f3;max-width:440px}
+.spec .corner{position:absolute;top:0;right:0;z-index:2;background:var(--red);font-family:var(--mono);font-size:11px;letter-spacing:.1em;padding:9px 14px;text-transform:uppercase}
+
+/* ---------- quote workflow ---------- */
+.quote{background:var(--paper-2)}
+.quote-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.quote-side p{margin-top:22px;color:#2a2e57;max-width:420px}
+.perks{list-style:none;margin-top:32px;display:grid;gap:12px}
+.perks li{display:flex;gap:14px;align-items:center;font-weight:600}
+.perks li i{width:34px;height:34px;flex:none;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal;font-size:15px}
+.direct{margin-top:36px;padding-top:26px;border-top:1px solid var(--line);display:grid;gap:6px;font-size:15px}
+.direct a{font-weight:700;color:var(--navy)}
+.form{background:#fff;border:1.5px solid var(--ink);box-shadow:10px 10px 0 var(--navy)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1.5px solid var(--ink)}
+.steps button{background:none;border:0;padding:16px 18px;text-align:left;border-right:1px solid var(--line);color:var(--muted)}
+.steps button:last-child{border-right:0}
+.steps button b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em}
+.steps button span{font-weight:700;font-size:15px}
+.steps button.on{background:var(--ink);color:#fff}
+.steps button.done{color:var(--navy)}
+.pane{display:none;padding:32px}
+.pane.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.pane h4{font-stretch:80%;font-size:28px;text-transform:uppercase;font-weight:800;color:var(--navy-deep);margin-bottom:6px}
+.pane .hint{color:var(--muted);font-size:14.5px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:inline-block;padding:11px 16px;border:1.5px solid var(--line);border-radius:4px;font-size:15px;font-weight:500;transition:.2s;cursor:pointer;user-select:none}
+.chip span:hover{border-color:var(--navy)}
+.chip input:checked + span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip input:focus-visible + span{outline:2px solid var(--red);outline-offset:2px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fields .full{grid-column:1/-1}
+.fields label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.fields input,.fields textarea,.fields select{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink)}
+.fields input:focus,.fields textarea:focus,.fields select:focus{outline:none;border-color:var(--navy);background:#fff}
+.pane-foot{display:flex;justify-content:space-between;align-items:center;margin-top:28px;gap:12px}
+.back{background:none;border:0;color:var(--muted);font-weight:600}
+.back:hover{color:var(--ink)}
+.thanks{text-align:center;padding:40px 10px}
+.thanks img{width:80px;margin:0 auto 14px}
+
+/* ---------- testimonials ---------- */
+.tst-grid{display:grid;grid-template-columns:320px 1fr;gap:70px;margin-top:56px;align-items:start}
+.who{list-style:none;border-top:2px solid var(--ink)}
+.who button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 0;display:grid;grid-template-columns:1fr auto;align-items:center;color:var(--muted)}
+.who button strong{display:block;color:var(--ink);font-size:17px}
+.who button small{font-size:14px}
+.who button i{font-style:normal;font-family:var(--mono);font-size:12px;opacity:0;transition:.2s;color:var(--red)}
+.who button.on strong{color:var(--red)}
+.who button.on i{opacity:1}
+.said{position:relative;min-height:300px}
+.said .q{display:none}
+.said .q.on{display:block;animation:fade .45s}
+.said .stars{color:var(--red);letter-spacing:4px;font-size:18px}
+.said blockquote{font-stretch:85%;font-weight:600;font-size:clamp(26px,2.8vw,38px);line-height:1.2;color:var(--navy-deep);margin:18px 0 26px;text-indent:-.4em}
+.said cite{font-style:normal;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.said .g{display:inline-flex;margin-top:30px;gap:10px;align-items:center;font-weight:700;color:var(--navy);border-bottom:2px solid var(--red);padding-bottom:3px}
+
+/* ---------- visit band ---------- */
+.visit{background:var(--red);color:#fff;overflow:hidden}
+.visit .wrap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding-top:70px;padding-bottom:70px}
+.visit h2{font-stretch:70%;font-weight:900;text-transform:uppercase;font-size:clamp(38px,4.6vw,68px);line-height:.92}
+.visit h2 span{display:block;color:var(--navy-deep)}
+.visit p{margin-top:14px;color:#ffe3e5;max-width:560px}
+.visit .btn-w{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--navy-deep)}
+.visit .btn-w:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--navy-deep)}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#b9bbdb;font-size:15px}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:44px;padding:80px 0 56px}
+.f-brand img{width:92px}
+.f-brand p.tag{font-stretch:80%;font-size:28px;line-height:1;font-weight:800;text-transform:uppercase;color:#fff;margin:18px 0 10px}
+footer h5{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#fff;font-weight:600;margin-bottom:18px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:#fff}
+.news{display:flex;margin-top:14px;border:1px solid rgba(255,255,255,.25)}
+.news input{flex:1;min-width:0;background:transparent;border:0;padding:13px 14px;color:#fff;font:inherit;font-size:15px}
+.news input::placeholder{color:#8689b3}
+.news button{background:var(--red);color:#fff;border:0;padding:0 18px;font-weight:700}
+.social{display:flex;gap:10px;margin-top:20px}
+.social a{width:40px;height:40px;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;border-radius:50%;transition:.2s}
+.social a:hover{background:var(--red);border-color:var(--red)}
+.social svg{width:17px;height:17px;fill:#fff}
+.f-bot{border-top:1px solid rgba(255,255,255,.12);padding:22px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px}
+.f-bot a{color:#fff;font-weight:600}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  nav ul{gap:20px}
+  .hero .wrap{grid-template-columns:1fr 1fr}
+  .ticket{left:-20px}
+  .philo .wrap,.std .wrap,.quote-grid,.ledger-grid{grid-template-columns:1fr;gap:50px}
+  .ledger-side{position:static}
+  .f-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .strip-l{display:none}.strip .wrap{justify-content:center}
+  nav{position:fixed;inset:84px 0 auto 0;background:var(--paper);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s}
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;gap:0;padding:10px 28px 24px}
+  nav li a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .burger{display:block}
+  header .btn-red{display:none}
+  .hero{padding-top:40px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-left{padding-bottom:20px}
+  .hero-visual{min-height:520px;margin:0 10px 70px}
+  .ticket{left:-6px;bottom:40px}
+  .rail .wrap{grid-template-columns:1fr 1fr}
+  .fact:nth-child(2n){border-right:1px solid rgba(255,255,255,.14)}
+  .fact:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.14)}
+  .spec-grid{grid-template-columns:1fr}
+  .tst-grid{grid-template-columns:1fr;gap:30px}
+  .philo-strip{grid-template-columns:1fr 1fr;height:auto}
+  .philo-strip figure{height:220px}
+  .philo-strip figure:last-child{display:none}
+  .visit .wrap{grid-template-columns:1fr}
+  .peek{display:none}
+  .row .thumb{display:block;grid-column:2/4;margin-top:16px;height:180px;overflow:hidden;clip-path:polygon(0 0,90% 0,100% 16%,100% 100%,0 100%)}
+  .row .thumb img{width:100%;height:100%;object-fit:cover}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .sec{padding:84px 0}
+  .strip-r a:first-child{display:none}
+  .brand small{display:none}
+  .brand img{width:54px}
+  .hero-visual{min-height:440px}
+  .ticket{width:210px}
+  .ticket strong{font-size:22px}
+  .fact{padding:24px 16px}
+  .fact .big{font-size:44px}
+  .row{grid-template-columns:44px 1fr 36px;gap:12px}
+  .row .arw{width:36px;height:36px}
+  .wall li{padding-right:18px}
+  .collage{height:460px}
+  .collage .badge{max-width:46%;padding:14px}.collage .badge strong{font-size:24px}
+  .steps button{padding:12px 10px}
+  .steps button span{font-size:13px}
+  .pane{padding:22px 18px}
+  .fields{grid-template-columns:1fr}
+  .form{box-shadow:6px 6px 0 var(--navy)}
+  .f-top{grid-template-columns:1fr;gap:36px}
+  .philo-strip{grid-template-columns:1fr}
+  .philo-strip figure:nth-child(2){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .strike::after{width:104%}}
+</style>
+</head>
+<body>
+
+<!-- crest clip path, mirrors the Janico shield -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="crest" clipPathUnits="objectBoundingBox">
+      <path d="M0.05,0 H0.95 Q1,0 1,0.04 V0.58 Q1,0.65 0.95,0.69 L0.56,0.975 Q0.5,1.01 0.44,0.975 L0.05,0.69 Q0,0.65 0,0.58 V0.04 Q0,0 0.05,0 Z"/>
+    </clipPath>
+  </defs>
+</svg>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-l">Locally owned and operated <span class="dot"></span> Not a franchise <span class="dot"></span> Serving Calgary since <b>1999</b></div>
+    <div class="strip-r">
+      <a href="mailto:info@janicocleaning.ca">info@janicocleaning.ca</a>
+      <span>Mon to Sat, 8:00 AM to 6:00 PM</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="https://www.janicocleaning.ca/" class="brand" aria-label="Janico Cleaning home">
+      <img src="images/janico-logo.png" alt="Janico Cleaning logo">
+      <span>JANICO CLEANING<small>Calgary, Alberta</small></span>
+    </a>
+    <nav id="nav">
+      <ul>
+        <li><a class="on" href="https://www.janicocleaning.ca/">Home</a></li>
+        <li><a href="https://www.janicocleaning.ca/about/">About Us</a></li>
+        <li><a href="https://www.janicocleaning.ca/services/">Our Services</a></li>
+        <li><a href="https://www.janicocleaning.ca/gallery/">Gallery</a></li>
+        <li><a href="https://www.janicocleaning.ca/testimonials/">Testimonials</a></li>
+        <li><a href="https://www.janicocleaning.ca/contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#quote" class="btn btn-red">Schedule a Service</a>
+    <button class="burger" aria-label="Open menu" id="burger"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-left">
+      <span class="kicker"><em>EST. 1999</em> Calgary janitorial cleaning, residential and commercial</span>
+      <h1>Cleaning<br>your <span class="strike">worries</span><br><span class="r">away.</span></h1>
+      <p class="hero-lead">Janitorial programs, carpet cleaning, floor care, pressure washing and certified kitchen hood cleaning for Calgary homes and businesses. Screened, bonded and insured crews who show up and do the work.</p>
+      <div class="hero-cta">
+        <a href="#quote" class="btn btn-red">Get a free estimate
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+        <a href="tel:+14032805033" class="phone"><small>Or call us</small><b>403 280 5033</b></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="shield-outline" aria-hidden="true">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M5,0 H95 Q100,0 100,4 V58 Q100,65 95,69 L56,97.5 Q50,101 44,97.5 L5,69 Q0,65 0,58 V4 Q0,0 5,0 Z" fill="none" stroke="#e0303c" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+      </div>
+      <div class="shield"><img src="images/hero-mopping.jpg" alt="Janico cleaner mopping an office floor"></div>
+      <div class="ticket">
+        <span class="mono">Commercial clients</span>
+        <strong>Free estimate + free on-site demo</strong>
+        <p>We walk your space, show you the work, then put the plan in writing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACT RAIL (replaces the empty counters) -->
+<section class="rail">
+  <div class="wrap">
+    <div class="fact"><div class="big" data-count="1999">1999</div><p>Serving Calgary, locally owned and operated</p></div>
+    <div class="fact"><div class="big" data-count="2001">2001</div><p>Serving clients nationally</p></div>
+    <div class="fact"><div class="big"><span data-count="10">10</span><sup>+</sup></div><p>Industries we clean for, plus residential</p></div>
+    <div class="fact"><div class="big">WHMIS</div><p>Mandatory training. Every staff member screened, bonded and insured</p></div>
+  </div>
+</section>
+
+<!-- SERVICES LEDGER -->
+<section class="sec" id="services">
+  <div class="wrap ledger-grid">
+    <div class="ledger-side rv">
+      <div class="eyebrow mono">What we clean</div>
+      <h2 class="h2">One crew.<br>Inside and out.</h2>
+      <p>Every Janico program starts with a cleaning plan built around your property and your schedule. Daily, weekly and monthly, written down, then done.</p>
+      <a href="https://www.janicocleaning.ca/services/" class="btn btn-line" style="margin-top:28px">See all services</a>
+      <div class="also">
+        <div class="mono" style="color:var(--muted)">Also available</div>
+        <ul>
+          <li>Post Construction</li><li>Windows Cleaning</li><li>Contract Services</li><li>Disaster Cleanup</li><li>Porter Day Services</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rows">
+      <div class="row rv" data-img="images/office-vacuum.jpg">
+        <span class="no">01</span>
+        <div><h3>Commercial janitorial</h3>
+          <div class="tags"><span>Tailored interior and exterior programs</span><span>Office cleaning</span><span>Written cleaning plan</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/office-vacuum.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="row rv" data-img="images/living-room-crew.jpg">
+        <span class="no">02</span>
+        <div><h3>Residential cleaning</h3>
+          <div class="tags"><span>Customized schedules</span><span>Care for every flooring type</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/living-room-crew.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="row rv" data-img="images/flow-carpet-truckmount.jpg">
+        <span class="no">03</span>
+        <div><h3>Carpet &amp; upholstery</h3>
+          <div class="tags"><span>Residential and commercial steam cleaning</span><span>Certified carpet cleaning</span><span>Truck-mount upholstery</span><span>Rug shampooing</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/flow-carpet-truckmount.jpg" alt=""></div>
+      </div>
+      <div class="row rv" data-img="images/flow-floor-scrubber.jpg">
+        <span class="no">04</span>
+        <div><h3>Floor care</h3>
+          <div class="tags"><span>Automated and riding machines</span><span>Hot water extraction</span><span>All flooring types</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/flow-floor-scrubber.jpg" alt=""></div>
+      </div>
+      <div class="row rv" data-img="images/flow-pressure-washing.jpg">
+        <span class="no">05</span>
+        <div><h3>Pressure washing</h3>
+          <div class="tags"><span>Building exteriors</span><span>Sidewalks</span><span>Underground parking lots</span><span>Heavy and power equipment</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/flow-pressure-washing.jpg" alt=""></div>
+      </div>
+      <div class="row rv" data-img="images/flow-hood-cleaning.jpg">
+        <span class="no">06</span>
+        <div><h3>Kitchen exhaust &amp; hood</h3>
+          <div class="tags"><span>Certified hood cleaning</span><span>For food industry clients</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/flow-hood-cleaning.jpg" alt=""></div>
+      </div>
+      <div class="row rv" data-img="images/flow-truck-wash.jpg">
+        <span class="no">07</span>
+        <div><h3>Mobile truck wash</h3>
+          <div class="tags"><span>Cars, vans and trucks</span><span>Light and heavy vehicles</span><span>Seats, engines, door hinges</span><span>On-site or in-house</span></div></div>
+        <span class="arw"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+        <div class="thumb"><img src="images/flow-truck-wash.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+  <div class="peek" id="peek"><img src="" alt=""></div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="philo">
+  <div class="wrap">
+    <blockquote class="rv">A job <span class="ghost">half done</span><br>is a job <span class="r">undone.</span></blockquote>
+    <div class="philo-copy rv">
+      <span class="mono">How we think about it</span>
+      <p>A clean workplace helps people do their best work. That is why we commit to consistent, high quality, comprehensive cleaning on every visit, not just the first one.</p>
+      <p>Cleaning is our business and our number one priority.</p>
+    </div>
+  </div>
+  <div class="philo-strip">
+    <figure><img src="images/residential-kitchen.jpg" alt="Kitchen being cleaned in a home" loading="lazy"><figcaption>Homes</figcaption></figure>
+    <figure><img src="images/office-desks.jpg" alt="Two cleaners wiping office desks" loading="lazy"><figcaption>Offices</figcaption></figure>
+    <figure><img src="images/tile-wipe.jpg" alt="Gloved hand wiping a tiled wall" loading="lazy"><figcaption>Kitchens</figcaption></figure>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="sec">
+  <div class="wrap">
+    <div class="ind-head rv">
+      <div>
+        <div class="eyebrow mono">Who we clean for</div>
+        <h2 class="h2">Every kind of<br>Calgary property.</h2>
+      </div>
+      <p>From one storefront to a full construction site, our programs scale with the building and the business inside it.</p>
+    </div>
+    <div class="wall rv">
+      <ul>
+        <li><span class="mono">01</span>Commercial</li>
+        <li><span class="mono">02</span>Retail</li>
+        <li><span class="mono">03</span>Financial</li>
+        <li><span class="mono">04</span>Health &amp; Wellness</li>
+        <li><span class="mono">05</span>Educational</li>
+        <li><span class="mono">06</span>Automotive</li>
+        <li><span class="mono">07</span>Transportation</li>
+        <li><span class="mono">08</span>Natural Resources</li>
+        <li><span class="mono">09</span>Construction</li>
+        <li><span class="mono">10</span>Property Management</li>
+        <li class="home"><span class="mono">+</span>Residential</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- THE JANICO STANDARD -->
+<section class="sec std">
+  <div class="wrap">
+    <div class="collage rv">
+      <div class="a"><img src="images/team-portrait.jpg" alt="Two Janico cleaners with supplies" loading="lazy"></div>
+      <div class="b"><img src="images/team-high-five.jpg" alt="Cleaning crew celebrating a finished job" loading="lazy"></div>
+      <div class="badge"><strong>Satisfaction guaranteed</strong><span>Regular quality audits on every account.</span></div>
+    </div>
+    <div class="rv">
+      <div class="eyebrow mono">The Janico standard</div>
+      <h2 class="h2">Checked.<br>Every time.</h2>
+      <div class="audit" id="audit">
+        <div class="audit-top mono"><span>Site inspection</span><span>6 / 6</span></div>
+        <ol>
+          <li><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>Upgraded equipment, including automated and riding machines<span class="mono">Equip.</span></li>
+          <li><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>Green cleaning methods and products in all our processes<span class="mono">Eco</span></li>
+          <li><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>Cost-effective solutions for your budget<span class="mono">Cost</span></li>
+          <li><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>Help with consumables and waste dispensing systems<span class="mono">Supply</span></li>
+          <li><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>Regular quality audits<span class="mono">QA</span></li>
+          <li><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span>Staff workshops on new trends and technology<span class="mono">Training</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALTY -->
+<section class="sec" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow mono">Specialty equipment</div>
+      <h2 class="h2">Heavy-duty when<br>you need it.</h2>
+    </div>
+    <div class="spec-grid">
+      <article class="spec rv">
+        <img src="images/flow-truckmount-van.jpg" alt="Truck-mounted carpet cleaning unit">
+        <span class="corner">Truck-mounted</span>
+        <span class="mono">Floor care</span>
+        <h3>Truck-mounted units</h3>
+        <p>For floor care, hot water carpet extraction and pressure washing, with the power to handle large commercial spaces in one visit.</p>
+      </article>
+      <article class="spec rv">
+        <img src="images/flow-hood-cleaning.jpg" alt="Commercial kitchen exhaust hood being cleaned">
+        <span class="corner">Certified</span>
+        <span class="mono">Food industry</span>
+        <h3>Kitchen exhaust &amp; hood cleaning</h3>
+        <p>Certified kitchen exhaust and hood cleaning for restaurants and food industry clients.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE WORKFLOW -->
+<section class="sec quote" id="quote" style="margin-top:120px">
+  <div class="wrap quote-grid">
+    <div class="quote-side rv">
+      <div class="eyebrow mono">Free estimate</div>
+      <h2 class="h2">Tell us about<br>the space.</h2>
+      <p>Three quick steps. We will come back with a free estimate, and for commercial clients, a free on-site demo.</p>
+      <ul class="perks">
+        <li><i>✓</i>Free estimates</li>
+        <li><i>✓</i>Free on-site demos for commercial clients</li>
+        <li><i>✓</i>Satisfaction guaranteed</li>
+      </ul>
+      <div class="direct">
+        <span>Prefer to talk? <a href="tel:+14032805033">+1 403 280 5033</a></span>
+        <span>Email <a href="mailto:info@janicocleaning.ca">info@janicocleaning.ca</a></span>
+      </div>
+    </div>
+
+    <form class="form rv" id="qform" onsubmit="return false" novalidate>
+      <div class="steps">
+        <button type="button" class="on" data-go="0"><b>Step 01</b><span>Service</span></button>
+        <button type="button" data-go="1"><b>Step 02</b><span>Property</span></button>
+        <button type="button" data-go="2"><b>Step 03</b><span>Contact</span></button>
+      </div>
+      <div class="pane on">
+        <h4>What needs cleaning?</h4>
+        <p class="hint">Pick as many as you like.</p>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="svc" value="Janitorial"><span>Janitorial</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Office"><span>Office cleaning</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Residential"><span>Residential</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Carpet"><span>Carpet &amp; upholstery</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Floor care"><span>Floor care</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Pressure washing"><span>Pressure washing</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Hood"><span>Kitchen hood</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Truck wash"><span>Truck wash</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Post construction"><span>Post construction</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Windows"><span>Windows</span></label>
+          <label class="chip"><input type="checkbox" name="svc" value="Disaster cleanup"><span>Disaster cleanup</span></label>
+        </div>
+        <div class="pane-foot"><span></span><button type="button" class="btn btn-red next">Next step</button></div>
+      </div>
+      <div class="pane">
+        <h4>What kind of property?</h4>
+        <p class="hint">And how often you would like us there.</p>
+        <div class="chips" style="margin-bottom:22px">
+          <label class="chip"><input type="radio" name="prop" value="Home"><span>Home</span></label>
+          <label class="chip"><input type="radio" name="prop" value="Office"><span>Office</span></label>
+          <label class="chip"><input type="radio" name="prop" value="Retail"><span>Retail</span></label>
+          <label class="chip"><input type="radio" name="prop" value="Industrial"><span>Industrial / Yard</span></label>
+          <label class="chip"><input type="radio" name="prop" value="Restaurant"><span>Restaurant / Food</span></label>
+          <label class="chip"><input type="radio" name="prop" value="Construction"><span>Construction site</span></label>
+        </div>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="freq" value="One time"><span>One time</span></label>
+          <label class="chip"><input type="radio" name="freq" value="Daily"><span>Daily</span></label>
+          <label class="chip"><input type="radio" name="freq" value="Weekly"><span>Weekly</span></label>
+          <label class="chip"><input type="radio" name="freq" value="Monthly"><span>Monthly</span></label>
+        </div>
+        <div class="pane-foot"><button type="button" class="back">← Back</button><button type="button" class="btn btn-red next">Next step</button></div>
+      </div>
+      <div class="pane">
+        <h4>Where do we send it?</h4>
+        <p class="hint">We reply within business hours, Monday to Saturday.</p>
+        <div class="fields">
+          <div><label for="f-name">Name</label><input id="f-name" required autocomplete="name"></div>
+          <div><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel"></div>
+          <div class="full"><label for="f-email">Email</label><input id="f-email" type="email" required autocomplete="email"></div>
+          <div class="full"><label for="f-note">Anything we should know?</label><textarea id="f-note" rows="3"></textarea></div>
+        </div>
+        <div class="pane-foot"><button type="button" class="back">← Back</button><button type="submit" class="btn btn-red">Request my estimate</button></div>
+      </div>
+      <div class="pane thanks">
+        <img src="images/janico-logo.png" alt="">
+        <h4>Thank you!</h4>
+        <p class="hint">Your request is in. The Janico team will be in touch shortly.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow mono">Testimonials</div>
+      <h2 class="h2">The last cleaner<br>they hired.</h2>
+    </div>
+    <div class="tst-grid">
+      <ul class="who rv" id="who">
+        <li><button class="on" data-q="0"><span><strong>Steven Nadeau</strong><small>Great Alberta Transport Inc.</small></span><i>Reading</i></button></li>
+        <li><button data-q="1"><span><strong>John Doe</strong><small>NuMark Homes Ltd.</small></span><i>Reading</i></button></li>
+        <li><button data-q="2"><span><strong>Albert Doe</strong><small>PCL Construction Management Inc.</small></span><i>Reading</i></button></li>
+      </ul>
+      <div class="said rv">
+        <div class="q on">
+          <div class="stars">★★★★★</div>
+          <blockquote>“They provided a good proposal outlining what they would do every day, every week and every month, and they did it. We feel like this is the last cleaner we will ever have to hire.”</blockquote>
+          <cite>Steven Nadeau, Great Alberta Transport Inc., Calgary</cite>
+        </div>
+        <div class="q">
+          <div class="stars">★★★★★</div>
+          <blockquote>“Janico Cleaning is good because cleaning is their business and their number one priority. They are easy to buy from and pleasant to deal with.”</blockquote>
+          <cite>John Doe, NuMark Homes Ltd., Calgary</cite>
+        </div>
+        <div class="q">
+          <div class="stars">★★★★★</div>
+          <blockquote>“Our previous cleaner slacked off. Janico is reliable. They are the last cleaner I will ever hire.”</blockquote>
+          <cite>Albert Doe, PCL Construction Management Inc.</cite>
+        </div>
+        <a class="g" target="_blank" rel="noopener" href="https://www.google.com/search?q=Janico+Cleaning+Ltd+Calgary+Reviews">Read our Google reviews →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT BAND -->
+<section class="visit">
+  <div class="wrap">
+    <div>
+      <h2>Bay 149, 3901 54 Ave NE <span>Calgary, T3J 3W5</span></h2>
+      <p>Open Monday to Saturday, 8:00 AM to 6:00 PM. Call, email or book a free estimate online.</p>
+    </div>
+    <a href="tel:+14032805033" class="btn btn-w">+1 403 280 5033</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <img src="images/janico-logo.png" alt="Janico Cleaning">
+        <p class="tag">Cleaning your worries away!</p>
+        <p>Locally owned, non-franchised janitorial cleaning in Calgary since 1999.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/Janico-Cleaning-Solutions-919547838104914" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.6l.4-3z"/></svg></a>
+          <a href="https://www.linkedin.com/in/janico-cleaning-ltd-b76488183" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+          <a href="https://www.google.com/search?q=Janico+Cleaning+Ltd+Calgary+Reviews" target="_blank" rel="noopener" aria-label="Google reviews"><svg viewBox="0 0 24 24"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 01-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3zM12 22c2.7 0 5-.9 6.6-2.5l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0012 22zM6.4 13.9a6 6 0 010-3.8V7.5H3.1a10 10 0 000 9zM12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 003.1 7.5l3.3 2.6C7.2 7.8 9.4 6 12 6z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li>Residential &amp; Commercial</li><li>Post Construction</li><li>Windows Cleaning</li><li>Contract Services</li><li>Disaster Cleanup</li><li>Porter Day Services</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="https://www.janicocleaning.ca/about/">About Us</a></li>
+          <li><a href="https://www.janicocleaning.ca/services/">Our Services</a></li>
+          <li><a href="https://www.janicocleaning.ca/gallery/">Gallery</a></li>
+          <li><a href="https://www.janicocleaning.ca/testimonials/">Testimonials</a></li>
+          <li><a href="https://www.janicocleaning.ca/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Get in touch</h5>
+        <ul>
+          <li><a href="tel:+14032805033">+1 403 280 5033</a></li>
+          <li><a href="mailto:info@janicocleaning.ca">info@janicocleaning.ca</a></li>
+          <li>Bay 149, 3901 54 Ave NE,<br>Calgary, T3J 3W5</li>
+          <li>Mon to Sat, 8:00 AM to 6:00 PM</li>
+        </ul>
+        <h5 style="margin-top:26px">Newsletter</h5>
+        <form class="news" onsubmit="this.querySelector('button').textContent='Thanks!';return false"><input type="email" placeholder="Your email" aria-label="Email for newsletter" required><button>Sign up</button></form>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>Copyright © <span id="yr">2026</span> Janico Cleaning. All rights reserved.</span>
+      <span>Design by <a href="https://cleanningdigital.com/" target="_blank" rel="noopener">Cleaning Digital</a>.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// image fallbacks: Flow images swap in when their files are added
+document.querySelectorAll('img[data-fb]').forEach(function(img){
+  img.addEventListener('error',function(){ if(img.dataset.fb && img.src.indexOf(img.dataset.fb)<0) img.src=img.dataset.fb; });
+  if(img.complete && img.naturalWidth===0 && img.getAttribute('src')) img.src=img.dataset.fb;
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+// mobile nav
+var nav=document.getElementById('nav');
+document.getElementById('burger').onclick=function(){nav.classList.toggle('open')};
+nav.querySelectorAll('a').forEach(function(a){a.onclick=function(){nav.classList.remove('open')}});
+
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+// audit ticks
+var audit=document.getElementById('audit');
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){audit.querySelectorAll('li').forEach(function(li,i){setTimeout(function(){li.classList.add('ok')},250+i*220)});o.disconnect()}},{threshold:.4}).observe(audit);
+
+// count up
+document.querySelectorAll('[data-count]').forEach(function(el){
+  var end=+el.dataset.count, start=end>100?end-60:0;
+  new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();var t0=null;
+    function step(t){t0=t0||t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(start+(end-start)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step)},{threshold:.6}).observe(el);
+});
+
+// ledger cursor preview
+var peek=document.getElementById('peek'),pimg=peek.querySelector('img');
+document.querySelectorAll('.row').forEach(function(r){
+  r.addEventListener('mouseenter',function(){
+    var fb=r.dataset.fb;pimg.onerror=function(){if(fb&&pimg.src.indexOf(fb)<0)pimg.src=fb};
+    pimg.src=r.dataset.img;peek.classList.add('show')});
+  r.addEventListener('mouseleave',function(){peek.classList.remove('show')});
+  r.addEventListener('mousemove',function(e){peek.style.left=Math.min(e.clientX+190,innerWidth-170)+'px';peek.style.top=Math.max(e.clientY-150,130)+'px'});
+});
+
+// testimonials
+var qs=document.querySelectorAll('.said .q'),wb=document.querySelectorAll('#who button');
+wb.forEach(function(b){b.onclick=function(){wb.forEach(function(x){x.classList.remove('on')});qs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');qs[b.dataset.q].classList.add('on')}});
+
+// quote steps
+var form=document.getElementById('qform'),panes=form.querySelectorAll('.pane'),tabs=form.querySelectorAll('.steps button'),cur=0;
+function go(n){cur=n;panes.forEach(function(p,i){p.classList.toggle('on',i===n)});tabs.forEach(function(t,i){t.classList.toggle('on',i===n);t.classList.toggle('done',i<n)})}
+form.querySelectorAll('.next').forEach(function(b){b.onclick=function(){go(cur+1)}});
+form.querySelectorAll('.back').forEach(function(b){b.onclick=function(){go(cur-1)}});
+tabs.forEach(function(t){t.onclick=function(){if(cur<3)go(+t.dataset.go)}});
+form.addEventListener('submit',function(){
+  var n=document.getElementById('f-name'),e=document.getElementById('f-email');
+  if(!n.value.trim()){n.focus();return}
+  if(!/^\S+@\S+\.\S+$/.test(e.value)){e.focus();return}
+  go(3);tabs.forEach(function(t){t.classList.add('done');t.classList.remove('on')});
+});
+</script>
+</body>
+</html>
